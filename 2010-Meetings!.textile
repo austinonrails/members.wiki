@@ -16,7 +16,7 @@ March
 Austin on Rails SXSW Happy Hour (I hope)
 
 April 
-program:
+program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker:  "Harper Reed":http://harperreed.org/ ?
 speaker:
 emcee:
