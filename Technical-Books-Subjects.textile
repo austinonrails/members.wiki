@@ -1,0 +1,31 @@
+I've got a bunch of technical books on Ruby, Rails, and related technologies.
+
+Where doth your interest lie?  
+
+Ping @damon on Twitter with some of your fave books/topics from the below:
+
+Designing Social Interfaces
+Fancy Form Design
+Grails: A Quick-Start Guide
+Rails for PHP Developers
+Advanced Rails Recipes
+Deploying Rails Applications
+Programming Scala (Wampler/Payne)
+Programming Scala (Subramanian)
+The Ruby Programming Language (Flanagan)
+Ferret
+RESTful Web Services
+Securing AJAX Applications
+RailsSpace  (building an example social Rails app)
+The Art of Application Performance Testing  (very thin)
+Programming Erlang
+Designing Web Interfaces
+Learning Web Design
+Manage It!  (on software project management)
+Learning SQL
+Head First SQL
+Simply SQL
+Learning JavaScript
+Simply JavaScript
+Adding AJAX
+Building Social Web Applications
