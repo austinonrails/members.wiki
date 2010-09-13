@@ -41,8 +41,8 @@ emcee: "Justin Britten":http://twitter.com/jbritten
 
 July
 program: "Amy Unruh":http://twitter.com/amygdala
-speaker: Amy Unruh - Deploying Ruby/Rails in Google App Engine?
-speaker: ?
+speaker: Amy Unruh - Deploying Ruby/Rails in Google App Engine ?
+speaker: Matt Thompson":http://twitter.com/mattt - i18n and l8n on Rails ?
 emcee: "Amy Unruh":http://twitter.com/amygdala
 
 August
