@@ -42,11 +42,13 @@ emcee: "Justin Britten":http://twitter.com/jbritten
 
 July
 program: "Amy Unruh":http://twitter.com/amygdala
+speaker: Amy Unruh - Deploying Ruby/Rails in Google App Engine?
 speaker: ?
 emcee: "Amy Unruh":http://twitter.com/amygdala
 
 August
 program: "Keith Gaddis":http://www.karmajunkie.com
+speaker: Keith Gaddis - Rhodes?
 speaker: ?
 emcee: "Keith Gaddis":http://www.karmajunkie.com
 
