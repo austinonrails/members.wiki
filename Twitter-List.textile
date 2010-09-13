@@ -7,7 +7,7 @@
 * calcedon
 * efalcao (hiring)
 * gbailey
-* bdainton
+* "bdainton":http://twitter.com/bdainton
 * robertstapp (looking)
 * robmack
 * mrflip
