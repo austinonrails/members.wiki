@@ -5,12 +5,10 @@ Where doth your interest lie?
 Ping @damon on Twitter with some of your fave books/topics from the below:
 
 Designing Social Interfaces
-Fancy Form Design
 Grails: A Quick-Start Guide
 Rails for PHP Developers
 Advanced Rails Recipes
 Deploying Rails Applications
-Programming Scala (Wampler/Payne)
 Programming Scala (Subramanian)
 The Ruby Programming Language (Flanagan)
 Ferret
@@ -29,3 +27,8 @@ Learning JavaScript
 Simply JavaScript
 Adding AJAX
 Building Social Web Applications
+
+Reserved:
+
+Programming Scala (Wampler/Payne) - Amy
+Fancy Form Design - Brian D.
