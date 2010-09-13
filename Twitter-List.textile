@@ -37,6 +37,7 @@
 * "drapetomaniac":http://twitter.com/drapetomaniac
 * "benkimball":http://twitter.com/benkimball (freelance, looking)
 * "shadr":http://twitter.com/shadr
+* "robrasmussen":http://twitter.com/robrasmussen
 
 Names:
 * Nathan Zook
