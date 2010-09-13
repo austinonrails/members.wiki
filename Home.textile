@@ -1,13 +1,13 @@
 _Bugs:_
 
 # allow spaces in topics text (they seem to get lost)
-p(. jbritten: This is to help prevent duplicate topics
+jbritten: This is to help prevent duplicate topics
 # topics lose their case and are converted to lowercase. they shouldn't.
-p(. jbritten: This is to help prevent duplicate topics
+jbritten: This is to help prevent duplicate topics
 # topics seem to be listed in no particular order.  are they?
-p(. jbritten: They are ordered by highest interest first
+jbritten: They are ordered by highest interest first
 # when creating a new topic that ends in 's', the 's' seems to get chopped off? odd.
-p(. jbritten: This is to help prevent duplicate topics
+jbritten: This is to help prevent duplicate topics
 
 _Features:_
 
