@@ -3,10 +3,10 @@ Please sign up here to demo your latest work, project, product, or cool Ruby/Rai
 Each talk will be no more than 10 minutes.
 
 your name, twitter handle, topic
-1. Steve Odom, steveodom, Gelato: a new flavor in online dating
-2. Justin Britten, jbritten, Beaker5.com - Building a Rails app in under 12 hours
-3. Mike Perham, mperham, Using Chef to automate System Administration
-4. Niran Babalola, niran, SitesInCommon: Helping internet addicts meet each other in person
-5. Hayes Davis, hayesdavis, Quick intro to Sphinx and Thinking Sphinx for fulltext search
-6. Barry Cox & Brian Dainton, rubyminer & bdainton, TweetRiver: Twitter for Business
+1.
+2.
+3.
+4.
+5.
+6.
 7.
