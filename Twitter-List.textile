@@ -18,7 +18,7 @@
 * dhruvbansal
 * damoncali
 * sadjester
-* bchalstrom
+* "bchalstrom":http://twitter.com/bchalstrom
 * twmills
 * bdeter
 * therealadam (Dallas)
