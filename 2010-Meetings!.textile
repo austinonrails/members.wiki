@@ -23,14 +23,14 @@ emcee: Hayes Davis
 
 April 
 program:  "Damon Clinkscales":http://blog.damonc.com/
-potential speaker:  "Harper Reed":http://harperreed.org/ ?
+potential speaker:  "Stu Hood":http://twitter.com/stuhood
 potential speaker: "Richard Schneeman":http://thinkbohemian.com/ - Rails and Email, going from today to 3.0 
-emcee:  Justin Britten
+emcee:  "Damon Clinkscales":http://blog.damonc.com/
 
 May
-program: "Justin Britten":http://www.justinbritten.com/
+program: ?
 speaker: ?
-emcee: Justin Britten
+emcee: ?
 
 June
 program: "Brian Piercy":http://twitter.com/brianpiercy
