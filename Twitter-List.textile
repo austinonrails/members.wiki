@@ -29,7 +29,7 @@
 * stevesanderson
 * wbruce
 * d_the_b
-* mperham
+* "mperham":http://twitter.com/mperham
 * manton
 * tomwiththeweath
 
