@@ -33,9 +33,9 @@ speaker: John Critz, Rob Mack, Skip Baney
 emcee: Damon Clinkscales
 
 June
-program: "Brian Piercy":http://twitter.com/brianpiercy
-speaker: ?
-emcee: Brian Piercy
+program: "Justin Britten":http://twitter.com/jbritten
+speaker: "Nola Stowe":http://rubygeek.com/ / "Keith Gaddis":http://www.karmajunkie.com/
+emcee: "Justin Britten":http://twitter.com/jbritten
 
 July
 program: "Amy Unruh":http://twitter.com/amygdala
