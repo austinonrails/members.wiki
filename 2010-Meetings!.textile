@@ -45,7 +45,7 @@ emcee: Amy Unruh
 August
 program: "Keith Gaddis":http://www.karmajunkie.com
 speaker: ?
-emcee: ?
+emcee: "Keith Gaddis":http://www.karmajunkie.com
 
 September
 program: "Steve Sanderson":http://stevesanderson.com/
