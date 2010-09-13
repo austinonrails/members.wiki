@@ -4,10 +4,11 @@ speaker: "Mike Perham":http://mikeperham.com - EventMachine
 speaker: "Michael Bernstein":http://www.michaelbernstein.info/ - Performance/Ruby/Rails
 emcee: Damon Clinkscales
 
+
 February 
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
-speaker:  "Hayes Davis":http://hayesdavis.net/ ?
+speaker:  "Ethan Waldo"
 emcee: ?
 
 March
