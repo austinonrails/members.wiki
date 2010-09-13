@@ -12,7 +12,7 @@
 * robertstapp (looking)
 * robmack
 * mrflip
-* "_brianthecoder_":http://twitter.com/brianthecoder
+* "*brianthecoder*":http://twitter.com/brianthecoder
 * infochimps
 * roy_wright (looking)
 * dhruvbansal
