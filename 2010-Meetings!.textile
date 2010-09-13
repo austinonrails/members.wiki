@@ -63,10 +63,9 @@ speaker: ?
 emcee: "Ethan Waldo":http://openphin.blogspot.com/
 
 November
-program: ?
-speaker: ?
-speaker: ?
-emcee: ?
+program: Damon Clinkscales
+speaker: None.  Whut? We're hosting a Peer-to-Peer Learning night.
+emcee: Damon Clinkscales
 
 December
 
