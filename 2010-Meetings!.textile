@@ -28,9 +28,10 @@ potential speaker: "Richard Schneeman":http://thinkbohemian.com/ - Rails and Ema
 emcee:  "Damon Clinkscales":http://blog.damonc.com/
 
 May
-program: Rails 3, Merb->Rails 3, and Deploying Rails 3 apps to Dreamhost
-speaker: John Critz, Rob Mack, Skip Baney
-emcee: Damon Clinkscales
+program: "Damon Clinkscales":http://damonc.com
+speaker: John Critz, Rob Mack, - Rails 3 Overview / Merb -> Rails 3 
+speaker: Skip Baney - deploying Rails 3 to DreamHost
+emcee: "Damon Clinkscales":http://damonc.com
 
 June
 program: "Justin Britten":http://twitter.com/jbritten
