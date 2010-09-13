@@ -8,5 +8,5 @@ your name, twitter handle, topic
 3. Mike Perham, mperham, Using Chef to automate System Administration
 4. Niran Babalola, niran, SitesInCommon: Helping internet addicts meet each other in person
 5. Hayes Davis, hayesdavis, Quick into to Sphinx and Thinking Sphinx for fulltext search
-6.
+6. Barry Cox & Brian Dainton, rubyminer & bdainton, TweetRiver: Twitter for Business
 7.
