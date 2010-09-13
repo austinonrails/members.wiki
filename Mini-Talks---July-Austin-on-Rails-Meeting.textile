@@ -3,7 +3,7 @@ Please sign up here to demo your latest work, project, product, or cool Ruby/Rai
 Each talk will be no more than 10 minutes.
 
 your name, twitter handle, topic
-1.
+1. Steve Odom, steveodom, Gelato: a new flavor in online dating
 2.
 3.
 4.
