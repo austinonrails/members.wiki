@@ -5,10 +5,10 @@ emcee: Damon Clinkscales
 
 
 February - Cancelled due to weather
-program:  "Damon Clinkscales":http://blog.damonc.com/
+<strike>program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
 speaker:  Ethan Waldo - TestJour
-emcee: ?
+emcee: Hayes Davis</strike>
 
 March 16
 
