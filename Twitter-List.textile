@@ -30,6 +30,7 @@
 * wbruce
 * d_the_b
 * mperham
+* manton
 
 Names:
 * Nathan Zook
