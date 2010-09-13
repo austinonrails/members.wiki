@@ -41,13 +41,13 @@ emcee: "Justin Britten":http://twitter.com/jbritten
 
 July
 program: "Amy Unruh":http://twitter.com/amygdala
-speaker: Amy Unruh - Deploying Ruby/Rails in Google App Engine ?
-speaker: "Matt Thompson":http://twitter.com/mattt - i18n and l8n on Rails ?
+speaker: "Amy Unruh":http://twitter.com/amygdala - JRuby and Rails on Google App Engine
+speaker: "Matt Thompson":http://twitter.com/mattt - I18n and L10n on Rails 3
 emcee: "Amy Unruh":http://twitter.com/amygdala
 
 August
 program: "Keith Gaddis":http://www.karmajunkie.com
-speaker: "Adam Keys":http://therealadam.com - ActiveRelation
+speaker: "Adam Keys":http://therealadam.com - ActiveRelation and ActiveModel in Rails 3
 speaker: "Xavier Shay":http://www.two-shay.com/ - Rails Database Insights?
 emcee: "Keith Gaddis":http://www.karmajunkie.com
 
