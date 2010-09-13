@@ -1,34 +1,37 @@
-jimfreeze
-austinrb
-joshuabaer
-otherinbox (hiring)
-mstephan
-calcedon
-efalcao (hiring)
-gbailey
-bdainton
-robert stapp (looking)
-robmack
-mrflip
-infochimps
-roy_wright (looking)
-Joe Boutros (hiring)
-dhruvbansal
-damcali
-Scott McCall (looking)
-sadjester
-bchalstrom
-twmills
-bdeter
-therealadam (Dallas)
-Nathan Zook
-hayesdavis
-John U
-jdirt
-dan150
-m_3 (hiring)
-steveodom
-lgharp
-stevesanderson
-wbruce
-d_the_b
+* damon
+* jimfreeze
+* austinrb
+* joshuabaer
+* otherinbox (hiring)
+* mstephan
+* calcedon
+* efalcao (hiring)
+* gbailey
+* bdainton
+* robertstapp (looking)
+* robmack
+* mrflip
+* infochimps
+* roy_wright (looking)
+* Joe Boutros (hiring)
+* dhruvbansal
+* damcali
+* Scott McCall (looking)
+* sadjester
+* bchalstrom
+* twmills
+* bdeter
+* therealadam (Dallas)
+* hayesdavis
+* jdirt
+* dan150
+* m_3 (hiring)
+* steveodom
+* lgharp
+* stevesanderson
+* wbruce
+* d_the_b
+
+Names:
+* Nathan Zook
+* John U
