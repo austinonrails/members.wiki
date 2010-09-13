@@ -11,3 +11,4 @@
 ** "Git":http://developer.yahoo.com/yui/theater/video.php?v=prestonwerner-github
 ** "HTML 5":http://developer.yahoo.com/yui/theater/video.php?v=neuberg-html5
 *** "Slides":http://codinginparadise.org/presentations/intro_html5.pdf
+* "MetaProgramming: Extending Ruby for Fun and Profit":http://www.infoq.com/presentations/metaprogramming-ruby, by Dave Thomas -- This is a great introduction to how Ruby works and the value of having open classes. (Page wasn't working in Firefox when this link was posted.)
