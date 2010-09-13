@@ -40,6 +40,7 @@
 * "benkimball":http://twitter.com/benkimball (freelance, looking)
 * "shadr":http://twitter.com/shadr
 * "robrasmussen":http://twitter.com/robrasmussen
+* "mirven":http://twitter.com/mirven
 
 Names:
 * Nathan Zook
