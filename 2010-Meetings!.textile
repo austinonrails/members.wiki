@@ -1,7 +1,6 @@
 January 26:
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Mike Perham":http://mikeperham.com - EventMachine
-<strike>speaker: "Michael Bernstein":http://www.michaelbernstein.info/ - Performance/Ruby/Rails</strike>
 emcee: Damon Clinkscales
 
 
