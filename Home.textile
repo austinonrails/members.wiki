@@ -1,11 +1,16 @@
+_Bugs:_
+# allow spaces in topics text (they seem to get lost)
+# topics lose their case and are converted to lowercase. they shouldn't.
+# topics seem to be listed in no particular order.  are they?
+# when creating a new topic that ends in 's', the 's' seems to get chopped off? odd.
+
 _Features:_
 
 # add a new topic link/button also should be available on topic list after a topic is added
 # admin should have ability to delete a user
 # user should be able to delete themselves
+# change sessions to use db
+
+_Blue Sky:_
 # indicate meeting date(s)
 # schedule a topic for a meeting date
-# change sessions to use db
-# allow spaces in topics text (they seem to get lost)
-# topics seem to be listed in no particular order.  are they?
-# when creating a new topic that ends in 's', the 's' seems to get chopped off? odd.
