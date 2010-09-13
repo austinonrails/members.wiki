@@ -1,71 +1,61 @@
 January 26:
-program:  "Damon Clinkscales":http://blog.damonc.com/
-speaker: "Mike Perham":http://mikeperham.com - EventMachine
+program:  Damon Clinkscales
+speaker: Mike Perham - EventMachine
+speaker: Michael Bernstein - Performance/Ruby/Rails
 emcee: Damon Clinkscales
 
+February 
+program:  Damon Clinkscales
+speaker: Wynn Netherland - CSS Frameworks
+speaker:  Hayes Davis?
+emcee: ?
 
-February - Cancelled due to weather
-<strike>program:  "Damon Clinkscales":http://blog.damonc.com/
-speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
-speaker:  Ethan Waldo - TestJour
-emcee: Hayes Davis</strike>
+March
 
-March 16
-
-Austin on Rails SXSW Happy Hour!
-
-March 23
-program:  "Damon Clinkscales":http://blog.damonc.com/
-speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
-speaker:  Ethan Waldo - TestJour
-emcee: Hayes Davis
+Austin on Rails SXSW Happy Hour (I hope)
 
 April 
-program:  "Damon Clinkscales":http://blog.damonc.com/
-potential speaker:  "Stu Hood":http://twitter.com/stuhood - Cassandra
-potential speaker: "Richard Schneeman":http://thinkbohemian.com/ - Rails and Email, going from today to 3.0 
-emcee:  "Damon Clinkscales":http://blog.damonc.com/
+program:
+speaker:  Harper Reed?
+speaker:
+emcee:
 
 May
-program: "Damon Clinkscales":http://damonc.com
-speaker: John Critz, Rob Mack, - Rails 3 Overview / Merb -> Rails 3 
-speaker: Skip Baney - deploying Rails 3 to DreamHost
-emcee: "Damon Clinkscales":http://damonc.com
+program: Justin Britten
+speaker: ?
+emcee: Justin Britten
 
 June
-program: "Justin Britten":http://twitter.com/jbritten
-speaker: "Nola Stowe":http://rubygeek.com/  - ruby-debug
-speaker: "Keith Gaddis":http://www.karmajunkie.com/ - Railsconf 2010 recap
-speaker:  You! If you were at Railsconf, please bring some learnings and share your perspective of the conf
-emcee: "Justin Britten":http://twitter.com/jbritten
+program: ?
+speaker: ?
+emcee: ?
 
 July
-program: "Amy Unruh":http://twitter.com/amygdala
-speaker: "Amy Unruh":http://twitter.com/amygdala - JRuby and Rails on Google App Engine
-speaker: "Matt Thompson":http://twitter.com/mattt - I18n and L10n on Rails 3
-emcee: "Amy Unruh":http://twitter.com/amygdala
+program: Amy Unruh
+speaker: ?
+emcee: Amy Unruh
 
 August
-program: "Keith Gaddis":http://www.karmajunkie.com
-speaker: "Adam Keys":http://therealadam.com - ActiveRelation and ActiveModel in Rails 3
-speaker: "Xavier Shay":http://www.two-shay.com/ - Rails Database Insights?
-emcee: "Keith Gaddis":http://www.karmajunkie.com
+program: ?
+speaker: ?
+emcee: ?
 
 September
-program: "Steve Sanderson":http://stevesanderson.com/
+program: Steve Sanderson
 speaker: ?
-emcee: "Steve Sanderson":http://stevesanderson.com/
+emcee: Steve Sanderson
 
 October
-program: "Ethan Waldo":http://openphin.blogspot.com/
-speaker: Ethan Waldo & Rich Boldway - iPhone Development with PhoneGap and Cross-Origin Resource Sharing
+program: ?
 speaker: ?
-emcee: "Ethan Waldo":http://openphin.blogspot.com/
+speaker: ?
+emcee: ?
 
 November
-program: Damon Clinkscales
-speaker: None.  Whut? We're hosting a Peer-to-Peer Learning night.
-emcee: Damon Clinkscales
+program: ?
+speaker: ?
+speaker: ?
+emcee: ?
 
 December
 
