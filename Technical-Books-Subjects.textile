@@ -4,7 +4,6 @@ Where doth your interest lie?
 
 Ping @damon on Twitter with some of your fave books/topics from the below:
 
-Designing Social Interfaces
 Grails: A Quick-Start Guide
 Rails for PHP Developers
 Advanced Rails Recipes
@@ -32,3 +31,4 @@ Reserved:
 
 Programming Scala (Wampler/Payne) - Amy
 Fancy Form Design - Brian D.
+Designing Social Interfaces - Flip Kromer
