@@ -1,0 +1,17 @@
+_December_
+
+Joint party with Refresh Austin.  Details TBD.  Mid-December, most likely.
+
+_November 17_
+
+Mike Subelsky - "Rails for Startups: Good Design Practices and Lessons Learned"
+
+_October 27_
+
+Sam Griffith - "MacRuby"
+Wynn Netherland - "MongoDB"
+
+_September 22_
+
+Allen Walker - Authlogic & Auth_Helpers
+Blake Mizerany - "Sinatra Extensions & Heroku Platform/Deployment"
