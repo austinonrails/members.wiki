@@ -13,10 +13,8 @@
 * mrflip
 * infochimps
 * roy_wright (looking)
-* Joe Boutros (hiring)
 * dhruvbansal
-* damcali
-* Scott McCall (looking)
+* damoncali
 * sadjester
 * bchalstrom
 * twmills
@@ -31,7 +29,10 @@
 * stevesanderson
 * wbruce
 * d_the_b
+* mperham
 
 Names:
 * Nathan Zook
 * John U
+* Scott McCall (looking)
+* Joe Boutros (hiring)
