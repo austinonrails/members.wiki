@@ -1,5 +1,3 @@
-"YUI Theater":http://developer.yahoo.com/yui/theater Many videos. The Douglas Crockford talks on Javascript (there are too many to list here) are very nice
-
 January 26:
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Mike Perham":http://mikeperham.com - EventMachine
