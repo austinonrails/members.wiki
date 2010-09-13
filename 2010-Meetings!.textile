@@ -47,7 +47,7 @@ emcee: "Amy Unruh":http://twitter.com/amygdala
 
 August
 program: "Keith Gaddis":http://www.karmajunkie.com
-speaker: Keith Gaddis - Rhodes?
+speaker: "Adam Keys":http://therealadam.com - ActiveRelation
 speaker: Xavier Shay - Rails Database Insights?
 emcee: "Keith Gaddis":http://www.karmajunkie.com
 
