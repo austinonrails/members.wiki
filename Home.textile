@@ -6,3 +6,4 @@ _Features:_
 # indicate meeting date(s)
 # schedule a topic for a meeting date
 # change sessions to use db
+# allow spaces in topics text (they seem to get lost)
