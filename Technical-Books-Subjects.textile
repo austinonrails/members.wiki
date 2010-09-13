@@ -29,6 +29,6 @@ Building Social Web Applications
 
 Reserved:
 
-Programming Scala (Wampler/Payne) - Amy
-Fancy Form Design - Brian D.
+Programming Scala (Wampler/Payne) - Amy Unruh
+Fancy Form Design - Brian Dainton
 Designing Social Interfaces - Flip Kromer
