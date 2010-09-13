@@ -1,0 +1,12 @@
+Please sign up here to demo your latest work, project, product, or cool Ruby/Rails tip/trick that you've seen.
+
+Each talk will be no more than 10 minutes.
+
+your name, twitter handle, topic
+1.
+2.
+3.
+4.
+5.
+6.
+7.
