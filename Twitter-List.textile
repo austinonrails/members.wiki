@@ -12,6 +12,7 @@
 * robertstapp (looking)
 * robmack
 * mrflip
+* brianthecoder
 * infochimps
 * roy_wright (looking)
 * dhruvbansal
