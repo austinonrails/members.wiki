@@ -4,8 +4,8 @@ Each talk will be no more than 10 minutes.
 
 your name, twitter handle, topic
 1. Steve Odom, steveodom, Gelato: a new flavor in online dating
-2. Justin Britten, jbritten, I'll come up with something by Tuesday :)
-3. Hayes Davis, hayesdavis, Quick intro to Sphinx and Thinking Sphinx for full text search
+2. Justin Britten, jbritten, Beaker5.com - Building a Rails app in under 12 hours
+3.
 4.
 5.
 6.
