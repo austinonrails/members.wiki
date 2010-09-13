@@ -5,7 +5,7 @@ speaker: "Michael Bernstein":http://www.michaelbernstein.info/ - Performance/Rub
 emcee: Damon Clinkscales
 
 
-February 
+February - Cancelled due to weather
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
 speaker:  Ethan Waldo
