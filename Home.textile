@@ -8,6 +8,7 @@ jbritten: This is to help prevent duplicate topics
 jbritten: They are ordered by highest interest first
 # when creating a new topic that ends in 's', the 's' seems to get chopped off? odd.
 jbritten: This is to help prevent duplicate topics
+# when saving a user profile, the password shouldn't be required to be filled in.  should only do confirm if something is present in the field (otherwise ignore it)
 
 _Features:_
 
