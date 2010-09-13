@@ -9,18 +9,23 @@ February
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
 speaker:  Ethan Waldo
-potential speaker: "Richard Schneeman":http://thinkbohemian.com/ - Rails and Email, going from today to 3.0 
 emcee: ?
 
-March
+March 16
 
-Austin on Rails SXSW Happy Hour (I hope)
+Austin on Rails SXSW Happy Hour!
+
+March 23
+program:  "Damon Clinkscales":http://blog.damonc.com/
+speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
+speaker:  Ethan Waldo
+emcee: Hayes Davis
 
 April 
 program:  "Damon Clinkscales":http://blog.damonc.com/
-speaker:  "Harper Reed":http://harperreed.org/ ?
-speaker:
-emcee:
+potential speaker:  "Harper Reed":http://harperreed.org/ ?
+potential speaker: "Richard Schneeman":http://thinkbohemian.com/ - Rails and Email, going from today to 3.0 
+emcee:  Justin Britten
 
 May
 program: "Justin Britten":http://www.justinbritten.com/
