@@ -10,7 +10,7 @@ Agenda - Outline the basic flow of the meeting: Announcements, Speaker 1, Break 
 7:15-8  Speaker 1  (including q&a, so the target for a full-length speaker slot should be 35-40 minutes, plus 5-10 mins for questions)
 8:00-8:15  Bathroom break, brief social interaction, raffle
 Raffle
-Open up a browser window to "http://rafflr.grokl.com/raffles/new":http://rafflr.grokl.com/raffles/new and make a new raffle
+Open up a browser window to http://rafflr.grokl.com/raffles/new and make a new raffle
 Have attendees who wish to be in the raffle enter their names in the box
 Before you run the raffle, copy the names to a temp text file (just in case the network craps out at an inopportune moment)
 Run the raffle - You can actually have multiple winners in a single run. The protocol should be from left to right/top to bottom, the person gets to pick from the available prizes.  Hand out prizes as they are selected by the winners.  Prizes are generally books provided by our technical publisher friends:  Sitepoint, Pragmatic, O'Reilly, and Addison Wesley.
