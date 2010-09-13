@@ -14,6 +14,7 @@ h3. UI/Views/Templating Languages
 
 h3. Programming Concepts
 * "MetaProgramming: Extending Ruby for Fun and Profit":http://www.infoq.com/presentations/metaprogramming-ruby, by Dave Thomas -- This is a great introduction to how Ruby works and the value of having open classes. (Page wasn't working in Firefox when this link was posted.)
+* "How to create a Domain Specific Language (DSL)":http://www.xaop.com/blog/2007/10/07/video-how-to-create-a-domain-specific-language-/ Metaprogramming applied.
 * "Dave Thomas - The Ruby Object Model":http://scotland-on-rails.s3.amazonaws.com/2A04_DaveThomas-SOR.mp4  Basically a condensed version of his PragProg screencasts on the subject
 * "Sandi Metz speaking on SOLID Object Oriented Design.":http://goruco2009.confreaks.com/30-may-2009-15-40-solid-object-oriented-design-sandi-metz.html
 ** "slides":http://skmetz.home.mindspring.com/img28.html
