@@ -1,0 +1,3 @@
+Carlos - Aor site redesign
+Theo - convert members app to rails 3
+Carlos/Theo? - member checkin app for meetings
