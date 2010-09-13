@@ -35,7 +35,9 @@ emcee: "Damon Clinkscales":http://damonc.com
 
 June
 program: "Justin Britten":http://twitter.com/jbritten
-speaker: "Nola Stowe":http://rubygeek.com/ / "Keith Gaddis":http://www.karmajunkie.com/
+speaker: "Nola Stowe":http://rubygeek.com/  - ruby-debug
+speaker: "Keith Gaddis":http://www.karmajunkie.com/ - Railsconf 2010 recap
+speaker:  you. If you were at Railsconf, please bring some learnings and share your perspective of the conf
 emcee: "Justin Britten":http://twitter.com/jbritten
 
 July
