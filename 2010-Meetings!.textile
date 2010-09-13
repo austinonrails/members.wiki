@@ -8,7 +8,7 @@ emcee: Damon Clinkscales
 February - Cancelled due to weather
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
-speaker:  Ethan Waldo
+speaker:  Ethan Waldo - TestJour
 emcee: ?
 
 March 16
@@ -18,7 +18,7 @@ Austin on Rails SXSW Happy Hour!
 March 23
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
-speaker:  Ethan Waldo
+speaker:  Ethan Waldo - TestJour
 emcee: Hayes Davis
 
 April 
