@@ -8,7 +8,7 @@ emcee: Damon Clinkscales
 February 
 program:  "Damon Clinkscales":http://blog.damonc.com/
 speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
-speaker:  "Ethan Waldo"
+speaker:  Ethan Waldo
 emcee: ?
 
 March
