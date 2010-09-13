@@ -1,55 +1,34 @@
-* "damon":http://twitter.com/damon
-* jimfreeze
-* austinrb
-* joshuabaer
-* otherinbox (hiring)
-* "mstephan":http://twitter.com/mstephan
-* "calcedon":http://twitter.com/calcedon (Coop)
-* "efalcao":http://twitter.com/efalcao (hiring)
-* gbailey
-* "hayafirst":http://twitter.com/hayafirst (looking)
-* "bdainton":http://twitter.com/bdainton
-* robertstapp (hiring  2009-12-10)
-* robmack
-* mrflip
-* "brianthecoder":http://twitter.com/brianthecoder
-* infochimps
-* roy_wright (looking)
-* dhruvbansal
-* "damoncali":http://twitter.com/damoncali
-* sadjester
-* "bchalstrom":http://twitter.com/bchalstrom
-* twmills
-* bdeter
-* therealadam (Dallas)
-* hayesdavis
-* "jdirt":http://twitter.com/jdirt
-* dan150
-* m_3 (hiring)
-* "steveodom":http://twitter.com/steveodom
-* lgharp
-* stevesanderson
-* wbruce
-* d_the_b
-* "mperham":http://twitter.com/mperham
-* manton
-* tomwiththeweath
-* "benhamill":http://twitter.com/benhamill
-* "sgharms":http://twitter.com/sgharms
-* "drapetomaniac":http://twitter.com/drapetomaniac
-* "benkimball":http://twitter.com/benkimball (freelance, looking)
-* "shadr":http://twitter.com/shadr
-* "robrasmussen":http://twitter.com/robrasmussen
-* "mirven":http://twitter.com/mirven
-* "jbritten":http://twitter.com/jbritten
-* "techpeace":http://twitter.com/techpeace (hiring)
-* "rickbenavidez":http://twitter.com/rickbenavidez
-* "ThinkBohemian":http://twitter.com/thinkbohemian
-* "ozmox":http://twitter.com/ozmox
-
-
-Names:
-* Nathan Zook
-* John U
-* Scott McCall (looking)
-* Joe Boutros (hiring)
+jimfreeze
+austinrb
+joshuabaer
+otherinbox (hiring)
+mstephan
+calcedon
+efalcao (hiring)
+gbailey
+bdainton
+robert stapp (looking)
+robmack
+mrflip
+infochimps
+roy_wright (looking)
+Joe Boutros (hiring)
+dhruvbansal
+damcali
+Scott McCall (looking)
+sadjester
+bchalstrom
+twmills
+bdeter
+therealadam (Dallas)
+Nathan Zook
+hayesdavis
+John U
+jdirt
+dan150
+m_3 (hiring)
+steveodom
+lgharp
+stevesanderson
+wbruce
+d_the_b
