@@ -1,4 +1,4 @@
-* damon
+* "damon":http://twitter.com/damon
 * jimfreeze
 * austinrb
 * joshuabaer
