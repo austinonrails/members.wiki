@@ -5,6 +5,7 @@ _Features:_
 # demonstrate an interest in a topic
 # express willingness to speak on a topic
 # show the topic list
+# indicate meeting date(s)
 # schedule a topic for a meeting date
 # add capistrano to the project
 # add a capistrano task for deploying to Passenger
