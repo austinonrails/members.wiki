@@ -8,7 +8,7 @@ _Features:_
 # add a new topic link/button also should be available on topic list after a topic is added
 # admin should have ability to delete a user (when a user is deleted by an admin, ask if their topics should be kept)
 # user should be able to delete themselves (keep their topics)
-# change sessions to use db
+<del>test</del>
 # when creating a topic, remember who created the topic
 # currently...to try to keep topics from being dupes, a number of things happen (all lower case, loses spaces, cuts off the 's').  I would like to see it let me enter what I want in the Topic field and maintain case and spaces, and then do something [what? :)] in the background to try to ward off dupes
 #* *"benkimball/members":http://github.com/benkimball/members* going to take a stab at making this cleaner
