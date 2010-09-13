@@ -40,7 +40,7 @@ emcee: "Justin Britten":http://twitter.com/jbritten
 July
 program: "Amy Unruh":http://twitter.com/amygdala
 speaker: ?
-emcee: Amy Unruh
+emcee: "Amy Unruh":http://twitter.com/amygdala
 
 August
 program: "Keith Gaddis":http://www.karmajunkie.com
@@ -50,7 +50,7 @@ emcee: "Keith Gaddis":http://www.karmajunkie.com
 September
 program: "Steve Sanderson":http://stevesanderson.com/
 speaker: ?
-emcee: Steve Sanderson
+emcee: Steve Sanderson":http://stevesanderson.com/
 
 October
 program: ?
