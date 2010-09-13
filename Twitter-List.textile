@@ -35,6 +35,7 @@
 * "benhamill":http://twitter.com/benhamill
 * "sgharms":http://twitter.com/sgharms
 * "drapetomaniac":http://twitter.com/drapetomaniac
+* "benkimball":http://twitter.com/benkimball (freelance, looking)
 
 Names:
 * Nathan Zook
