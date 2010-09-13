@@ -5,7 +5,7 @@ Each talk will be no more than 10 minutes.
 your name, twitter handle, topic
 1. Steve Odom, steveodom, Gelato: a new flavor in online dating
 2. Justin Britten, jbritten, Beaker5.com - Building a Rails app in under 12 hours
-3.
+3. Mike Perham, mperham, Using Chef to automate System Administration
 4.
 5.
 6.
