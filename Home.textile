@@ -11,7 +11,9 @@ _Features:_
 # change sessions to use db
 # when creating a topic, remember who created the topic
 # currently...to try to keep topics from being dupes, a number of things happen (all lower case, loses spaces, cuts off the 's').  I would like to see it let me enter what I want in the Topic field and maintain case and spaces, and then do something [what? :)] in the background to try to ward off dupes
+#* *"benkimball/members":http://github.com/benkimball/members* going to take a stab at making this cleaner
 # I forgot my password, is there a way to reset it / be reminded?
+#* *"benkimball/members":http://github.com/benkimball/members* going to take a stab at this too
 
 
 _Blue Sky:_
