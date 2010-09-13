@@ -1,0 +1,13 @@
+* "Haml/Sass":https://peepcode.com/products/haml-and-sass Though the screencast did not totally sell me on Haml/Sass, it did go a long way towards explaining what they are and why I might like them. (not free)
+* "Unused CSS":http://railscasts.com/episodes/180-finding-unused-css Because damn but one's stylesheets folder gets huge and hairy over time.
+* Sandi Metz speaking on SOLID Object Oriented Design.
+** "video":http://goruco2009.confreaks.com/30-may-2009-15-40-solid-object-oriented-design-sandi-metz.html
+** "slides":http://skmetz.home.mindspring.com/img28.html
+* "UI fundamentals for programmers talk":http://37signals.com/svn/posts/1952-i-gave-a-talk-on-ui-fundamentals-for-programmers
+* "Railscasts":http://railscasts.com (a whole lot of videos on Rails)
+* "The NewRelic Scaling Rails series of videos":http://railslab.newrelic.com/scaling-rails
+* "Scaling Rails Applications in the Cloud":http://www.subelsky.com/2009/03/scaling-rails-in-cloud-with-audio.html Mike Subelsky from "OtherInbox", whatever the hell that is
+* "YUI Theater":http://developer.yahoo.com/yui/theater Many videos.  The Douglas Crockford talks on Javascript (there are too many to list here) are very nice
+** "Git":http://developer.yahoo.com/yui/theater/video.php?v=prestonwerner-github
+** "HTML 5":http://developer.yahoo.com/yui/theater/video.php?v=neuberg-html5
+*** "Slides":http://codinginparadise.org/presentations/intro_html5.pdf
