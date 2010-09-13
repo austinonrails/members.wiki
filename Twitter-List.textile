@@ -43,6 +43,7 @@
 * "mirven":http://twitter.com/mirven
 * "jbritten":http://twitter.com/jbritten
 * "techpeace":http://twitter.com/techpeace
+* "rickbenavidez":http://twitter.com/rickbenavidez
 
 Names:
 * Nathan Zook
