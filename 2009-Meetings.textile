@@ -13,5 +13,5 @@ Wynn Netherland - "MongoDB"
 
 _September 22_
 
-Allen Walker - Authlogic & Auth_Helpers
+Allen Walker - "Authlogic & Auth_Helpers"
 Blake Mizerany - "Sinatra Extensions & Heroku Platform/Deployment"
