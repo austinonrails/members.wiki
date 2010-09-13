@@ -50,7 +50,7 @@ emcee: "Keith Gaddis":http://www.karmajunkie.com
 September
 program: "Steve Sanderson":http://stevesanderson.com/
 speaker: ?
-emcee: Steve Sanderson":http://stevesanderson.com/
+emcee: "Steve Sanderson":http://stevesanderson.com/
 
 October
 program: ?
