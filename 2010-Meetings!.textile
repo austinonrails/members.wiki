@@ -43,7 +43,7 @@ speaker: ?
 emcee: Amy Unruh
 
 August
-program: ?
+program: "Keith Gaddis":http://www.karmajunkie.com
 speaker: ?
 emcee: ?
 
