@@ -1,13 +1,5 @@
 _Bugs:_
 
-# allow spaces in topics text (they seem to get lost)
-jbritten: This is to help prevent duplicate topics
-# topics lose their case and are converted to lowercase. they shouldn't.
-jbritten: This is to help prevent duplicate topics
-# topics seem to be listed in no particular order.  are they?
-jbritten: They are ordered by highest interest first
-# when creating a new topic that ends in 's', the 's' seems to get chopped off? odd.
-jbritten: This is to help prevent duplicate topics
 # when saving a user profile, the password shouldn't be required to be filled in.  should only do confirm if something is present in the field (otherwise ignore it)
 
 _Features:_
@@ -17,6 +9,7 @@ _Features:_
 # user should be able to delete themselves (keep their topics)
 # change sessions to use db
 # when creating a topic, remember who created the topic
+# currently...to try to keep topics from being dupes, a number of things happen (all lower case, loses spaces, cuts off the 's').  I would like to see it let me enter what I want in the Topic field and maintain case and spaces, and then do something [what? :)] in the background to try to ward off dupes
 
 
 _Blue Sky:_
