@@ -15,3 +15,13 @@ _September 22_
 
 Allen Walker - "Authlogic & Auth_Helpers"
 Blake Mizerany - "Sinatra Extensions & Heroku Platform/Deployment"
+
+_August_
+
+_July_
+
+_June 23_ 
+
+"Blog post":http://austinonrails.org/past/2009/6/17/meeting_tuesday_june_23_2009_79_pm/
+Matt Buck - "How I Roll: A Cucumber/git Workflow
+Flip Kromer - "Processing Large Datasets with Ruby and Hadoop"
