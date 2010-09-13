@@ -13,9 +13,11 @@ jbritten: This is to help prevent duplicate topics
 _Features:_
 
 # add a new topic link/button also should be available on topic list after a topic is added
-# admin should have ability to delete a user
-# user should be able to delete themselves
+# admin should have ability to delete a user (when a user is deleted by an admin, ask if their topics should be kept)
+# user should be able to delete themselves (keep their topics)
 # change sessions to use db
+# when creating a topic, remember who created the topic
+
 
 _Blue Sky:_
 # indicate meeting date(s)
