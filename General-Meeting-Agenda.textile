@@ -1,0 +1,19 @@
+6:30-6:45 speaker greet & A/V setup test
+6:45-7:00 mingling
+7:00-7:15 Welcome and Announcements
+Welcome - Welcome to Austin on Rails, thanks for coming out
+Introduction - Emcee introduces themselves, who they are, how long they've been attending, job role, experience with Rails, etc.
+Round the Room (optional) - Go around the room and ask people to quickly state:  who they are & what brought them here  (can be good for icebreaking and helping people find each other for followup chats)
+Polls - Who is looking for Rails positions?  (show of hands)   Who knows of Rails positions or is hiring? (show of hands)
+Housekeeping - Explain where the bathrooms are, describe basic Agenda, thank OtherInbox/Datran for hosting
+Agenda - Outline the basic flow of the meeting: Announcements, Speaker 1, Break / Raffle, Speaker 2, Closing, Adjourn to BD Riley's for Socialization Practice
+7:15-8  Speaker 1  (including q&a, so the target for a full-length speaker slot should be 35-40 minutes, plus 5-10 mins for questions)
+8:00-8:15  Bathroom break, brief social interaction, raffle
+Raffle
+Open up a browser window to http://rafflr.grokl.com/raffles/new and make a new raffle
+Have attendees who wish to be in the raffle enter their names in the box
+Before you run the raffle, copy the names to a temp text file (just in case the network craps out at an inopportune moment)
+Run the raffle - You can actually have multiple winners in a single run. The protocol should be from left to right/top to bottom, the person gets to pick from the available prizes.  Hand out prizes as they are selected by the winners.  Prizes are generally books provided by our technical publisher friends:  Sitepoint, Pragmatic, O'Reilly, and Addison Wesley.
+8:15   Herd the cats.  Use advanced shouting techniques or obscure whistles if you must.
+8:15-9:00 Speaker 2
+9:00 Closing - Repeat the thanks for coming and mention that we now adjourn to BD Riley's for good conversation and beverages.   Down the Brazos hill and take a left on 6th.  It's on the left.
