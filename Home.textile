@@ -1,6 +1,6 @@
 _Features:_
 
-# add a new topic link/button also should be available on topic list
+# add a new topic link/button also should be available on topic list after a topic is added
 # admin should have ability to delete a user
 # user should be able to delete themselves
 # indicate meeting date(s)
