@@ -3,6 +3,7 @@ h3. Good Sources for Multiple Videos
 * "Railscasts":http://railscasts.com (a whole lot of videos on Rails)
 * "Peepcode Screencasts (not free)":http://peepcode.com High quality, paid-for screencasts covering a range of topics.
 * "BDDCasts":http://bddcasts.com/ I can't really vouch for their quality, but someone might find their Rspec, Cucumber, Webrat, Selenium casts useful.
+* "WindyCity Rails 2009 Videos":http://windycityrails.org/videos
 
 h3. UI/Views/Templating Languages
 * "Haml/Sass":https://peepcode.com/products/haml-and-sass Though the screencast did not totally sell me on Haml/Sass, it did go a long way towards explaining what they are and why I might like them. (not free)
@@ -13,7 +14,7 @@ h3. UI/Views/Templating Languages
 
 h3. Programming Concepts
 * "MetaProgramming: Extending Ruby for Fun and Profit":http://www.infoq.com/presentations/metaprogramming-ruby, by Dave Thomas -- This is a great introduction to how Ruby works and the value of having open classes. (Page wasn't working in Firefox when this link was posted.)
-* "Dave Thomas - The Ruby Object Model":http://scotland-on-rails.s3.amazonaws.com/2A04_DaveThomas-SOR.mp4  _(basically a condensed version of his PragProg screencasts on the subject)_
+* "Dave Thomas - The Ruby Object Model":http://scotland-on-rails.s3.amazonaws.com/2A04_DaveThomas-SOR.mp4  Basically a condensed version of his PragProg screencasts on the subject
 * "Sandi Metz speaking on SOLID Object Oriented Design.":http://goruco2009.confreaks.com/30-may-2009-15-40-solid-object-oriented-design-sandi-metz.html
 ** "slides":http://skmetz.home.mindspring.com/img28.html
 
