@@ -7,6 +7,6 @@ your name, twitter handle, topic
 2. Justin Britten, jbritten, Beaker5.com - Building a Rails app in under 12 hours
 3. Mike Perham, mperham, Using Chef to automate System Administration
 4. Niran Babalola, niran, SitesInCommon: Helping internet addicts meet each other in person
-5.
+5. Hayes Davis, hayesdavis, Quick into to Sphinx and Thinking Sphinx for fulltext search
 6.
 7.
