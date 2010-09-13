@@ -57,10 +57,10 @@ speaker: ?
 emcee: "Steve Sanderson":http://stevesanderson.com/
 
 October
-program: ?
+program: "Ethan Waldo":http://openphin.blogspot.com/
 speaker: ?
 speaker: ?
-emcee: ?
+emcee: "Ethan Waldo":http://openphin.blogspot.com/
 
 November
 program: ?
