@@ -1,0 +1,62 @@
+January 26:
+program:  Damon Clinkscales
+speaker: Mike Perham - EventMachine
+speaker: Michael Bernstein - Performance/Ruby/Rails
+emcee: Damon Clinkscales
+
+February 
+program:  Damon Clinkscales
+speaker: Wynn Netherland - CSS Frameworks
+speaker:  Hayes Davis?
+emcee: ?
+
+March
+
+Austin on Rails SXSW Happy Hour (I hope)
+
+April 
+program:
+speaker:  Harper Reed?
+speaker:
+emcee:
+
+May
+program: Justin Britten
+speaker: ?
+emcee: Justin Britten
+
+June
+program: ?
+speaker: ?
+emcee: ?
+
+July
+program: Amy Unruh
+speaker: ?
+emcee: Amy Unruh
+
+August
+program: ?
+speaker: ?
+emcee: ?
+
+September
+program: Steve Sanderson
+speaker: ?
+emcee: Steve Sanderson
+
+October
+program: ?
+speaker: ?
+speaker: ?
+emcee: ?
+
+November
+program: ?
+speaker: ?
+speaker: ?
+emcee: ?
+
+December
+
+Holiday Party
