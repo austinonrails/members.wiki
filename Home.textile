@@ -1,6 +1,6 @@
 _Bugs:_
 
-# when saving a user profile, the password shouldn't be required to be filled in.  should only do confirm if something is present in the field (otherwise ignore it)
+# when saving a user profile, the password shouldn't be required to be filled in.  should only do confirm/attempt save if something is present in the field (otherwise ignore it)
 # when you attempt to log in with invalid credentials, an error message saying as much should display.
 
 _Features:_
