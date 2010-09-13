@@ -1,14 +1,8 @@
 _Features:_
-(either for the Members app or a new app that relies on the member database)
 
-# add a new topic
-# demonstrate an interest in a topic
-# express willingness to speak on a topic
-# show the topic list
+# add a new topic link/button also should be available on topic list
+# admin should have ability to delete a user
+# user should be able to delete themselves
 # indicate meeting date(s)
 # schedule a topic for a meeting date
-# add capistrano to the project
-# add a capistrano task for deploying to Passenger
 # change sessions to use db
-# during capistrano setup, copy the akismet key to the server, during deploy move it to the right place
-# during capistrano setup, copy the db creds to the server, during deploy move them to the right place
