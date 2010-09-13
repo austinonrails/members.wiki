@@ -4,7 +4,6 @@
 
 # Justin Britten
 # Hayes Davis
-# Joshua Baer
 # Michael Bernstein
 # Ben "Sure, Why Not" Hamill
 # Rob Mack
