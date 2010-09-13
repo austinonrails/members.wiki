@@ -1,13 +1,15 @@
+"YUI Theater":http://developer.yahoo.com/yui/theater Many videos. The Douglas Crockford talks on Javascript (there are too many to list here) are very nice
+
 January 26:
-program:  Damon Clinkscales
-speaker: Mike Perham - EventMachine
-speaker: Michael Bernstein - Performance/Ruby/Rails
+program:  "Damon Clinkscales":http://blog.damonc.com/
+speaker: "Mike Perham":http://mikeperham.com - EventMachine
+speaker: "Michael Bernstein":http://www.michaelbernstein.info/ - Performance/Ruby/Rails
 emcee: Damon Clinkscales
 
 February 
-program:  Damon Clinkscales
-speaker: Wynn Netherland - CSS Frameworks
-speaker:  Hayes Davis?
+program:  "Damon Clinkscales":http://blog.damonc.com/
+speaker: "Wynn Netherland":http://wynnnetherland.com/ - CSS Frameworks
+speaker:  "Hayes Davis":http://hayesdavis.net/ ?
 emcee: ?
 
 March
@@ -16,22 +18,22 @@ Austin on Rails SXSW Happy Hour (I hope)
 
 April 
 program:
-speaker:  Harper Reed?
+speaker:  "Harper Reed":http://harperreed.org/ ?
 speaker:
 emcee:
 
 May
-program: Justin Britten
+program: "Justin Britten":http://www.justinbritten.com/
 speaker: ?
 emcee: Justin Britten
 
 June
-program: ?
+program: "Brian Piercy":http://twitter.com/brianpiercy
 speaker: ?
-emcee: ?
+emcee: Brian Piercy
 
 July
-program: Amy Unruh
+program: "Amy Unruh":http://twitter.com/amygdala
 speaker: ?
 emcee: Amy Unruh
 
@@ -41,7 +43,7 @@ speaker: ?
 emcee: ?
 
 September
-program: Steve Sanderson
+program: "Steve Sanderson":http://stevesanderson.com/
 speaker: ?
 emcee: Steve Sanderson
 
