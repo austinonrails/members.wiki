@@ -64,7 +64,8 @@ emcee: "Ethan Waldo":http://openphin.blogspot.com/
 
 November
 program: Damon Clinkscales
-speaker: None.  Whut? We're hosting a Peer-to-Peer Learning night.
+speaker: Jeffrey Taylor - Off the Rails - Database Tips
+speaker: Bobby Potter - Resque
 emcee: Damon Clinkscales
 
 December
