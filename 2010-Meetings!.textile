@@ -64,8 +64,8 @@ emcee: "Ethan Waldo":http://openphin.blogspot.com/
 
 November
 program: Damon Clinkscales
-speaker: Jeffrey Taylor - Off the Rails - Database Tips
-speaker: Bobby Potter - Resque
+speaker: Jeffrey Taylor - 'Off the Rails' Database Tips
+speaker: Erik Debill - Arduino for Rubyists!
 emcee: Damon Clinkscales
 
 December
