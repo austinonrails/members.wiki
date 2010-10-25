@@ -58,8 +58,8 @@ emcee: "Steve Sanderson":http://stevesanderson.com/
 
 October
 program: "Ethan Waldo":http://openphin.blogspot.com/
-speaker: Ethan Waldo & Rich Boldway - iPhone Development with PhoneGap and Cross-Origin Resource Sharing
-speaker: ?
+speaker:  Rich Boldway & Andrew Duhan - iPhone Development with PhoneGap and Cross-Origin Resource Sharing
+speaker: Chris Continanza - Unbundling the Mysteries of the Bundler
 emcee: "Ethan Waldo":http://openphin.blogspot.com/
 
 November
