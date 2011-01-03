@@ -1,8 +1,8 @@
 January
-planner:
-speaker 1:
-speaker 2:
-emcee: 
+planner: Damon C.
+speaker 1: Mason Hale & son
+speaker 2: Mattt 
+emcee: Damon C.
 
 
 February
