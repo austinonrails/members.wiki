@@ -6,10 +6,10 @@ emcee: Damon C.
 
 
 February
-planner:
+planner: Tim Tyrrell
 speaker 1:
 speaker 2:
-emcee: 
+emcee: Tim Tyrrell
 
 March
 
