@@ -7,8 +7,8 @@ emcee: Damon C.
 
 February
 planner: Tim Tyrrell
-speaker 1:
-speaker 2:
+speaker 1: Keith Gaddis
+speaker 2: Tim Tyrrell
 emcee: Tim Tyrrell
 
 March
