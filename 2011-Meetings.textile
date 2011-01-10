@@ -22,10 +22,10 @@ speaker 2:
 emcee: Dave Rupert
 
 May
-planner:
+planner:  Adam Michela
 speaker 1:
 speaker 2:
-emcee: 
+emcee: Adam Michela
 
 June
 planner:
