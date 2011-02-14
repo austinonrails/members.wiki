@@ -34,7 +34,7 @@ speaker 2:
 emcee: 
 
 July
-planner:
+planner:  Scott Bellware?
 speaker 1:
 speaker 2:
 emcee: 
