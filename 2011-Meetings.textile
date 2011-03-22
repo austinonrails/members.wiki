@@ -34,7 +34,7 @@ speaker 2:
 emcee: 
 
 July
-planner:  
+planner:  Damon Clinkscales
 speaker 1:
 speaker 2:
 emcee: 
