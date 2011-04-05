@@ -23,8 +23,8 @@ emcee: Dave Rupert
 
 May
 planner:  Adam Michela
-speaker 1:
-speaker 2:
+speaker 1: Adam Michela
+speaker 2: Bill Doughty
 emcee: Adam Michela
 
 June
