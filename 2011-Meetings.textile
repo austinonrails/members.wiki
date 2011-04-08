@@ -17,8 +17,8 @@ Austin on Rails SXSW Happy Hour!
 
 April 
 planner: Dave Rupert
-speaker 1: 
-speaker 2:
+speaker 1: Richard Schneeman
+speaker 2: Dave Rupert, Adam Michela
 emcee: Dave Rupert
 
 May
@@ -28,14 +28,14 @@ speaker 2: Bill Doughty
 emcee: Adam Michela
 
 June
-planner: Scott Bellware?
+planner: Scott Bellware
 speaker 1:
 speaker 2:
 emcee: 
 
 July
 planner:  Damon Clinkscales
-speaker 1:
+speaker 1: 
 speaker 2:
 emcee: 
 
