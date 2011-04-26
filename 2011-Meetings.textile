@@ -40,10 +40,10 @@ speaker 2:
 emcee: Damon Clinkscales
 
 August
-planner:
+planner: Keith Gaddis
 speaker 1:
 speaker 2:
-emcee: 
+emcee: Keith Gaddis
 
 September
 planner:
