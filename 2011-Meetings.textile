@@ -37,7 +37,7 @@ July
 planner:  Damon Clinkscales
 speaker 1: Damon Clinkscales
 speaker 2:
-emcee: 
+emcee: Damon Clinkscales
 
 August
 planner:
