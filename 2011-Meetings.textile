@@ -46,10 +46,10 @@ speaker 2:
 emcee: Keith Gaddis
 
 September
-planner:
+planner: Steve Sanderson
 speaker 1:
 speaker 2:
-emcee: 
+emcee: Steve Sanderson
 
 October
 planner:
