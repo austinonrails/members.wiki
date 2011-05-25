@@ -2,10 +2,10 @@ July 2011:
 Infochimps
 
 June 2011:
-PeopleAdmin
+PeopleAdmin (Drinks: CabForward and Engine Yard)
 
 May 2011:
-Capital Thought
+Capital Thought (Drinks: Involver)
 
 April 2011:
 Rackspace
