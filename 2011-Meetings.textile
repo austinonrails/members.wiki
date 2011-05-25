@@ -29,14 +29,14 @@ emcee: Adam Michela
 
 June
 planner: Scott Bellware
-speaker 1:
-speaker 2:
+speaker 1:  Scott Bellware
+speaker 2:  Keith Gaddis
 emcee: 
 
 July
 planner:  Damon Clinkscales
 speaker 1: Damon Clinkscales
-speaker 2:
+speaker 2: **Pending**
 emcee: Damon Clinkscales
 
 August
