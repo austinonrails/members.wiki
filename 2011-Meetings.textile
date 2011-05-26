@@ -41,7 +41,7 @@ emcee: Damon Clinkscales
 
 August
 planner: Keith Gaddis
-speaker 1:
+speaker 1: EngineYard
 speaker 2:
 emcee: Keith Gaddis
 
