@@ -52,10 +52,10 @@ speaker 2:
 emcee: Steve Sanderson
 
 October
-planner:
+planner: Ethan Waldo
 speaker 1:
 speaker 2:
-emcee: 
+emcee: Ethan Waldo
 
 November
 planner:
