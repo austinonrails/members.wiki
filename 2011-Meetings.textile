@@ -58,10 +58,10 @@ speaker 2:
 emcee: Ethan Waldo
 
 November
-planner:
+planner:Jennifer Gandy
 speaker 1:
 speaker 2:
-emcee: 
+emcee: Jennifer Gandy
 
 December
 
