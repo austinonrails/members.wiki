@@ -41,8 +41,8 @@ emcee: Damon Clinkscales
 
 August
 planner: Keith Gaddis
-speaker 1: EngineYard
-speaker 2:
+speaker 1: EngineYard—Richard Schneeman, Rails Antipatterns
+speaker 2: Mass Relevance—Eric Falcao, "Scaling Rails with Varnish: how to serve thousands of requests per second per server"
 emcee: Keith Gaddis
 
 September
