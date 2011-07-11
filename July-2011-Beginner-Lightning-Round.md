@@ -11,4 +11,4 @@ suggested topics (possible) with no speaker:
 
 1. Rails 3.1 asset pipeline (suggested by Dave Rupert)
 2. Code conventions (suggested by Michael Minter, who is considering speaking)
-3. ?
+3. Testing basics (TDD)... (suggested by Andre Ortiz)
