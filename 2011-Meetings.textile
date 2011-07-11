@@ -35,8 +35,8 @@ emcee:
 
 July
 planner:  Damon Clinkscales
-speaker 1: Damon Clinkscales
-speaker 2: **Pending**
+speaker 1: Beginner Lightning Talks
+speaker 2: Anthony Lewis - Security in Rails
 emcee: Damon Clinkscales
 
 August
