@@ -53,14 +53,14 @@ emcee: Steve Sanderson
 
 October
 planner: Ethan Waldo
-speaker 1:
-speaker 2:
+beginner:
+intermediate/advanced:
 emcee: Ethan Waldo
 
 November
 planner:Jennifer Gandy
-speaker 1:
-speaker 2:
+beginner:
+intermediate/advanced:
 emcee: Jennifer Gandy
 
 December
