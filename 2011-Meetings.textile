@@ -39,30 +39,30 @@ speaker 1: Beginner Lightning Talks
 speaker 2: Anthony Lewis - Security in Rails
 emcee: Damon Clinkscales
 
-August
+August (Buffalo Billiards on 6th)
 planner: Keith Gaddis
 beginner: EngineYard—Richard Schneeman, Rails Antipatterns
 intermediate/advanced: Mass Relevance—Eric Falcao, "Scaling Rails with Varnish: how to serve thousands of requests per second per server"
 emcee: Keith Gaddis
 
-September
+September (Buffalo Billiards on 6th)
 planner: Steve Sanderson
-beginner:
-intermediate/advanced: Adam Keys / Rails and Cassandra
+beginner: ?
+intermediate/advanced: ?
 emcee: Steve Sanderson
 
-October
+October (Buffalo Billiards on 6th)
 planner: Ethan Waldo
 beginner:
 intermediate/advanced:
 emcee: Ethan Waldo
 
-November
+November (Buffalo Billiards on 6th)
 planner:Jennifer Gandy
 beginner:
 intermediate/advanced:
 emcee: Jennifer Gandy
 
-December
+December (Buffalo Billiards on 6th)
 
 Holiday Party
