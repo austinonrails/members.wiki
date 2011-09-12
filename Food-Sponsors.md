@@ -1,3 +1,8 @@
+September 2011:
+
+Appetizers: ?
+Socialization Practice: ?
+
 August 2011:
 Appetizers: Austin Ventures
 Socialization Practice: ?
