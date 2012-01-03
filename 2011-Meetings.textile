@@ -58,10 +58,10 @@ intermediate/advanced:
 emcee: Ethan Waldo
 
 November (Buffalo Billiards on 6th)
-planner:
-beginner:
-intermediate/advanced:
-emcee: 
+planner: Damon Clinkscales
+beginner: Tyler Hobbs, DataStax
+intermediate/advanced: Adam Keys, Gowalla
+emcee: Damon Clinkscales
 
 December (Buffalo Billiards on 6th)
 
