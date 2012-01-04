@@ -2,8 +2,8 @@ January 2012
 
 Planner: Keith Gaddis
 Emcee: Keith Gaddis
-Beginner Talk: TBA
-Advanced Talk: Keith Gaddis
+Beginner Talk: Marcus Mateus, Backgrounding
+Advanced Talk: Keith Gaddis, Lossless data with event sourcing
 
 February 2012
 
