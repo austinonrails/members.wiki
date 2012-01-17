@@ -31,13 +31,7 @@ Austin on Rails SXSW Happy Hour!
 
 ## April 2012
 
-Planner: Damon Clinkscales
-
-Emcee:  Damon Clinkscales
-
-Beginner Talk: TBD
-
-Advanced Talk: TBD
+RailsConf!
 
 ## May 2012
 
