@@ -35,9 +35,9 @@ RailsConf!
 
 ## May 2012
 
-Planner: ?
+Planner: Tim Tyrrell
 
-Emcee:  
+Emcee:  Tim Tyrrell
 
 Beginner Talk: 
 
