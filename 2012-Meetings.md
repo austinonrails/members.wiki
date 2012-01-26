@@ -31,7 +31,7 @@ Austin on Rails SXSW Happy Hour!
 
 ## April 2012
 
-RailsConf!
+Austin on Rails RailsConf Happy Hour!
 
 ## May 2012
 
