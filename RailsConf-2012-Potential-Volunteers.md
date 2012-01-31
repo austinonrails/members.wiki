@@ -1,4 +1,4 @@
-# General Volunteer List
+# Austin on Rails General RailsConf Volunteer List
 
 **Please add your name here if you can volunteer to help Austin with RailsConf:**
 
