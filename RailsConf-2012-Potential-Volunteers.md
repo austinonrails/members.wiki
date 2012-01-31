@@ -27,7 +27,7 @@
 ### RailsConf 5K (volunteers needed: 10)
 
 * Jeff Linwood (@jefflinwood, organizer)
-* 
+* Prakash Murthy (@_prakash)
 * 
 * 
 
