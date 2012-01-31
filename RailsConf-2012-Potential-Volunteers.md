@@ -3,7 +3,7 @@
 **Please add your name here if you can volunteer to help Austin with RailsConf:**
 
 * Jason Novek
-*
+* 
 * 
 * 
 
