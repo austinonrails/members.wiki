@@ -8,7 +8,7 @@
 * Chap Ambrose (@chapambrose)
 * Jeff Linwood (@jefflinwood)
 * Ron Evans (@deadprogram)
-* 
+* Tim Liner (@trliner)
 * 
 
 
@@ -54,6 +54,7 @@
 * @steveodom
 * @cebailey
 * @jugglebird
+* @trliner
 
 
 ***
