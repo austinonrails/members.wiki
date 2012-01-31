@@ -1,12 +1,14 @@
 # General Volunteer List
 
+**Please add your name here if you can volunteer to help Austin with RailsConf:**
+
 * Jason Novek
 
 
 
 ***
 
-**Please add your name next to particular sections where you can volunteer:**
+**Please ALSO add your name next to particular sections where you can volunteer:**
 
 ## At Community Events before RailsConf
 
