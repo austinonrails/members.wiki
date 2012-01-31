@@ -19,7 +19,19 @@
 ### Ignite RailsConf
 
 ### Kids Ruby Day Mentor
-
+* @damon
+* @robmack
+* @deadprogram
+* @kidsruby
+* @stevesanderson
+* @austingunter
+* @twelvelabs
+* @saranyan
+* @earth2travis
+* @redsparklabs
+* @steveodom
+* @cebailey
+* @jugglebird
 
 
 ***
