@@ -31,7 +31,13 @@
 * 
 * 
 
-### Ignite RailsConf (volunteers needed: 10)
+### Ignite RailsConf (volunteers needed: 5)
+
+* Yair Flicker (@yairflicker, organizer)
+* Damon Clinkscales (@damon, organizer)
+*
+*
+*
 
 
 ### Kids Ruby Day Mentor (volunteers needed: 30+)
