@@ -3,7 +3,11 @@
 **Please add your name here if you can volunteer to help Austin with RailsConf:**
 
 * Jason Novek
-* 
+* Damon Clinkscales (@damon)
+* Rob Mack (@robmack)
+* Chap Ambrose (@chapambrose)
+* Jeff Linwood (@jefflinwood)
+* Ron Evans (@deadprogram)
 * 
 * 
 
@@ -16,11 +20,21 @@
 
 ### Talk-To-A-Local Hotline
 
-### RailsConf 5K
+* Chap Ambrose (@chapambrose, organizer)
+* 
+* 
 
-### Ignite RailsConf
+### RailsConf 5K (volunteers needed: 10)
 
-### Kids Ruby Day Mentor
+* Jeff Linwood (@jefflinwood, organizer)
+* 
+* 
+* 
+
+### Ignite RailsConf (volunteers needed: 10)
+
+
+### Kids Ruby Day Mentor (volunteers needed: 30+)
 * @damon
 * @robmack
 * @deadprogram
@@ -40,14 +54,21 @@
 
 ## At Community Events During RailsConf
 
-### Stay-With-A-Local Host
+### Stay-With-A-Local Host (volunteers needed: 10? 20?  Baltimore hosted 12)
 
-### BohConf
+### BohConf  (volunteers needed: 5)
+
+* Yair Flicker (@yairflicker, organizer)
+* Damon Clinkscales (@damon, organizer)
+*
+*
+*
 
 ***
 
-## At RailsConf
+## At RailsConf (volunteers needed: 10?)
 
 (help Ruby Central where needed)
 
 * Jason Novek
+
