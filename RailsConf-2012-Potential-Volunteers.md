@@ -45,4 +45,7 @@
 ***
 
 ## At RailsConf
+
 (help Ruby Central where needed)
+
+* Jason Novek
