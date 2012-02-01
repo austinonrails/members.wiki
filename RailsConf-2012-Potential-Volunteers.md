@@ -78,4 +78,5 @@
 (help Ruby Central where needed)
 
 * Jason Novek
+* Tim Tyrrell (@timtyrrell)
 
