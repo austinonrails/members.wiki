@@ -10,7 +10,7 @@
 * Ron Evans (@deadprogram)
 * Tim Liner (@trliner)
 * Michael Powell (@powellmap)
-
+* Jesse Wolgamott (@jwo)
 
 ***
 
@@ -35,7 +35,7 @@
 
 * Yair Flicker (@yairflicker, organizer)
 * Damon Clinkscales (@damon, organizer)
-*
+* Jesse Wolgamott (@jwo)
 *
 *
 
