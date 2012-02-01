@@ -9,7 +9,7 @@
 * Jeff Linwood (@jefflinwood)
 * Ron Evans (@deadprogram)
 * Tim Liner (@trliner)
-* 
+* Michael Powell (@powellmap)
 
 
 ***
@@ -79,4 +79,5 @@
 
 * Jason Novek
 * Tim Tyrrell (@timtyrrell)
+* Michael Powell (@powellmap)
 
