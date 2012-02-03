@@ -11,6 +11,7 @@
 * Tim Liner (@trliner)
 * Michael Powell (@powellmap)
 * Jesse Wolgamott (@jwo)
+* Travis Swicegood (@tswicegood)
 
 ***
 
@@ -36,7 +37,7 @@
 * Yair Flicker (@yairflicker, organizer)
 * Damon Clinkscales (@damon, organizer)
 * Jesse Wolgamott (@jwo)
-*
+* Travis Swicegood (@tswicegood)
 *
 
 
@@ -80,4 +81,5 @@
 * Jason Novek
 * Tim Tyrrell (@timtyrrell)
 * Michael Powell (@powellmap)
+* Travis Swicegood (@tswicegood)
 
