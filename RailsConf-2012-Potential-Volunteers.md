@@ -12,6 +12,7 @@
 * Michael Powell (@powellmap)
 * Jesse Wolgamott (@jwo)
 * Travis Swicegood (@tswicegood)
+* Phil Ripperger (@pdsphil)
 
 ***
 
@@ -38,7 +39,7 @@
 * Damon Clinkscales (@damon, organizer)
 * Jesse Wolgamott (@jwo)
 * Travis Swicegood (@tswicegood)
-*
+* Phil Ripperger (@pdsphil)
 
 
 ### Kids Ruby Day Mentor (volunteers needed: 30+)
