@@ -26,7 +26,7 @@
 * 
 * 
 
-### RailsConf 5K (volunteers needed: 10)
+### RailsConf 5K (volunteers needed: 5)
 
 * Jeff Linwood (@jefflinwood, organizer)
 * Prakash Murthy (@_prakash)
@@ -64,6 +64,10 @@
 ## At Community Events During RailsConf
 
 ### Stay-With-A-Local Host (volunteers needed: 10? 20?  Baltimore hosted 12)
+
+* 
+* 
+* 
 
 ### BohConf  (volunteers needed: 5)
 
