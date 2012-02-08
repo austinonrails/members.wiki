@@ -5,6 +5,7 @@
 * Jason Novek
 * Damon Clinkscales (@damon)
 * Rob Mack (@robmack)
+* Barry Cox (@rubyminer)
 * Chap Ambrose (@chapambrose)
 * Jeff Linwood (@jefflinwood)
 * Ron Evans (@deadprogram)
@@ -43,6 +44,7 @@
 * Jesse Wolgamott (@jwo)
 * Travis Swicegood (@tswicegood)
 * Phil Ripperger (@pdsphil)
+* Barry Cox (@rubyminer)
 
 
 ### Kids Ruby Day Mentor (volunteers needed: 30+)
@@ -78,7 +80,7 @@
 
 * Yair Flicker (@yairflicker, organizer)
 * Damon Clinkscales (@damon, organizer)
-*
+* 
 *
 *
 
@@ -90,6 +92,7 @@
 
 * Jason Novek
 * Tim Tyrrell (@timtyrrell)
+* Barry Cox (@rubyminer)
 * Michael Powell (@powellmap)
 * Travis Swicegood (@tswicegood)
 
