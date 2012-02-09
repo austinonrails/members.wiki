@@ -24,11 +24,13 @@
 
 ## At Community Events before RailsConf
 
-### Talk-To-A-Local Hotline
+### [Talk-To-A-Local Hotline](http://railsconf.pockethotline.com/)
 
 * Chap Ambrose (@chapambrose, organizer)
-* 
-* 
+* Charles Lowell
+* Mason Hale
+* Trevor Rosen
+* [Learn more and signup to answer calls](http://railsconf.pockethotline.com/volunteer)
 
 ### RailsConf 5K (volunteers needed: 5)
 
@@ -95,4 +97,3 @@
 * Barry Cox (@rubyminer)
 * Michael Powell (@powellmap)
 * Travis Swicegood (@tswicegood)
-
