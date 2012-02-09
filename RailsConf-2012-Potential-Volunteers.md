@@ -74,9 +74,9 @@
 
 ### Stay-With-A-Local Host (volunteers needed: 10? 20?  Baltimore hosted 12)
 
-* 
-* 
-* 
+* Chap Ambrose
+* Ruby Ku & Richard Schneeman
+* Mando
 
 ### BohConf  (volunteers needed: 5)
 
