@@ -14,7 +14,7 @@
 * Jesse Wolgamott (@jwo)
 * Travis Swicegood (@tswicegood)
 * Phil Ripperger (@pdsphil)
-* Matthew Wire (@mattwire)
+* 
 * 
 * 
 
@@ -36,7 +36,7 @@
 
 * Jeff Linwood (@jefflinwood, organizer)
 * Prakash Murthy (@_prakash)
-* 
+* Matthew Wire (@mattwire)
 * 
 
 ### Ignite RailsConf (volunteers needed: 5)
@@ -64,7 +64,7 @@
 * @cebailey
 * @jugglebird
 * @trliner
-* 
+* @mattwire
 * 
 * 
 
