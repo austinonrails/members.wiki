@@ -97,3 +97,4 @@
 * Barry Cox (@rubyminer)
 * Michael Powell (@powellmap)
 * Travis Swicegood (@tswicegood)
+* Matt Wire (@mattwire)
