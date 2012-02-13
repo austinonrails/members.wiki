@@ -83,8 +83,8 @@
 * Yair Flicker (@yairflicker, organizer)
 * Damon Clinkscales (@damon, organizer)
 * 
-*
-*
+* 
+* 
 
 ***
 
