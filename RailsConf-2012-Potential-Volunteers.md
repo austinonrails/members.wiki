@@ -65,7 +65,7 @@
 * @jugglebird
 * @trliner
 * @masonhale
-* 
+* @rubygeekdotcom
 * 
 
 ***
@@ -98,3 +98,4 @@
 * Michael Powell (@powellmap)
 * Travis Swicegood (@tswicegood)
 * Matt Wire (@mattwire)
+* Nola Stowe(@rubygeekdotcom) (do I need a ticket?)
