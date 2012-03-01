@@ -14,7 +14,7 @@
 * Jesse Wolgamott (@jwo)
 * Travis Swicegood (@tswicegood)
 * Phil Ripperger (@pdsphil)
-* 
+* Mando Escamilla (@mescamilla)
 * 
 * 
 
@@ -30,6 +30,7 @@
 * Charles Lowell
 * Mason Hale
 * Trevor Rosen
+* Mando Escamilla
 * [Learn more and signup to answer calls](http://railsconf.pockethotline.com/volunteer)
 
 ### RailsConf 5K (volunteers needed: 5)
@@ -66,7 +67,7 @@
 * @trliner
 * @masonhale
 * @rubygeekdotcom
-* 
+* @mandoescamilla
 
 ***
 
@@ -76,7 +77,7 @@
 
 * Chap Ambrose
 * Ruby Ku & Richard Schneeman
-* Mando
+* Mando Escamilla
 
 ### BohConf  (volunteers needed: 5)
 
@@ -99,3 +100,4 @@
 * Travis Swicegood (@tswicegood)
 * Matt Wire (@mattwire)
 * Nola Stowe(@rubygeekdotcom) (do I need a ticket?)
+* Mando Escamilla (@mandoescamilla)
