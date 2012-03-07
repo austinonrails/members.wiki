@@ -15,7 +15,7 @@
 * Travis Swicegood (@tswicegood)
 * Phil Ripperger (@pdsphil)
 * Mando Escamilla (@mescamilla)
-* 
+* Darren Smith (@ddarren)
 * 
 
 ***
@@ -101,3 +101,4 @@
 * Matt Wire (@mattwire)
 * Nola Stowe(@rubygeekdotcom) (do I need a ticket?)
 * Mando Escamilla (@mandoescamilla)
+* Darren Smith (@ddarren)
