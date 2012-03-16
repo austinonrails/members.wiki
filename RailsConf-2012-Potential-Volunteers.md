@@ -17,6 +17,7 @@
 * Mando Escamilla (@mescamilla)
 * Darren Smith (@ddarren)
 * Don Johnson (@djohnsonjr)
+* Ben Hamill (@benhamill)
 
 ***
 
@@ -31,6 +32,7 @@
 * Mason Hale
 * Trevor Rosen
 * Mando Escamilla
+* Ben Hamill
 * [Learn more and signup to answer calls](http://railsconf.pockethotline.com/volunteer)
 
 ### RailsConf 5K (volunteers needed: 5)
@@ -83,7 +85,7 @@
 
 * Yair Flicker (@yairflicker, organizer)
 * Damon Clinkscales (@damon, organizer)
-* 
+* Ben Hamill (@benhamill)
 * 
 * 
 
