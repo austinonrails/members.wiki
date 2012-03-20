@@ -93,7 +93,7 @@
 
 ## At RailsConf (volunteers needed: 10?)
 
-(help Ruby Central where needed)
+(Help Ruby Central where needed during the conference -- I (Damon) expect the folks selected from here will be working at the conference, but would receive a volunteer ticket from Ruby Central.  I don't know that everyone who adds their name can be used. It'll be up to Ben Scofield.)
 
 * Jason Novek
 * Tim Tyrrell (@timtyrrell)
@@ -101,7 +101,7 @@
 * Michael Powell (@powellmap)
 * Travis Swicegood (@tswicegood)
 * Matt Wire (@mattwire)
-* Nola Stowe(@rubygeekdotcom) (do I need a ticket?)
+* Nola Stowe(@rubygeekdotcom)
 * Mando Escamilla (@mandoescamilla)
 * Darren Smith (@ddarren)
 * Don Johnson (@djohnsonjr)
