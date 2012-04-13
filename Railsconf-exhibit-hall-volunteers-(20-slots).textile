@@ -1,4 +1,4 @@
-Actually, it's 24 slots.
+Actually, it's 24 slots but changing the title changes the github wiki page url. :)
 
 *Volunteer Schedule for Exhibit Hall assistance*
 
