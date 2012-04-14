@@ -1,0 +1,34 @@
+# Companies Using Rails in Austin
+_(list originally gathered from an @austinonrails Twitter conversation in January 2012)_
+
+* SchoolAdmin
+* PeopleAdmin
+* OtherInbox
+* Food on the Table
+* FacTech
+* SwimTopia
+* MassRelevance
+* OneSpot
+* Apartment Home Living
+* Auto.com
+* SceneTap
+* Thank Thank Notes
+* Metasploit
+* GameSalad
+* RealHQ
+* AcademicWorks
+* Moodfish
+* Pocket Hotline
+* ThunderTix
+* HourSchool
+* CopperEgg
+* Cubit Planning
+* Involver
+* University of Texas
+* DPS
+* Mumboe
+* Vertive
+* Bypass Lane
+* CrossRoads Systems
+* Spiceworks
+* CabForward
