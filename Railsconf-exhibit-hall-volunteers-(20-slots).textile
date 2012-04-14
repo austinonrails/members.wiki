@@ -7,17 +7,17 @@ Each slot below is intended for one person to fill the role.  You will be assist
 SUNDAY - SETUP
 1. April 22, 16:00-19:00 [ Igor Aksinin    ]
 2. April 22, 16:00-19:00 [ Vlad Leetveenchook ]
-3. April 22, 16:00-19:00 [                 ]
+3. April 22, 16:00-19:00 [ Michael Ornellas ]
 4. April 22, 16:00-19:00 [                 ]
 5. April 22, 19:00-22:00 [ Ben Brumfield ]
 6. April 22, 19:00-22:00 [ Ira Herman ]
-7. April 22, 19:00-22:00 [                 ]
+7. April 22, 19:00-22:00 [ Michael Ornellas ]
 8. April 22, 19:00-22:00 [                 ]
 
 MONDAY - DAYTIME
 9. April 23, 9:00-11:00 [                 ]
 10. April 23, 11:00-13:00 [  Matthew Swain ]
-11. April 23, 13:00-15:00 [  ]
+11. April 23, 13:00-15:00 [ Michael Ornellas ]
 12. April 23, 15:00-17:00 [ Daniel Hedrick ]
 
 TUESDAY - DAYTIME
@@ -28,7 +28,7 @@ TUESDAY - DAYTIME
 
 TUESDAY - TEARDOWN
 17. April 24, 16:30-19:00 [ Joe Marty ]
-18. April 24, 16:30-19:00 [                 ]
+18. April 24, 16:30-19:00 [ Michael Ornellas ]
 19. April 24, 16:30-19:00 [                 ]
 20. April 24, 16:30-19:00 [                 ]
 21. April 24, 19:00-22:00 [                 ]
