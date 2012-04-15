@@ -1,6 +1,8 @@
 Actually, it's 24 slots but changing the title changes the github wiki page url. :)
 
-*Volunteer Schedule for Exhibit Hall assistance*
+h2. Volunteer Schedule for Exhibit Hall assistance
+
+*NOTE: If you are signed up for this, please shoot me an email to Damon: | railsconf - at - austinonrails - dot - org |. Thanks!*
 
 Each slot below is intended for one person to fill the role.  You will be assisting Leah Silber with RailsConf sponsors/exhibit related issues.
 
