@@ -18,6 +18,7 @@
 * Darren Smith (@ddarren)
 * Don Johnson (@djohnsonjr)
 * Ben Hamill (@benhamill)
+* Matt Buck (@techpeace)
 
 ***
 
@@ -33,6 +34,7 @@
 * Trevor Rosen
 * Mando Escamilla
 * Ben Hamill
+* Matt Buck
 * [Learn more and signup to answer calls](http://railsconf.pockethotline.com/volunteer)
 
 ### RailsConf 5K (volunteers needed: 5)
