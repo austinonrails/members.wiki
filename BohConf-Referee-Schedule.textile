@@ -5,7 +5,7 @@ The role of the referee is to schedule the microphone and keep tabs on what peop
 
 # find out what people are doing or want to share (in both rooms)
 # schedule the microphone speaker
-# announce what's happening to Boh  (Twilio/Twitter notification app) 
+# announce what's happening at Boh through the Twilio/Twitter notification app
 
 MONDAY
 9-12   Yair Flicker
