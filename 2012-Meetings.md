@@ -42,9 +42,9 @@ Planner: Tim Tyrrell
 
 Emcee:  Tim Tyrrell
 
-Beginner Talk: 
+Beginner Talk: Mike Bradford
 
-Advanced Talk: 
+Advanced Talk: Tim Tyrrell
 
 ## June 2012
 
