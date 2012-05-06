@@ -46,9 +46,11 @@
 * "rickbenavidez":http://twitter.com/rickbenavidez
 * "ThinkBohemian":http://twitter.com/thinkbohemian
 * "ozmox":http://twitter.com/ozmox
-
+* "austinrailsguy":http://twitter.com/austinrailsguy
+* "CabForward":http://twitter.com/cabforward (hiring)
 
 Names:
+* Lance Vaughn (looking and hiring)
 * Nathan Zook
 * John U
 * Scott McCall (looking)
