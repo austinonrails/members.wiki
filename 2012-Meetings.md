@@ -58,8 +58,18 @@ Advanced Talk: **Intro to Backbone.js with Rails** &mdash; Tim Tyrrell
 
 Planner: ?
 
-Emcee:  
+Emcee:  TBD
 
-Beginner Talk: 
+Beginner Talk: TBD
 
-Advanced Talk: 
+Advanced Talk: TBD
+
+## July 2012
+
+Planner: Damon Clinkscales
+
+Emcee:  Damon Clinkscales
+
+Beginner Talk: TBD
+
+Advanced Talk: TBD
