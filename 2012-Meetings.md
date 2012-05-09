@@ -54,7 +54,7 @@ Advanced Talk: **Intro to Backbone.js with Rails** &mdash; Tim Tyrrell
 
 **Tim Tyrrell [@timtyrrell](http://www.twitter.com/timtyrrell)** is a Chicago native fleeing the cold while working as a Rails Developer for PeopleAdmin in Austin, TX.
 
-## June 2012
+## June 26, 2012
 
 Planner: ?
 
@@ -64,7 +64,7 @@ Beginner Talk: TBD
 
 Advanced Talk: TBD
 
-## July 2012
+## July 24, 2012
 
 Planner: Damon Clinkscales
 
