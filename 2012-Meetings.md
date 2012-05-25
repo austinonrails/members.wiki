@@ -56,13 +56,13 @@ Advanced Talk: **Intro to Backbone.js with Rails** &mdash; Tim Tyrrell
 
 ## June 26, 2012
 
-Planner: ?
+Planner: Mando Escamilla
 
-Emcee:  TBD
+Emcee:  Mando Escamilla
 
-Beginner Talk: TBD
+Beginner Talk: LIGHTNING TALKS!!!!
 
-Advanced Talk: TBD
+Advanced Talk: MOAR LIGHTNING TALKS!!!!
 
 ## July 24, 2012
 
