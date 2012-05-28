@@ -92,5 +92,5 @@ Emcee:  Lance Vaughn
 
 Beginner Talk: TBD
 
-Advanced Talk: **Building Real-time Web Apps with HTML5 WebSockets** &mdash; Mike Abernethy
+Advanced Talk: **Real-time Web via HTML5 WebSockets** &mdash; Mike Abernethy
 
