@@ -73,3 +73,24 @@ Emcee:  Damon Clinkscales
 Beginner Talk: TBD
 
 Advanced Talk: TBD
+
+## August 28, 2012
+
+Planner: TBD
+
+Emcee:  TBD
+
+Beginner Talk: TBD
+
+Advanced Talk: TBD
+
+## September 25, 2012
+
+Planner: Lance Vaughn
+
+Emcee:  Lance Vaughn
+
+Beginner Talk: TBD
+
+Advanced Talk: **Building Real-time Web Apps with HTML5 WebSockets** &mdash; Mike Abernethy
+
