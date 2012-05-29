@@ -92,6 +92,6 @@ Emcee:  Lance Vaughn
 
 Beginner Talk: TBD
 
-Advanced Talk: **Real-time Web via HTML5 WebSockets** &mdash; Mike Abernethy
+Advanced Talk: **Real-time Web with HTML5 WebSockets via Pusher** &mdash; Mike Abernethy
 
 
