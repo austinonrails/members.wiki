@@ -1,4 +1,4 @@
-Come on down and sign up!
+Come on down and sign up!  Just 5-10 minutes each talk!
 
 Just drop your name, topic, and a way for us to get a hold of you (twitter, email, etc).
 
