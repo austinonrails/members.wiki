@@ -5,3 +5,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Your Name Here - Your Talk - Your Twitter or Email Here 
 * Damon Clinkscales - WTF is HATEOAS? - @damon
 * Ethan Waldo - A personal perspective of what to test in a Rails app.
+* Darren Smith - The Values of The Rails Community - @ddarren 
