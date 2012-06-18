@@ -8,3 +8,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Mike Sluyter - Using Sublime Text 2 for Ruby/Rails development. msluyter@gmail.com
 * Joshua Flanagan - Understanding Git - @jflanagan
 * Tim Tyrrell - Mac Productivity Tips - @timtyrrell
+* Erik DeBill - Things We Learned from Scalability Testing Before We Started Jmeter - @edebill
