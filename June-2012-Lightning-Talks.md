@@ -9,3 +9,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Joshua Flanagan - Understanding Git - @jflanagan
 * Tim Tyrrell - Mac Productivity Tips - @timtyrrell
 * Erik DeBill - Things We Learned from Scalability Testing Before We Started Jmeter - @edebill
+* Nathan Ladd - Practices for Better Pairing - @realntl
