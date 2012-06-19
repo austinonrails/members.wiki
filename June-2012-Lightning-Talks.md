@@ -11,3 +11,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Erik DeBill - Things We Learned from Scalability Testing Before We Started Jmeter - @edebill
 * Nathan Ladd - Practices for Better Pairing - @realntl
 * Adam Keys - Threads Ain't No Thang - @therealadam
+* Richard Schneeman - One Hundred Programming Papercuts - @schneems
