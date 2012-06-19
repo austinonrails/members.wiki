@@ -72,7 +72,7 @@ Emcee:  Damon Clinkscales
 
 Beginner Talk: TBD
 
-Advanced Talk: TBD
+Advanced Talk: Steve Klabnik
 
 ## August 28, 2012
 
