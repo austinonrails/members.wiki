@@ -7,6 +7,6 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Darren Smith - The Values of The Rails Community - @ddarren 
 * Mike Sluyter - Using Sublime Text 2 for Ruby/Rails development. msluyter@gmail.com
 * Joshua Flanagan - Understanding Git - @jflanagan
-* Tim Tyrrell - Mac Productivity Tips - @timtyrrell
+* Tim Tyrrell - Developer Environment Productivity Tips - @timtyrrell
 * Erik DeBill - Things We Learned from Scalability Testing Before We Started Jmeter - @edebill
 * Nathan Ladd - Practices for Better Pairing - @realntl
