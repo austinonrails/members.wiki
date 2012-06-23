@@ -13,3 +13,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Adam Keys - Threads Ain't No Thang - @therealadam
 * Richard Schneeman - One Hundred Programming Papercuts - @schneems
 * Mike Smith - Adding a CLI to Your App - @evilmike
+* Joshua Baer - Top 10 tips for starting a startup today
