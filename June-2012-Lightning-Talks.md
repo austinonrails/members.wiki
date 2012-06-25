@@ -16,3 +16,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Joshua Baer - Top 10 tips for starting a startup today @joshuabaer
 * Scott Bellware - Safely Avoiding Automated Testing, and Why - @leanaustin
 * Steve Sanderson - Uh, yeah, you're working on the wrong thing... sorry @stevesanderson
+* Phil Ripperger - Making SSL Less Painful - @pdsphil
