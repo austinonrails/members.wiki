@@ -18,3 +18,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Phil Ripperger - Making SSL Less Painful - @pdsphil
 * Matt Swain - Migration Hax (or how I learned to stop worrying and love MySQL) - @mswain
 * Nola Stowe - DevChix and how you can help - @rubygeekdotcom
+* Terence Lee - Rails Girls - @hone02
