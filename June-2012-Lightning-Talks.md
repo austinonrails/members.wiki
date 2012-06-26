@@ -17,3 +17,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Scott Bellware - Safely Avoiding Automated Testing, and Why - @leanaustin
 * Steve Sanderson - Uh, yeah, you're working on the wrong thing... sorry @stevesanderson
 * Phil Ripperger - Making SSL Less Painful - @pdsphil
+* Matt Swain - Migration Hax (or how I learned to stop worrying and love MySQL) - @mswain
