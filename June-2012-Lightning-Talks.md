@@ -19,3 +19,4 @@ Just drop your name, topic, and a way for us to get a hold of you (twitter, emai
 * Matt Swain - Migration Hax (or how I learned to stop worrying and love MySQL) - @mswain
 * Nola Stowe - DevChix and how you can help - @rubygeekdotcom
 * Terence Lee - Rails Girls - @hone02
+* Charles Lowell - The Ruby Racer Rides again @cowboyd
