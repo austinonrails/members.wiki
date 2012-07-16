@@ -76,9 +76,9 @@ Advanced Talk: Steve Klabnik
 
 ## August 28, 2012
 
-Planner: TBD
+Planner: Don Johnson
 
-Emcee:  TBD
+Emcee:  Don Johnson
 
 Beginner Talk: TBD
 
