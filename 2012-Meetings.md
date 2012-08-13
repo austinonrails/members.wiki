@@ -80,9 +80,24 @@ Planner: Don Johnson
 
 Emcee:  Don Johnson
 
-Beginner Talk: TBD
+Talk 1: **Digging Into Arel** &mdash; Rob Mack
 
-Advanced Talk: TBD
+> Rails 3 came with a major change to Active Record.  The Rail team chose Arel as the foundation for SQL abstraction and relational functionality in Active Record.  Earlier this year, Rob Mack dug into Arel and learned about how it works and what it can do.
+
+**Rob Mack** ([@robmack](https://twitter.com/robmack)) is a Senior Rails Developer at [Spiceworks](http://www.spiceworks.com). Before joining Spiceworks, he worked at [PeopleAdmin](http://www.peopleadmin.com), where he migrated their large-scale Rails application from Rails 2 to Rails 3 and built a configurable, extensible search tool that led him deep into Arel.
+
+Talk 2: **Into to Mongo & Mongoid** &mdash; Don Johnson
+
+
+> [Mongodb](http://www.mongodb.org/) continues to gain traction in the industry as a popular alternative to traditional, SQL-based databases, and [Mongoid](http://mongoid.org/en/mongoid/) is a popular ORM tool to work with Mongodb from Rails.  Don will go over the basics of Mongo and using Mongoid to connect a Rails application to it.
+
+**Don Johnson** ([@djohnsonjr](https://twitter.com/djohnsonjr)) is the Director of Engineering at [Crushpath](http://www.crushpath.com).
+
+Talk 3: **Building an Activity Stream in Mongo** &mdash; Matt Wilkinson
+
+> Activity Streams have become so popular and so fundamental to our connected-world that there are now standard ways to build them.  Mongodb's schema-less data structure lends itself well to storing activity data.  Matt will talk about how Crushpath is using Mongodb for storing activity streams.
+
+**Matt Wilkinson** ([@n2frizbee](https://twitter.com/n2frizbee)) is the SVP of Products and Co-founder of [Crushpath](http://www.crushpath.com).  Matt has been the primary contributor to the activity stream business logic and data modeling that Crushpath uses to track sales deals.  Prior to Crushpath, Matt was a technical executive at Socialcast and also contributed to the [Activity Streams Standard](http://activitystrea.ms/).
 
 ## September 25, 2012
 
@@ -93,5 +108,4 @@ Emcee:  Lance Vaughn
 Beginner Talk: TBD
 
 Advanced Talk: **Real-time Web with HTML5 WebSockets via Pusher** &mdash; Mike Abernethy
-
 
