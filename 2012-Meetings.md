@@ -93,12 +93,6 @@ Talk 2: **Into to Mongo & Mongoid** &mdash; Don Johnson
 
 **Don Johnson** ([@djohnsonjr](https://twitter.com/djohnsonjr)) is the Director of Engineering at [Crushpath](http://www.crushpath.com).
 
-Talk 3: **Building an Activity Stream in Mongo** &mdash; Matt Wilkinson
-
-> Activity Streams have become so popular and so fundamental to our connected-world that there are now standard ways to build them.  Mongodb's schema-less data structure lends itself well to storing activity data.  Matt will talk about how Crushpath is using Mongodb for storing activity streams.
-
-**Matt Wilkinson** ([@n2frizbee](https://twitter.com/n2frizbee)) is the SVP of Products and Co-founder of [Crushpath](http://www.crushpath.com).  Matt has been the primary contributor to the activity stream business logic and data modeling that Crushpath uses to track sales deals.  Prior to Crushpath, Matt was a technical executive at Socialcast and also contributed to the [Activity Streams Standard](http://activitystrea.ms/).
-
 ## September 25, 2012
 
 Planner: Lance Vaughn
