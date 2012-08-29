@@ -1,6 +1,7 @@
 # Companies Using Rails in Austin
 _(list originally gathered from an @austinonrails Twitter conversation in January 2012)_
 
+* Tugg.com
 * SchoolAdmin
 * PeopleAdmin
 * OtherInbox
