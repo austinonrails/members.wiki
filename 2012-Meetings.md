@@ -97,9 +97,10 @@ Talk 2: **Into to Mongo & Mongoid** &mdash; Don Johnson
 
 Planner: Lance Vaughn
 
-Emcee:  Lance Vaughn
+Emcee: PJ Christie
 
-Beginner Talk: TBD
+Beginner Talk: **Elasticsearch: Beyond the Railscasts** &mdash; Scott Hamilton
 
 Advanced Talk: **Real-time Web with HTML5 WebSockets via Pusher** &mdash; Mike Abernethy
 
+**Scott Hamilton** and **Mike Abernethy** are both Rails Developers at [CabForward](http://www.cabforward.com).
