@@ -103,6 +103,8 @@ Talk 1: **Elasticsearch: Beyond the Railscasts** &mdash; Scott Hamilton
 
 > Elasticsearch with the Tire Gem is an attractive search engine alternative to Solr/Sunspot and Sphinx/Thinking Sphinx. The Railscasts are a great primer and the documentation helps, but there are some gaps: how to include multiple models when building a json document for indexing, or how to create a custom analyzer for partial keyword matching. We'll walk through some real world uses of Elasticsearch and how to get more out of the Tire Gem for interfacing with Elasticsearch.
 
+**Scott Hamilton** is a Senior Rails Developer at [CabForward](http://www.cabforward.com). Scott started coding web apps for the corporate world with ASP.Net in 2004. Soon after he coded his first Rails app in 2009, Scott left the rat race for contracting opportunities with Rails. Scott is also learning iOS and is working on a CabForward project building an iOS MVP for a local startup. Scott will be assisting with the delivery of a series of [Rails classes](http://cospace.co/learn-here/ruby-on-rails) at Cospace beginning September 26th. 
+
 Talk 2: **Real-time Web with HTML5 WebSockets via Pusher** &mdash; Mike Abernethy
 
-**Scott Hamilton** and **Mike Abernethy** are both Rails Developers at [CabForward](http://www.cabforward.com).
+**Mike Abernethy** is a Rails Developers at [CabForward](http://www.cabforward.com). In addition to Rails, Mike is the lead Backbone.js developer at CabForward and is teaching an upcoming [Backbone.js course](http://cospace.co/learn-here/backbone-js) at Cospace starting September 26th.
