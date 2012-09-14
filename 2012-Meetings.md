@@ -103,9 +103,9 @@ Talk 1: **Elasticsearch: Beyond the Railscasts** &mdash; Scott Hamilton
 
 > Elasticsearch with the Tire Gem is an attractive search engine alternative to Solr/Sunspot and Sphinx/Thinking Sphinx. The Railscasts are a great primer and the documentation helps, but there are some gaps: how to include multiple models when building a json document for indexing, or how to create a custom analyzer for partial keyword matching. We'll walk through some real world uses of Elasticsearch and how to get more out of the Tire Gem for interfacing with Elasticsearch.
 
-> [Elasticsearch Website](http://www.elasticsearch.org/)
-> [Github](https://github.com/karmi/tire)
-> [Railscast](http://railscasts.com/episodes/306-elasticsearch-part-1)
+Links: > [Elasticsearch Website](http://www.elasticsearch.org/), 
+> [Github](https://github.com/karmi/tire), 
+> [Railscast](http://railscasts.com/episodes/306-elasticsearch-part-1), 
 > [Pro Railscast](http://railscasts.com/episodes/307-elasticsearch-part-2)
 
 **Scott Hamilton** is a Senior Rails Developer at [CabForward](http://www.cabforward.com). Scott started coding web apps for the corporate world with ASP.Net in 2004. Soon after he coded his first Rails app in 2009, Scott left the rat race for contracting opportunities with Rails. Scott is also learning iOS and is working on a CabForward project building an iOS MVP for a local startup. Scott will be assisting with the delivery of a series of [Rails classes](http://cospace.co/learn-here/ruby-on-rails) at Cospace beginning September 26th. 
