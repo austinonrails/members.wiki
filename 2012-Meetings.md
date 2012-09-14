@@ -99,8 +99,10 @@ Planner: Lance Vaughn
 
 Emcee: PJ Christie
 
-Beginner Talk: **Elasticsearch: Beyond the Railscasts** &mdash; Scott Hamilton
+Talk 1: **Elasticsearch: Beyond the Railscasts** &mdash; Scott Hamilton
 
-Advanced Talk: **Real-time Web with HTML5 WebSockets via Pusher** &mdash; Mike Abernethy
+> Elasticsearch with the Tire Gem is an attractive search engine alternative to Solr/Sunspot and Sphinx/Thinking Sphinx. The Railscasts are a great primer and the documentation helps, but there are some gaps: how to include multiple models when building a json document for indexing, or how to create a custom analyzer for partial keyword matching. We'll walk through some real world uses of Elasticsearch and how to get more out of the Tire Gem for interfacing with Elasticsearch.
+
+Talk 2: **Real-time Web with HTML5 WebSockets via Pusher** &mdash; Mike Abernethy
 
 **Scott Hamilton** and **Mike Abernethy** are both Rails Developers at [CabForward](http://www.cabforward.com).
