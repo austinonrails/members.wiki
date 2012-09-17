@@ -4,7 +4,7 @@
 Welcome - Welcome to Austin on Rails, thanks for coming out
 Introduction - Emcee introduces themselves, who they are, how long they've been attending, job role, experience with Rails, etc.
 Announcements - does anyone have any community announcements relevant to the Austin Rails commmunity?  Upcoming events, conferences, etc?
-Housekeeping - Explain where the bathrooms are, describe basic Agenda, thank OtherInbox/Datran for hosting
+Housekeeping - Explain where the bathrooms are, describe basic Agenda, thank Capital Factory for hosting
 Agenda - Outline the basic flow of the meeting: Announcements, Speaker 1, Break / Raffle, Speaker 2, Closing, Adjourn to BD Riley's for Socialization Practice
 7:15-8  Speaker 1  (including q&a, so the target for a full-length speaker slot should be 35-40 minutes, plus 5-10 mins for questions)
 8:00-8:15  Hiring and Looking Survey, Bathroom break, brief social interaction, raffle
