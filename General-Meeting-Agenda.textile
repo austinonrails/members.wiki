@@ -15,9 +15,8 @@ Raffle
 Open up a browser window to "Rafflr":http://rafflr.com/ and make a new raffle
 Have attendees who wish to be in the raffle enter their names in the box
 Before you run the raffle, copy the names to a temp text file (just in case the network craps out at an inopportune moment)
-Run the raffle - You can actually have multiple winners in a single run. The protocol for selection should be from left to right/top to bottom, each person gets to pick from the available prizes.  Hand out prizes as they are selected by the winners.  Prizes are generally books provided by our technical publisher friends:  Sitepoint, Pragmatic, O'Reilly, and Addison Wesley. Damon generally brings the books.
+Run the raffle - Skip the intro ("skip this nonsense"). Set the delay on the screen to 50 so it will go quick. You can actually have multiple winners in a single run. The protocol for selection should be from left to right/top to bottom, each person gets to pick from the available prizes.  Hand out prizes as they are selected by the winners.  Prizes are generally books provided by our technical publisher friends:  Sitepoint, Pragmatic, O'Reilly, and Addison Wesley. Damon generally brings the books. 
 8:15   Herd the cats.  Use advanced shouting techniques or obscure whistles if you must.
 8:15-9:00 Speaker 2
 9:00 Closing - Repeat the thanks for coming and mention that we now adjourn to BD Riley's for good conversation and beverages.   Down the Brazos hill and take a left on 6th.  It's on the left.  Head to the back of the place.
 Drink Sponsor if spiel desired can speak  (2-3 mins MAX) - at the very least, even if no spiel make sure to mention that the sponsor will be providing some beverages over during Socialization Practice!
-
