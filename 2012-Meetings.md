@@ -112,3 +112,25 @@ Talk 2: **Pusher, Backbone, and Real-Time Rails Apps** &mdash; Mike Abernethy
 > Looking to make your application a real-time, single-page Rails application?  This can be done rather easily with a few tools, including Pusher, Backbone, and jQuery. See a quick look at how these tools come together to create a modern web application.
 
 **Mike Abernethy** is a Senior JavaScript Developer at [CabForward](http://www.cabforward.com). He started coding in Java 14 years ago, JavaScript/jQuery 5 years ago, and Rails a mere 6 months ago. He's found that for fun and interesting work, Java is doomed and that Rails is the way to go. At CabForward he specializes in Backbone, jQuery, and real-time applications. Mike is also teaching an upcoming [Backbone.js course](http://cospace.co/learn-here/backbone-js) at Cospace starting September 26th.
+
+## October 23, 2012
+
+Planner: <open>
+
+Emcee: TBD
+
+Beginner Speaker/Talk: TBD
+
+Advanced Speaker/Talk: TBD
+
+## November 27, 2012
+
+Planner: <open>
+
+Emcee: TBD
+
+Beginner Speaker/Talk: TBD
+
+Advanced Speaker/Talk: TBD
+
+## December 11th? - Austin Holiday Web Bash  (Details TBD)
