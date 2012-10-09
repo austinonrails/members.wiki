@@ -115,13 +115,13 @@ Talk 2: **Pusher, Backbone, and Real-Time Rails Apps** &mdash; Mike Abernethy
 
 ## October 23, 2012
 
-Planner: <open>
+Planner: Damon Clinkscales
 
-Emcee: TBD
+Emcee: Damon Clinkscales
 
 Beginner Speaker/Talk: TBD
 
-Advanced Speaker/Talk: TBD
+Advanced Speaker/Talk: Daniel Hedrick - HAML and Presenters!
 
 ## November 27, 2012
 
