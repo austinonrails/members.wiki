@@ -123,6 +123,10 @@ Beginner Speaker/Talk: TBD
 
 Advanced Speaker/Talk: Daniel Hedrick - HAML and Presenters!
 
+> Have you rolled your eyes every time the literati have prodded you to switch to HAML? Looked at its goofy syntax and thought, "What's the big deal?" Well, if you use a template language to present HTML view code and you cringe whenever you write bits of scripting in your views to check conditions, branch logic, and format information, then *using HAML will make you a better programmer*. But not unless you do it right. This presentation will give you the information and the strategy needed to build elegant, code-free views using HAML and the Presenter pattern.
+
+**Daniel Hedrick** is a Senior Developer at [Crushpath](http://www.crushpath.com). He's been writing web applications for just almost 18 years. When he's not writing software, he enjoys having a pint of a good IPA, wrestling with his dogs, and watching sports. He's married and works hard to embarrass his children with his taste in music.
+
 ## November 27, 2012
 
 Planner: <open>
