@@ -119,7 +119,7 @@ Planner: Damon Clinkscales
 
 Emcee: Damon Clinkscales
 
-Beginner Speaker/Talk: TBD
+Beginner Speaker/Talk: Lightning Talks from members
 
 Advanced Speaker/Talk: Daniel Hedrick - HAML and Presenters!
 
