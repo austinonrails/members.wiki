@@ -133,7 +133,11 @@ Planner: Richard Schneems
 
 Emcee: Richard "The Thunder" Schneems
 
-Beginner Speaker/Talk: TBD
+Beginner/Intermediate Speaker/Talk: David Kapp, Asynchronous Processing AND YOU!
+
+> At some point you'll encounter a situation where something will be slow. 3'rd party service that takes 10 seconds to crunch data for you? Tons of database work? Generating a PDF and then emailing it? Save your Rails app some sweat and your users some heartache by offloading that slow job into an asynchronously processed queue and watch your troubles go away (or at least greatly diminish). We'll mainly discuss Resque but we'll talk about other options as well and why the term 'asynchronous' can be misleading.
+
+**David Kapp** from Coshx Labs works on plenty of Ruby/Rails/JavaScript/CoffeeScript applications, but he also likes trying out other technologies as well. In a previous developer life he did C++/Java/Python for a large company. He prefers "agile" to "Agile" and "process" to "Process." When not coding he loves his wife, his cats, video games, and board games.
 
 Advanced Speaker/Talk: Richard Schneeman, Millions of Apps: What we've Learned
 
