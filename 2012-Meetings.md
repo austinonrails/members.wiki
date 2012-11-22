@@ -145,4 +145,7 @@ Advanced Speaker/Talk: Richard Schneeman, Millions of Apps: What we've Learned
 
 **Richard "[@schneems](http://twitter.com/schneems)"** writes Ruby at Heroku at teaches Rails at the University of Texas. When he isn't obsessively compulsively playing Starcraft 2 he writes such gems as [Wicked](https://github.com/schneems/wicked), [Sextant](https://github.com/schneems/sextant), and [oPRO](https://github.com/opro/opro). Check out his over 40+ hours of online course material from [UT on Rails](http://schneems.com/ut-rails).
 
-## December 11th? - Austin Holiday Web Bash  (Details TBD)
+## December 11, 2012 - Austin Holiday Web Bash
+
+[Austin Holiday Web Bash 2012 details](http://www.refreshaustin.org/bash/)
+[Bash RSVP](https://www.facebook.com/events/434932049903621/)
