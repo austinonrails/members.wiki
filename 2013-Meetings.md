@@ -10,9 +10,9 @@ Advanced Talk: ?
 
 ## February 2013
 
-Planner: TBD
+Planner: [@timtyrrell](twitter.com/timtyrrell)
 
-Emcee: ?
+Emcee: [@timtyrrell](twitter.com/timtyrrell)
 
 Beginner Talk: ?
 
