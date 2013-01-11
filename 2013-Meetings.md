@@ -10,13 +10,13 @@ Advanced Talk: ?
 
 ## February 2013
 
-Planner: [@timtyrrell](http://twitter.com/timtyrrell)
+Planner: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
-Emcee: [@timtyrrell](http://twitter.com/timtyrrell)
+Emcee: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
-Beginner Talk: ?
+Beginner Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Developer Environment Productivity
 
-Advanced Talk: ?
+Advanced Talk: Nathaniel Jones [@thenthj](http://twitter.com/thenthj) - (something abount Caching)
 
 ## March 11, 2013
 
