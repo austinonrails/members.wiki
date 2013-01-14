@@ -36,13 +36,13 @@ Advanced Talk: ?
 
 ## May 2013
 
-Planner: TBD
+Planner: Rob Mack [@robmack](http://twitter.com/robmack)
 
-Emcee:  ?
+Emcee:  Rob Mack [@robmack](http://twitter.com/robmack)
 
-Beginner Talk: ?
+Beginner Talk: TBD
 
-Advanced Talk: ?
+Advanced Talk: TBD
 
 ## June 2013
 
