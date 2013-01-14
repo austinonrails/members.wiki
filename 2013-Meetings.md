@@ -4,9 +4,9 @@ Planner: Nathan Ladd
 
 Emcee: Nathan Ladd
 
-Beginner Talk: Mike Manewitz?
+Beginner Talk: TBD
 
-Advanced Talk: Nathan Ladd
+Advanced Talk: Nathan Ladd [@realntl](http://twitter.com/realntl) - Deeper Refactorings
 
 ## February 2013
 
