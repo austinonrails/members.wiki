@@ -26,13 +26,13 @@ Contact us at sponsors -at- austinonrails to sponsor this incredible geek bash!
 
 ## April 2013
 
-Planner: TBD
+Planner: Michael May [@ehm_may](http://twitter.com/ehm_may)
 
-Emcee:  ?
+Emcee:  Michael May [@ehm_may](http://twitter.com/ehm_may)
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Michael May [@ehm_may](http://twitter.com/ehm_may) - something involving jruby/rails
 
 ## May 2013
 
