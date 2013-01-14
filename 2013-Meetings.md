@@ -1,12 +1,12 @@
 ## January 2013
 
-Planner: TBD
+Planner: Nathan Ladd
 
-Emcee: ?
+Emcee: Nathan Ladd
 
-Beginner Talk: ?
+Beginner Talk: Mike Manewitz?
 
-Advanced Talk: ?
+Advanced Talk: Nathan Ladd
 
 ## February 2013
 
