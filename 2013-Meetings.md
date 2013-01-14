@@ -1,8 +1,8 @@
 ## January 2013
 
-Planner: Nathan Ladd
+Planner: Nathan Ladd [@realntl](http://twitter.com/realntl)
 
-Emcee: Nathan Ladd
+Emcee: Nathan Ladd [@realntl](http://twitter.com/realntl)
 
 Beginner Talk: TBD
 
