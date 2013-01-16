@@ -4,7 +4,7 @@ Planner: Nathan Ladd [@realntl](http://twitter.com/realntl)
 
 Emcee: Nathan Ladd [@realntl](http://twitter.com/realntl)
 
-Beginner Talk: TBD
+Beginner Talk: Daniel Hedrick [@dcoder](http://twitter.com/dcoder) - Intro to Capybara
 
 Advanced Talk: Nathan Ladd [@realntl](http://twitter.com/realntl) - Deeper Refactorings
 
@@ -30,7 +30,7 @@ Planner: Michael May [@ehm_may](http://twitter.com/ehm_may)
 
 Emcee:  Michael May [@ehm_may](http://twitter.com/ehm_may)
 
-Beginner Talk: ?
+Beginner Talk: Matt Swain [@mswain](http://twitter.com/mswain) - Getting up and running on AWS
 
 Advanced Talk: Michael May [@ehm_may](http://twitter.com/ehm_may) - something involving jruby/rails
 
