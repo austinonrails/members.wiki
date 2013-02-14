@@ -52,7 +52,7 @@ Emcee:  ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Exploring Rails 4 - J. Austin Hughey (Engine Yard)
 
 ## July 2013
 
