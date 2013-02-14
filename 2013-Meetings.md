@@ -16,7 +16,7 @@ Emcee: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
 Beginner Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Developer Environment Productivity
 
-Advanced Talk: Nathaniel Jones [@thenthj](http://twitter.com/thenthj) - (something abount Caching)
+Advanced Talk: Nathaniel Jones [@thenthj](http://twitter.com/thenthj) - Exploring Rails Caching
 
 ## March 11, 2013
 
