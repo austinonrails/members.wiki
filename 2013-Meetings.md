@@ -92,7 +92,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Hayes Davis - Next Level Sh*t
 
 ## November 2013
 
