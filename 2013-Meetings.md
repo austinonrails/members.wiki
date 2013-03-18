@@ -56,13 +56,13 @@ Advanced Talk: Exploring Rails 4 - J. Austin Hughey (Engine Yard)
 
 ## July 2013
 
-Planner: TBD
+Planner: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
-Emcee:  ?
+Emcee: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
-Beginner Talk: ?
+Beginner Talk: TBD
 
-Advanced Talk: ?
+Advanced Talk: TBD
 
 ## August 2013
 
