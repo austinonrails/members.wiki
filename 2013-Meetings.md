@@ -32,7 +32,7 @@ Emcee:  Michael May [@ehm_may](http://twitter.com/ehm_may)
 
 Beginner Talk: Matt Swain [@mswain](http://twitter.com/mswain) - Getting up and running on AWS
 
-Advanced Talk: Michael May [@ehm_may](http://twitter.com/ehm_may) - Rails, Java, Enterprise. How does it work?
+Advanced Talk: Michael May [@ehm_may](http://twitter.com/ehm_may) - twerkin' large apps on j-rails
 
 ## May 2013
 
