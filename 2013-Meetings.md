@@ -40,9 +40,9 @@ Planner: Rob Mack [@robmack](http://twitter.com/robmack)
 
 Emcee:  Rob Mack [@robmack](http://twitter.com/robmack)
 
-Beginner Talk: TBD
+Beginner Talk: Capybara headless utilizing PhantomJS
 
-Advanced Talk: TBD
+Advanced Talk: Playing together: nodejs, socket.io and rails tied together through redis.
 
 ## June 2013
 
