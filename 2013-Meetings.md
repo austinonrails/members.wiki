@@ -40,7 +40,7 @@ Planner: Rob Mack [@robmack](http://twitter.com/robmack)
 
 Emcee:  Rob Mack [@robmack](http://twitter.com/robmack)
 
-Beginner Talk: Documentation for Developers - Michael E. Marotta 
+Beginner Talk: [Documentation for Developers](http://necessaryfacts.blogspot.com/2012/09/documentation-is-specification.html) - Michael E. Marotta 
 
 Advanced Talk: Playing together: [Node.js](http://nodejs.org/), [Socket.IO](http://socket.io/) and Rails tied together through [Redis](http://redis.io/) - Cliff Cyphers
 
