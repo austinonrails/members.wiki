@@ -72,7 +72,7 @@ Emcee:  ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs) - Scaling Rails on AWS
 
 ## September 2013
 
