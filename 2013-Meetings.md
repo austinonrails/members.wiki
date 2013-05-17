@@ -78,15 +78,15 @@ Socialization Practice Sponsor: ?
 
 ## August 2013
 
-Planner: TBD
+Planner: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs)
 
-Emcee:  ?
+Emcee:  Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs)
 
 Beginner Talk: ?
 
 Advanced Talk: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs) - Scaling Rails on AWS
 
-Food Sponsor: ?
+Food Sponsor: AcademicWorks
 
 Socialization Practice Sponsor: ?
 
