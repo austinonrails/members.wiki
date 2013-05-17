@@ -45,6 +45,7 @@ Beginner Talk: [Documentation for Developers](http://necessaryfacts.blogspot.com
 Advanced Talk: Playing together: [Node.js](http://nodejs.org/), [Socket.IO](http://socket.io/) and Rails tied together through [Redis](http://redis.io/) - Cliff Cyphers
 
 Food Sponsor: Spiceworks
+
 Socialization Practice Sponsor: ?
 
 ## June 2013
@@ -58,6 +59,7 @@ Beginner Talk: ?
 Advanced Talk: Exploring Rails 4 - J. Austin Hughey (Engine Yard)
 
 Food Sponsor: HP Cloud
+
 Socialization Practice Sponsor: ?
 
 ## July 2013
@@ -71,6 +73,7 @@ Beginner Talk: TBD
 Advanced Talk: TBD
 
 Food Sponsor: ?
+
 Socialization Practice Sponsor: ?
 
 ## August 2013
@@ -84,6 +87,7 @@ Beginner Talk: ?
 Advanced Talk: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs) - Scaling Rails on AWS
 
 Food Sponsor: ?
+
 Socialization Practice Sponsor: ?
 
 ## September 2013
@@ -97,6 +101,7 @@ Beginner Talk: ?
 Advanced Talk: ?
 
 Food Sponsor: ?
+
 Socialization Practice Sponsor: ?
 
 ## October 2013
@@ -110,6 +115,7 @@ Beginner Talk: ?
 Advanced Talk: Hayes Davis - Next Level Sh*t
 
 Food Sponsor: ?
+
 Socialization Practice Sponsor: ?
 
 ## November 2013
@@ -123,6 +129,7 @@ Beginner Talk: ?
 Advanced Talk: ?
 
 Food Sponsor: ?
+
 Socialization Practice Sponsor: ?
 
 ## December 2013 - Austin Holiday Web Bash
