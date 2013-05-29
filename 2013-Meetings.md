@@ -92,13 +92,13 @@ Socialization Practice Sponsor: ?
 
 ## September 2013
 
-Planner: TBD
+Planner: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
-Emcee: ?
+Emcee: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Rails + JS lovefest (RequireJS, shared client/server-side templates, etc.)
 
 Food Sponsor: ?
 
