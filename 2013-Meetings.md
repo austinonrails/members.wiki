@@ -50,11 +50,11 @@ Socialization Practice Sponsor: ?
 
 ## June 2013
 
-Planner: TBD
+Planner: Mando Escamilla [@mandoescamilla](http://twitter.com/mandoescamilla)
 
-Emcee:  ?
+Emcee: Mando Escamilla [@mandoescamilla](http://twitter.com/mandoescamilla)
 
-Beginner Talk: ?
+Beginner Talk: Title TBD - Mando Escamilla
 
 Advanced Talk: Exploring Rails 4 - J. Austin Hughey (Engine Yard)
 
