@@ -70,7 +70,7 @@ Emcee: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
 Beginner Talk: [Practical Pairing](http://blog.quarternotecoda.com/practical-pairing) - [@marksim](http://twitter.com/marksim)
 
-Advanced Talk: TBD
+Advanced Talk: Atomicity #doingitwrong - Brandon Harris
 
 Food Sponsor: Ticketbud
 
