@@ -72,7 +72,7 @@ Beginner Talk: [Practical Pairing](http://blog.quarternotecoda.com/practical-pai
 
 Advanced Talk: TBD
 
-Food Sponsor: ?
+Food Sponsor: Ticketbud
 
 Socialization Practice Sponsor: ?
 
