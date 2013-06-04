@@ -68,7 +68,7 @@ Planner: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
 Emcee: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
-Beginner Talk: TBD
+Beginner Talk: [Practical Pairing](http://blog.quarternotecoda.com/practical-pairing) - [@marksim](http://twitter.com/marksim)
 
 Advanced Talk: TBD
 
