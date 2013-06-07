@@ -72,9 +72,9 @@ Beginner Talk: [Practical Pairing](http://blog.quarternotecoda.com/practical-pai
 
 Advanced Talk: Atomicity #doingitwrong - Brandon Harris
 
-Food Sponsor: Ticketbud
+Food Sponsor: [Ticketbud](https://ticketbud.com)
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: [Rocketmobile.co](http://rocketmobile.co/)
 
 ## August 2013
 
