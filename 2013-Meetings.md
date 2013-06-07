@@ -60,7 +60,7 @@ Advanced Talk: Exploring Rails 4 - J. Austin Hughey (Engine Yard)
 
 Food Sponsor: HP Cloud
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: [CabForward](https://www.cabforward.com/)
 
 ## July 2013
 
