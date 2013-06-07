@@ -74,7 +74,7 @@ Advanced Talk: Atomicity #doingitwrong - Brandon Harris
 
 Food Sponsor: [Ticketbud](https://ticketbud.com)
 
-Socialization Practice Sponsor: [Rocketmobile.co](http://rocketmobile.co/)
+Socialization Practice Sponsor: [Rocketmobile](http://rocketmobile.co/)
 
 ## August 2013
 
