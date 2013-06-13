@@ -54,7 +54,7 @@ Planner: Mando Escamilla [@mandoescamilla](http://twitter.com/mandoescamilla)
 
 Emcee: Mando Escamilla [@mandoescamilla](http://twitter.com/mandoescamilla)
 
-Beginner Talk: Title TBD - Mando Escamilla
+Beginner Talk: Tell Us Another Story, Grandpa: Lessons Learned Over 16 Years As A Dev - Mando Escamilla
 
 Advanced Talk: Exploring Rails 4 - J. Austin Hughey (Engine Yard)
 
