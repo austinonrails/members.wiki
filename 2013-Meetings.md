@@ -106,9 +106,9 @@ Socialization Practice Sponsor: ?
 
 ## October 2013
 
-Planner: TBD
+Planner: Theo Mills [@twmills](http://twitter.com/twmills)
 
-Emcee: ?
+Emcee: Theo Mills [@twmills](http://twitter.com/twmills)
 
 Beginner Talk: ?
 
