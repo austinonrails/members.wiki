@@ -82,7 +82,7 @@ Planner: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs)
 
 Emcee:  Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs)
 
-Beginner Talk: ?
+Beginner Talk: MakerSquare Women Developer Panel [@makersquare](http://twitter.com/makersquare)
 
 Advanced Talk: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs) - Scaling Rails on AWS
 
