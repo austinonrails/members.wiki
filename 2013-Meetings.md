@@ -68,9 +68,9 @@ Planner: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
 Emcee: Brandon Harris [@bbwharris](http://twitter.com/bbwharris)
 
-Beginner Talk: [Practical Pairing](http://blog.quarternotecoda.com/practical-pairing) - [@marksim](http://twitter.com/marksim)
+Beginner Talk:  ??? - [@karmajunkie](http://twitter.com/karmajunkie)
 
-Advanced Talk: Atomicity #doingitwrong - Brandon Harris
+Advanced Talk: Atomicity #doingitwrong - [@bbwharris](http://twitter.com/bbwharris)
 
 Food Sponsor: [Ticketbud](https://ticketbud.com)
 
