@@ -110,7 +110,7 @@ Planner: Theo Mills [@twmills](http://twitter.com/twmills)
 
 Emcee: Theo Mills [@twmills](http://twitter.com/twmills)
 
-Beginner Talk: ?
+Beginner Talk: Theo Mills [@twmills](http://twitter.com/twmills)
 
 Advanced Talk: Hayes Davis - Next Level Sh*t
 
