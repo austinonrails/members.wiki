@@ -88,7 +88,7 @@ Advanced Talk: Aaron Scruggs [@techscruggs](http://twitter.com/techscruggs) - Sc
 
 Food Sponsor: AcademicWorks
 
-Socialization Practice Sponsor: [MakerSquare Design For Developers] (http://themakersquare.com/design/course)
+Socialization Practice Sponsor: [Third Prestige] (http://www.thirdprestige.com)
 
 ## September 2013
 
