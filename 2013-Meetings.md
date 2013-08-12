@@ -96,9 +96,9 @@ Planner: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
 Emcee: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
-Beginner Talk: ?
+Beginner Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Rails + JS lovefest (RequireJS, shared client/server-side templates, etc.)
 
-Advanced Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Rails + JS lovefest (RequireJS, shared client/server-side templates, etc.)
+Advanced Talk: Jonathan Spies [@jspies](http://twitter.com/jspies) - "Party Like It's 1995"
 
 Food Sponsor: ?
 
