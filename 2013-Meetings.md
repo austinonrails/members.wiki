@@ -114,9 +114,9 @@ Beginner Talk: Theo Mills [@twmills](http://twitter.com/twmills)
 
 Advanced Talk: Hayes Davis - Next Level Sh*t
 
-Food Sponsor: ?
+Food Sponsor: Union Metrics
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: Union Metrics
 
 ## November 2013
 
