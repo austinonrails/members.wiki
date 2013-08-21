@@ -120,13 +120,13 @@ Socialization Practice Sponsor: Union Metrics
 
 ## November 2013
 
-Planner: TBD
+Planner: Scott Bellware [@sbellware](http://twitter.com/sbellware)
 
-Emcee: ?
+Emcee: Scott Bellware [@sbellware](http://twitter.com/sbellware)
 
-Beginner Talk: ?
+Beginner Talk: Use the Lib: Structure Your Rails App for Less Friction and Easier Growth ((Scott Bellware [@sbellware](http://twitter.com/sbellware))
 
-Advanced Talk: ?
+Advanced Talk: Go Big by Getting Small: Break a Big, Snarly Big Rails App into Docile, Submissive Pieces ((Mando Escamilla [@mandoescamilla](http://twitter.com/mandoescamilla))
 
 Food Sponsor: ?
 
