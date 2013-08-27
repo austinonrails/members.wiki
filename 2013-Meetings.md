@@ -100,7 +100,7 @@ Beginner Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Rails 
 
 Advanced Talk: Jonathan Spies [@jspies](http://twitter.com/jspies) - "Party Like It's 1995"
 
-Food Sponsor: ?
+Food Sponsor: Learning List
 
 Socialization Practice Sponsor: ?
 
