@@ -102,7 +102,7 @@ Advanced Talk: Jonathan Spies [@jspies](http://twitter.com/jspies) - "Party Like
 
 Food Sponsor: Learning List
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: Tek Systems
 
 ## October 2013
 
