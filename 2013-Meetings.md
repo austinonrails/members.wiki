@@ -96,7 +96,7 @@ Planner: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
 Emcee: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell)
 
-Beginner Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Rails + JS lovefest (RequireJS, shared client/server-side templates, etc.)
+Beginner Talk: Tim Tyrrell [@timtyrrell](http://twitter.com/timtyrrell) - Outside-In Development
 
 Advanced Talk: Jonathan Spies [@jspies](http://twitter.com/jspies) - "Party Like It's 1995"
 
