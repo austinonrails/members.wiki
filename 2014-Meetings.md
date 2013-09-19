@@ -1,5 +1,3 @@
-# 2014 Meetings
-
 ## January 2014
 
 Planner: TBD
