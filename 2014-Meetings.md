@@ -26,7 +26,7 @@ Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
 
-March 2014 - Austin on Rails SXSW Happy Hour
+## March 2014 - Austin on Rails SXSW Happy Hour
 
-PLEASE email sponsors -at- austin on rails -dot- org if you would like to be a premier sponsor!  we need your help.
+**PLEASE email sponsors -at- austin on rails -dot- org if you would like to be a premier sponsor!  we need your help.**
 
