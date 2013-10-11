@@ -110,9 +110,9 @@ Planner: Theo Mills [@twmills](http://twitter.com/twmills)
 
 Emcee: Theo Mills [@twmills](http://twitter.com/twmills)
 
-Beginner Talk: Theo Mills [@twmills](http://twitter.com/twmills)
+Beginner Talk: Ben Kimball - Visualizing Data with Rails and D3.js: The Basics 
 
-Advanced Talk: Hayes Davis - Next Level Sh*t
+Advanced Talk: Hayes Davis - Real World SOA: What happens when services stop being polite and start getting real
 
 Food Sponsor: Union Metrics
 
