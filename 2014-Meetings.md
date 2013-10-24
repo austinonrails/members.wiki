@@ -1,12 +1,12 @@
 ## January 2014
 
-Planner: TBD
+Planner: Jeff Felchner @jfelchner
 
-Emcee: ?
+Emcee: Jeff Felchner @jfelchner
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Jeff Felchner - Using Rails Engines as an SOA Middle Ground
 
 Food Sponsor: ?
 
