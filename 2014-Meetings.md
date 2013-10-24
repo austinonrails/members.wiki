@@ -1,8 +1,8 @@
 ## January 2014
 
-Planner: Jeff Felchner @jfelchner
+Planner: Jeff Felchner [@jfelchner](http://twitter.com/jfelchner)
 
-Emcee: Jeff Felchner @jfelchner
+Emcee: Jeff Felchner [@jfelchner](http://twitter.com/jfelchner)
 
 Beginner Talk: ?
 
