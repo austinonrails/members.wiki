@@ -10,7 +10,7 @@ Advanced Talk: Jeff Felchner - Using Rails Engines as an SOA Middle Ground
 
 Food Sponsor: ?
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## February 2014
 
