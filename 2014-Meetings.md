@@ -14,13 +14,13 @@ Socialization Practice Sponsor: OwnLocal
 
 ## February 2014
 
-Planner: TBD
+Planner: Damon Clinkscales
 
-Emcee: ?
+Emcee: Damon Clinkscales
 
-Beginner Talk: ?
+Beginner Talk: Lightning Round 1
 
-Advanced Talk: ?
+Advanced Talk: Lightning Round 2
 
 Food Sponsor: ?
 
