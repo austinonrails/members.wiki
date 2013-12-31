@@ -4,7 +4,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 # Section 1 (7-8PM)
 
-1. Talk 1 (title, name, twitter handle)
+1. "On User Groups", Damon Clinkscales, @[damon](http://twitter.com/damon)
 1. Talk 2 (title, name, twitter handle)
 1. Talk 3 (title, name, twitter handle)
 1. Talk 4 (title, name, twitter handle)
@@ -15,8 +15,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 1. Talk 1 (title, name, twitter handle)
 1. Talk 2 (title, name, twitter handle)
-1. Talk 3 ("TDD, other kinds", Nola Stowe, @rubygeekdotcom)
+1. "TDD, other kinds", Nola Stowe, @[rubygeekdotcom](http://twitter.com/rubygeekdotcom)
 1. Talk 4 (title, name, twitter handle)
 1. Talk 5 (title, name, twitter handle)
 1. Talk 6 (title, name, twitter handle)
-
