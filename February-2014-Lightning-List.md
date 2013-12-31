@@ -15,7 +15,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 1. Talk 1 (title, name, twitter handle)
 1. Talk 2 (title, name, twitter handle)
-1. Talk 3 (Beyond TDD, other techniques, name, @rubygeekdotcom)
+1. Talk 3 (Beyond TDD, other techniques, Nola Stowe, @rubygeekdotcom)
 1. Talk 4 (title, name, twitter handle)
 1. Talk 5 (title, name, twitter handle)
 1. Talk 6 (title, name, twitter handle)
