@@ -4,9 +4,9 @@ Planner: Jeff Felchner [@jfelchner](http://twitter.com/jfelchner)
 
 Emcee: Jeff Felchner [@jfelchner](http://twitter.com/jfelchner)
 
-Beginner Talk: ?
+Beginner Talk: [Clare Glinka](http://blog.clareglinka.com/) - How to Make a Ruby Gem (aka The Things I Wish I'd Known Before Writing My First Gem)
 
-Advanced Talk: Jeff Felchner - Using Rails Engines as an SOA Middle Ground
+Advanced Talk: [Jeff Felchner](http://jefffelchner.com) - Using Rails Engines as an SOA Middle Ground
 
 Food Sponsor: ?
 
