@@ -30,3 +30,16 @@ Socialization Practice Sponsor: ?
 
 **PLEASE email sponsors -at- austin on rails -dot- org if you would like to be a premier sponsor!  we need your help.**
 
+## May 2014
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: Lance Woodson - Fixing Foundations (Without Shaking the Walls) -  Covers lessons learned while shoring up the Resque-based backgrounding architecture at PeopleAdmin and exposure to gems we've released that helped along the way.
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
