@@ -32,7 +32,7 @@ Socialization Practice Sponsor: ?
 
 ## May 2014
 
-Planner: ?
+Planner: Lance Woodson
 
 Emcee: ?
 
