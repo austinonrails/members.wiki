@@ -34,12 +34,12 @@ Socialization Practice Sponsor: ?
 
 Planner: Lance Woodson
 
-Emcee: ?
+Emcee: Jonathan Hardy
 
 Beginner Talk: ?
 
 Advanced Talk: Lance Woodson - Fixing Foundations (Without Shaking the Walls) -  Covers lessons learned while shoring up the Resque-based backgrounding architecture at PeopleAdmin and exposure to gems we've released that helped along the way.
 
-Food Sponsor: ?
+Food Sponsor: PeopleAdmin
 
 Socialization Practice Sponsor: ?
