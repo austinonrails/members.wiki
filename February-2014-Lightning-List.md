@@ -14,7 +14,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 # Section 2 (8-9PM)
 
 1. Talk 1 (title, name, twitter handle)
-1. Talk 2 (title, name, twitter handle)
+1. "A sprinkling of Ember", Brandon Hays, @[tehviking](http://twitter.com/tehviking)
 1. "TDD, other kinds", Nola Stowe, @[rubygeekdotcom](http://twitter.com/rubygeekdotcom)
 1. Talk 4 (title, name, twitter handle)
 1. Talk 5 (title, name, twitter handle)
