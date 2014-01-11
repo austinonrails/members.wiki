@@ -13,6 +13,7 @@ Food Sponsor: ?
 Socialization Practice Sponsor: OwnLocal
 
 ## February 2014
+signup here -> [https://github.com/austinonrails/members/wiki/February-2014-Lightning-List](https://github.com/austinonrails/members/wiki/February-2014-Lightning-List)
 
 Planner: Damon Clinkscales
 
