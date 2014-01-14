@@ -5,7 +5,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 # Section 1 (7-8PM)
 
 1. "On User Groups", Damon Clinkscales, @[damon](http://twitter.com/damon)
-1. Talk 2 (title, name, twitter handle)
+2. chef-book, JJ Asghar, , @[jjasghar](http://twitter.com/jjasghar)
 1. Talk 3 (title, name, twitter handle)
 1. "One-off code vs reusable code: Why didn't I think about this before I started?", Derrick Parkhurst @[8bsn](http://twitter.com/8bsn) [github](https://github.com/thirtysixthspan)
 1. Talk 5 (title, name, twitter handle)
