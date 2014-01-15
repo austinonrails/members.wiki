@@ -8,7 +8,7 @@ Beginner Talk: [Clare Glinka](http://blog.clareglinka.com/) - How to Make a Ruby
 
 Advanced Talk: [Jeff Felchner](http://jefffelchner.com) - Using Rails Engines as an SOA Middle Ground
 
-Food Sponsor: ?
+Food Sponsor: The Frontside
 
 Socialization Practice Sponsor: OwnLocal
 
