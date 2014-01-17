@@ -8,7 +8,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 2. [chef-book](https://github.com/jjasghar/chef-book), JJ Asghar, @[jjasghar](http://twitter.com/jjasghar)
 1. Talk 3 (title, name, twitter handle)
 1. "One-off code vs reusable code: Why didn't I think about this before I started?", Derrick Parkhurst @[8bsn](http://twitter.com/8bsn) [github](https://github.com/thirtysixthspan)
-1. Talk 5 (title, name, twitter handle)
+1. "Building a Ruby command line app", Ben Rogers
 1. Talk 6 (title, name, twitter handle)
 
 # Section 2 (8-9PM)
