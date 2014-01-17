@@ -41,6 +41,20 @@ Beginner Talk: ?
 
 Advanced Talk: Lance Woodson - Fixing Foundations (Without Shaking the Walls) -  Covers lessons learned while shoring up the Resque-based backgrounding architecture at PeopleAdmin and exposure to gems we've released that helped along the way.
 
-Food Sponsor: PeopleAdmin
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## June 2014
+
+Planner: Theo Mills
+
+Emcee: ?
+
+Beginner Talk: Theo Mills
+
+Advanced Talk: ?
+
+Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
