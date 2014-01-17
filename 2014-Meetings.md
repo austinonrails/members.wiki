@@ -49,7 +49,7 @@ Socialization Practice Sponsor: ?
 
 Planner: Theo Mills
 
-Emcee: ?
+Emcee: Theo Mills
 
 Beginner Talk: Theo Mills
 
