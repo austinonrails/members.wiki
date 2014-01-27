@@ -16,6 +16,6 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 1. Talk 1 (title, name, twitter handle)
 1. "A sprinkling of Ember", Brandon Hays, @[tehviking](http://twitter.com/tehviking)
 1. "Practice, Practice, Practice", Nola Stowe, @[rubygeekdotcom](http://twitter.com/rubygeekdotcom)
-1. Talk 4 (title, name, twitter handle)
+1. "High-performance image uploads with CarrierWave", Nathaniel Jones, @[thenthj](http://twitter.com/thenthj)
 1. Talk 5 (title, name, twitter handle)
 1. Talk 6 (title, name, twitter handle)
