@@ -18,4 +18,4 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 1. "Practice, Practice, Practice", Nola Stowe, @[rubygeekdotcom](http://twitter.com/rubygeekdotcom)
 1. "High-performance image uploads with CarrierWave", Nathaniel Jones, @[thenthj](http://twitter.com/thenthj)
 1. "True Fact: This is the BEST way to configuration management yourself... ever.", Jeff Felchner @[jfelchner](http://twitter.com/jfelchner)
-1. "You Need More Nouns: A RESTful Rant", Theo Mills, @[twmills](http://twitter.com/twmills)
+1. "A RESTful Rant", Theo Mills, @[twmills](http://twitter.com/twmills)
