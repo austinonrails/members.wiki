@@ -13,7 +13,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 # Section 2 (8-9PM)
 
-1. "Ack!  People are using my app!  Now what?", justin Litchfield, @sototallysweet
+1. "Ack!  People are using my app!  Now what?", Justin Litchfield, @[sototallysweet](http://twitter.com/sototallysweet)
 1. "A sprinkling of Ember", Brandon Hays, @[tehviking](http://twitter.com/tehviking)
 1. "Practice, Practice, Practice", Nola Stowe, @[rubygeekdotcom](http://twitter.com/rubygeekdotcom)
 1. "High-performance image uploads with CarrierWave", Nathaniel Jones, @[thenthj](http://twitter.com/thenthj)
