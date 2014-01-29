@@ -9,7 +9,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 1. Talk 3 (title, name, twitter handle)
 1. "One-off code vs reusable code: Why didn't I think about this before I started?", Derrick Parkhurst @[8bsn](http://twitter.com/8bsn) [github](https://github.com/thirtysixthspan)
 1. "Building a Ruby command line app", Ben Rogers
-1. "High Performance APIs with Ruby", James Higginbotham, @[launchany](http:// twitter.com/launchany)
+1. "5 Ways to Build Better REST APIs with Ruby", James Higginbotham, @[launchany](http:// twitter.com/launchany)
 
 # Section 2 (8-9PM)
 
