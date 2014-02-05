@@ -27,7 +27,6 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Involver
 * University of Texas
 * DPS
-* Mumboe
 * Vertive
 * Bypass Lane
 * CrossRoads Systems
