@@ -23,9 +23,9 @@ Beginner Talk: Lightning Round 1
 
 Advanced Talk: Lightning Round 2
 
-Food Sponsor: ?
+Food Sponsor: LoneStarRuby
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: LoneStarRuby
 
 ## March 2014 - Austin on Rails SXSW Happy Hour
 
