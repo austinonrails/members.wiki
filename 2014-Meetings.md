@@ -29,7 +29,23 @@ Socialization Practice Sponsor: LoneStarRuby
 
 ## March 2014 - Austin on Rails SXSW Happy Hour
 
+[Devs RSVP here](https://austinonrails.ticketbud.com/sxsw-happy-hour-2014)
+
 **PLEASE email sponsors -at- austin on rails -dot- org if you would like to be a premier sponsor!  we need your help.**
+
+## April 2014
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
 
 ## May 2014
 
