@@ -37,13 +37,13 @@ Socialization Practice Sponsor: LoneStarRuby
 
 Planner: ?
 
-Emcee: ?
+Emcee: [Chad Bailey](https://twitter.com/chadbailey59)
 
-Beginner Talk: ?
+Beginner Talk: [Chad Bailey](https://twitter.com/chadbailey59) - Understanding (and Fixing) Rails App Performance on Heroku
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: Heroku
 
 Socialization Practice Sponsor: ?
 
