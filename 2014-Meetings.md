@@ -45,7 +45,7 @@ Advanced Talk: ?
 
 Food Sponsor: Heroku
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## May 2014
 
