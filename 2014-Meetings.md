@@ -35,7 +35,7 @@ Socialization Practice Sponsor: LoneStarRuby
 
 ## April 2014
 
-Planner: ?
+Planner: Chad Bailey
 
 Emcee: [Chad Bailey](https://twitter.com/chadbailey59)
 
