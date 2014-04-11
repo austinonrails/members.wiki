@@ -41,7 +41,7 @@ Emcee: [Chad Bailey](https://twitter.com/chadbailey59)
 
 Beginner Talk: [Chad Bailey](https://twitter.com/chadbailey59) - Understanding (and Fixing) Rails App Performance on Heroku
 
-Advanced Talk: ?
+Advanced Talk: [Keith Gaddis](https://github.com/karmajunkie) - Monolithic SOA: Doing the right thing the wrong way (or was it the other way around?)
 
 Food Sponsor: Heroku
 
