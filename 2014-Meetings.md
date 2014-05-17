@@ -57,9 +57,9 @@ Beginner Talk: Patrick Morgan - Deconstructing your Code with Pry - Software is 
 
 Advanced Talk: Lance Woodson - Fixing Foundations (Without Shaking the Walls) -  A retrospective of work on a foundational element of PeopleAdmin’s technology stack — backgrounding with Resque.  The problems were difficult to diagnose, manifesting mostly in production.  The work would be risky, with the potential to cause outages across all applications.  And the solutions required the building of tools not yet available.  I will share my ideas in how to deal with these type of gnarly issues in light of this experience and demonstrate some of the tools developed by PeopleAdmin and released as open source gems that might help others dealing with chronic problems in their backgrounding layer.
 
-Food Sponsor: ?
+Food Sponsor: PeopleAdmin
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: PeopleAdmin
 
 ## June 2014
 
