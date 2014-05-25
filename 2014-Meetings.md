@@ -67,9 +67,9 @@ Planner: Theo Mills
 
 Emcee: Theo Mills
 
-Beginner Talk: Theo Mills
+Beginner Talk: 
 
-Advanced Talk: ?
+Advanced Talk: Theo Mills
 
 Food Sponsor: ?
 
