@@ -71,6 +71,6 @@ Beginner Talk:
 
 Advanced Talk: Theo Mills
 
-Food Sponsor: ?
+Food Sponsor: ShippingEasy
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: ShippingEasy
