@@ -67,7 +67,7 @@ Planner: Theo Mills
 
 Emcee: Theo Mills
 
-Beginner Talk: ???
+Beginner Talk: Matt Swain
 
 Advanced Talk: Theo Mills
 
