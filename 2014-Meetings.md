@@ -67,10 +67,52 @@ Planner: Theo Mills
 
 Emcee: Theo Mills
 
-Beginner Talk: 
+Beginner Talk: ???
 
 Advanced Talk: Theo Mills
 
 Food Sponsor: ShippingEasy
 
 Socialization Practice Sponsor: ShippingEasy
+
+## July 2014
+
+Planner: ???
+
+Emcee: ???
+
+Beginner Talk: ???
+
+Advanced Talk: ???
+
+Food Sponsor: ???
+
+Socialization Practice Sponsor: OwnLocal
+
+## August 2014
+
+Planner: ???
+
+Emcee: ???
+
+Beginner Talk: ???
+
+Advanced Talk: ???
+
+Food Sponsor: ???
+
+Socialization Practice Sponsor: ???
+
+## September 2014
+
+Planner: ???
+
+Emcee: ???
+
+Beginner Talk: ???
+
+Advanced Talk: ???
+
+Food Sponsor: ???
+
+Socialization Practice Sponsor: ???
