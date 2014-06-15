@@ -69,7 +69,8 @@ Emcee: Theo Mills
 
 Beginner Talk: Matt Swain
 
-Advanced Talk: Theo Mills - Refactoring Outside the Stack
+Advanced Talk: Theo Mills - *Refactoring Outside the Stack*
+
 For most large Rails applications, ActiveRecord models eventually become junk drawers full of callbacks, business logic and predicate methods. Using Code Climate’s “7 Patterns to Refactor Fat ActiveRecord Models” blog post as a guide, I’ll discuss the pros and cons of each recommended strategy, offering real world tips and code examples alo
 
 Food Sponsor: ShippingEasy
