@@ -67,7 +67,9 @@ Planner: Theo Mills
 
 Emcee: Theo Mills
 
-Beginner Talk: Matt Swain
+Beginner Talk: Matt Swain - *Unix Tricks for Rails Developers*
+<br>
+Most Rails Developers use the Unix shell, Bash (or a variant), every day.  However, many newcomers don't utilize the full potential of this ubiquitous command line interface to the Unix operating system.  In this talk, I'll discuss powerful features and tricks of the Bash shell to help improve your day to day life developing with Rails!
 
 Advanced Talk: Theo Mills - *Refactoring Outside the Stack*
 <br>
