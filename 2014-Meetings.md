@@ -109,13 +109,13 @@ Socialization Practice Sponsor: ???
 
 ## September 2014
 
-Planner: ???
+Planner: [Tim Tyrrell](https://twitter.com/timtyrrell)
 
-Emcee: ???
+Emcee: [Tim Tyrrell](https://twitter.com/timtyrrell)
 
-Beginner Talk: ???
+Beginner Talk: [Tim Tyrrell](https://twitter.com/timtyrrell) - Something with JavaScript, obviously!
 
-Advanced Talk: ???
+Advanced Talk: [Nick Means](https://twitter.com/nmeans) - You are Not an Impostor
 
 Food Sponsor: ???
 
