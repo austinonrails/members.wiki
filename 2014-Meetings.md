@@ -89,7 +89,7 @@ Beginner Talk: ???
 
 Advanced Talk: ???
 
-Food Sponsor: ???
+Food Sponsor: WePay
 
 Socialization Practice Sponsor: OwnLocal
 
