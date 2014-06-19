@@ -120,3 +120,17 @@ Advanced Talk: [Nick Means](https://twitter.com/nmeans) - You are Not an Imposto
 Food Sponsor: ???
 
 Socialization Practice Sponsor: ???
+
+## October 2014
+
+Planner: ???
+
+Emcee: ???
+
+Beginner Talk: ???
+
+Advanced Talk: [Michael May](https://twitter.com/ehm_may) - Edge cache dynamic rails apps
+
+Food Sponsor:???
+
+Socialization Practice Sponsor: [Fastly](https://github.com/fastly/)
