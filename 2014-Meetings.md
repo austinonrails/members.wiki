@@ -81,13 +81,13 @@ Socialization Practice Sponsor: ShippingEasy
 
 ## July 2014
 
-Planner: ???
+Planner: Damon Clinkscales
 
-Emcee: ???
+Emcee: Damon Clinkscales
 
-Beginner Talk: ???
+Beginner Talk: PLEASE HELP???
 
-Advanced Talk: ???
+Advanced Talk: Scott Feinberg - Building a Geo-Distributed Infrastructure for your Rails App
 
 Food Sponsor: WePay
 
