@@ -87,9 +87,9 @@ Emcee: Damon Clinkscales
 
 Beginner Talk: PLEASE HELP???
 
-Advanced Talk: Scott Feinberg - Building a Geo-Distributed Infrastructure for your Rails App
+Advanced Talk: [Scott Feinberg @scottefein](https://twitter.com/scottefein) - Building a Geo-Distributed Infrastructure for your Rails App
 
-Food Sponsor: WePay
+Food Sponsor: [WePay](https://www.wepay.com)
 
 Socialization Practice Sponsor: OwnLocal
 
