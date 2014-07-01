@@ -85,13 +85,13 @@ Planner: Damon Clinkscales
 
 Emcee: Damon Clinkscales
 
-Beginner Talk: PLEASE HELP???
+Beginner Talk: You?
 
 Advanced Talk: [Scott Feinberg @scottefein](https://twitter.com/scottefein) - Building a Geo-Distributed Infrastructure for your Rails App
 
 Food Sponsor: [WePay](https://www.wepay.com)
 
-Socialization Practice Sponsor: OwnLocal
+Socialization Practice Sponsor: [OwnLocal](https://www.ownlocal.com)
 
 ## August 2014
 
