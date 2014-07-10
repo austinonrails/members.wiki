@@ -16,7 +16,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Thank Thank Notes
 * Metasploit
 * GameSalad
-* RealHQ
+* Real HQ
 * AcademicWorks
 * Moodfish
 * Pocket Hotline
