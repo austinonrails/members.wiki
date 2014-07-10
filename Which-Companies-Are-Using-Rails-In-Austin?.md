@@ -39,3 +39,4 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * OwnLocal
 * Querium
 * MakerSquare
+* Equipboard
