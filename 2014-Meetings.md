@@ -85,7 +85,7 @@ Planner: Damon Clinkscales
 
 Emcee: Damon Clinkscales
 
-Beginner Talk: You?
+Beginner Talk: MakerSquare Students (4 talks)
 
 Advanced Talk: [Scott Feinberg @scottefein](https://twitter.com/scottefein) - Building a Geo-Distributed Infrastructure for your Rails App
 
