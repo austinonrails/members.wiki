@@ -101,7 +101,7 @@ Emcee: ???
 
 Beginner Talk: ???
 
-Advanced Talk: ???
+Advanced Talk: [Joshua Cody][https://twitter.com/jpcody] - Something something catchy title about using ARel without going insane
 
 Food Sponsor: ???
 
