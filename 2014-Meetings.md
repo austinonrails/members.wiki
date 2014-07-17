@@ -101,7 +101,9 @@ Emcee: ???
 
 Beginner Talk: ???
 
-Advanced Talk: [Joshua Cody](https://twitter.com/jpcody) - Something something catchy title about using ARel without going insane
+Advanced Talk: [Joshua Cody](https://twitter.com/jpcody) - _Arel for Software Writers and Computer Scientists_
+<br />
+A relational algebra? Abstract syntax trees? The visitor pattern? There's a lot of neat patterns and computer science behind Arel, but it's also easy to write queries that make your coworkers go :rage4:. What are the patterns and principles behind one of Rails' nicest tools, and how can we wield them tastefully?
 
 Food Sponsor: ???
 
