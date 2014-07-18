@@ -95,11 +95,11 @@ Socialization Practice Sponsor: [OwnLocal](https://www.ownlocal.com)
 
 ## August 2014
 
-Planner: ???
+Planner: TBD
 
-Emcee: ???
+Emcee: TBD
 
-Beginner Talk: ???
+Beginner Talk: Khash Sajadi - TBD
 
 Advanced Talk: [Joshua Cody](https://twitter.com/jpcody) - _Arel for Software Writers and Computer Scientists_
 <br />
