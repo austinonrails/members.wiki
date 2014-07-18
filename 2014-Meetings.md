@@ -119,7 +119,7 @@ Beginner Talk: [Tim Tyrrell](https://twitter.com/timtyrrell) - Something with Ja
 
 Advanced Talk: [Nick Means](https://twitter.com/nmeans) - You are Not an Impostor
 
-Food Sponsor: ???
+Food Sponsor: Cloud 66
 
 Socialization Practice Sponsor: ???
 
