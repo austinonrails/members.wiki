@@ -95,9 +95,9 @@ Socialization Practice Sponsor: [OwnLocal](https://www.ownlocal.com)
 
 ## August 2014
 
-Planner: TBD
+Planner: Aaron Scruggs
 
-Emcee: TBD
+Emcee: Aaron Scruggs
 
 Beginner Talk: Khash Sajadi - TBD
 
@@ -105,7 +105,7 @@ Advanced Talk: [Joshua Cody](https://twitter.com/jpcody) - _Arel for Software Wr
 <br />
 A relational algebra? Abstract syntax trees? The visitor pattern? There's a lot of neat patterns and computer science behind Arel, but it's also easy to write queries that make your coworkers go :rage4:. What are the patterns and principles behind one of Rails' nicest tools, and how can we wield them tastefully?
 
-Food Sponsor: ???
+Food Sponsor: AcademicWorks, inc.
 
 Socialization Practice Sponsor: ???
 
