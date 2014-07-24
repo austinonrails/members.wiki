@@ -99,7 +99,7 @@ Planner: Aaron Scruggs
 
 Emcee: Aaron Scruggs
 
-Beginner Talk: Khash Sajadi - TBD
+Beginner Talk: Khash Sajadi - Backgrounding
 
 Advanced Talk: [Joshua Cody](https://twitter.com/jpcody) - _Arel for Software Writers and Computer Scientists_
 <br />
