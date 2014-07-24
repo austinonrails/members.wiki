@@ -107,7 +107,7 @@ A relational algebra? Abstract syntax trees? The visitor pattern? There's a lot 
 
 Food Sponsor: AcademicWorks, inc.
 
-Socialization Practice Sponsor: ???
+Socialization Practice Sponsor: South by Southwest
 
 ## September 2014
 
