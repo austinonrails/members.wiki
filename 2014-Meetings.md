@@ -121,7 +121,7 @@ Advanced Talk: [Nick Means](https://twitter.com/nmeans) - You are Not an Imposto
 
 Food Sponsor: Cloud 66
 
-Socialization Practice Sponsor: ???
+Socialization Practice Sponsor: [thoughtbot](https://twitter.com/thoughtbot)
 
 ## October 2014
 
