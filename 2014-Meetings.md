@@ -113,7 +113,7 @@ Socialization Practice Sponsor: South by Southwest
 
 Planner: [Tim Tyrrell](https://twitter.com/timtyrrell)
 
-Emcee: [Tim Tyrrell](https://twitter.com/realntl)
+Emcee: [Nathan Ladd](https://twitter.com/realntl)
 
 Beginner Talk: [Nathan Ladd](https://twitter.com/realntl) - Better Testing By Questioning Everything
 
