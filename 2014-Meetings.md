@@ -111,7 +111,7 @@ Socialization Practice Sponsor: South by Southwest
 
 ## September 2014
 
-Planner: [Nathan Ladd](https://twitter.com/realntl)
+Planner: [Tim Tyrrell](https://twitter.com/timtyrrell)
 
 Emcee: [Nathan Ladd](https://twitter.com/realntl)
 
