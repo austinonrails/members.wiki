@@ -133,6 +133,6 @@ Beginner Talk: ???
 
 Advanced Talk: [Michael May](https://twitter.com/ehm_may) - Edge cache dynamic rails apps
 
-Food Sponsor:???
+Food Sponsor:[OwnLocal](https://www.ownlocal.com)
 
 Socialization Practice Sponsor: [Fastly](https://github.com/fastly/)
