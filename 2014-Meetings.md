@@ -129,7 +129,7 @@ Planner: ???
 
 Emcee: ???
 
-Beginner Talk: ???
+Beginner Talk: [Anthony Lewis](https://twitter.com/anthonylewis) - TBD
 
 Advanced Talk: [Michael May](https://twitter.com/ehm_may) - Edge cache dynamic rails apps
 
