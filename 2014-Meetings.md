@@ -127,9 +127,9 @@ Socialization Practice Sponsor: [thoughtbot](https://twitter.com/thoughtbot)
 
 Planner: ???
 
-Emcee: ???
+Emcee: [Anthony Lewis](https://twitter.com/anthonylewis)
 
-Beginner Talk: [Anthony Lewis](https://twitter.com/anthonylewis) - TBD
+Beginner Talk: [Anthony Lewis](https://twitter.com/anthonylewis) - What's new in Rails 4.2
 
 Advanced Talk: [Michael May](https://twitter.com/ehm_may) - Edge cache dynamic rails apps
 
