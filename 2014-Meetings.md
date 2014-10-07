@@ -125,7 +125,7 @@ Socialization Practice Sponsor: [thoughtbot](https://twitter.com/thoughtbot)
 
 ## October 2014
 
-Planner: ???
+Planner: Damon Clinkscales
 
 Emcee: [Anthony Lewis](https://twitter.com/anthonylewis)
 
@@ -136,3 +136,21 @@ Advanced Talk: [Michael May](https://twitter.com/ehm_may) - Edge cache dynamic r
 Food Sponsor:[OwnLocal](https://www.ownlocal.com)
 
 Socialization Practice Sponsor: [Fastly](https://github.com/fastly/)
+
+## November 2014
+
+Planner: Scott Bellware
+
+Emcee: Scott Bellware
+
+Beginner Talk: TBD
+
+Advanced Talk: TBD
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## December 2014
+
+Austin Holiday Web Bash - stay tuned for details!
