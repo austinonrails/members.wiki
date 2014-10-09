@@ -131,7 +131,7 @@ Emcee: [Anthony Lewis](https://twitter.com/anthonylewis)
 
 Beginner Talk: [Anthony Lewis](https://twitter.com/anthonylewis) - What's new in Rails 4.2
 
-Advanced Talk: [Michael May](https://twitter.com/ehm_may) - Edge cache dynamic rails apps
+Advanced Talk: [Michael May](https://twitter.com/ohaimmay) - Edge cache dynamic rails apps
 
 Food Sponsor:[OwnLocal](https://www.ownlocal.com)
 
