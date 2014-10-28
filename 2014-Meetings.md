@@ -139,18 +139,8 @@ Socialization Practice Sponsor: [Fastly](https://github.com/fastly/)
 
 ## November 2014
 
-Planner: Scott Bellware
-
-Emcee: Scott Bellware
-
-Beginner Talk: TBD
-
-Advanced Talk: TBD
-
-Food Sponsor: ?
-
-Socialization Practice Sponsor: ?
+CANCELLED - due to Thanksgiving Holiday
 
 ## December 2014
 
-Austin Holiday Web Bash - stay tuned for details!
+Austin Area Holiday Web Bash - stay tuned for details!
