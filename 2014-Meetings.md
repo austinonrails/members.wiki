@@ -133,9 +133,9 @@ Beginner Talk: [Anthony Lewis](https://twitter.com/anthonylewis) - What's new in
 
 Advanced Talk: [Michael May](https://twitter.com/ohaimmay) - Edge cache dynamic rails apps
 
-Food Sponsor:[OwnLocal](https://www.ownlocal.com)
+Food Sponsor: [Fastly](https://github.com/fastly/)
 
-Socialization Practice Sponsor: [Fastly](https://github.com/fastly/)
+Socialization Practice Sponsor: [OwnLocal](https://www.ownlocal.com)
 
 ## November 2014
 
