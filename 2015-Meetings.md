@@ -14,13 +14,11 @@ Socialization Practice Sponsor: ?
 
 ## February 2015
 
-Planner: TBD
+Planner: Damon Clinkscales
 
 Emcee: TBD
 
-Beginner Talk: TBD
-
-Advanced Talk: TBD
+Talk: [Lightning Talks](https://github.com/austinonrails/members/wiki/February-2015-Lightning-List)
 
 Food Sponsor: ?
 
