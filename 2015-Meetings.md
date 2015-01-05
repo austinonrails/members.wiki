@@ -4,13 +4,13 @@ Planner: TBD
 
 Emcee: TBD
 
-Beginner Talk: TBD
+Beginner Talk: You?
 
 Advanced Talk: Steve Madere - Accelerating Rails Development with Hobo
 
 Food Sponsor: ?
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## February 2015
 
