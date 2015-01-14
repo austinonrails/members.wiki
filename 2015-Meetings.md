@@ -2,9 +2,9 @@
 
 Planner: TBD
 
-Emcee: TBD
+Emcee: Anthony Lewis / Matt Swain
 
-Beginner Talk: You?
+Beginner Talk: Anthony Lewis / Matt Swain
 
 Advanced Talk: Steve Madere - Accelerating Rails Development with Hobo
 
