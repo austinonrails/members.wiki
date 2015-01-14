@@ -1,10 +1,10 @@
 ## January 2015
 
-Planner: TBD
+Planner: Damon Clinkscales
 
 Emcee: Matt Swain
 
-Beginner Talk: Anthony Lewis
+Beginner Talk: Anthony Lewis - Active Record Associations
 
 Advanced Talk: Steve Madere - Accelerating Rails Development with Hobo
 
@@ -27,4 +27,3 @@ Socialization Practice Sponsor: ?
 ## March 2015
 
 Austin on Rails SXSW Happy Hour!
-
