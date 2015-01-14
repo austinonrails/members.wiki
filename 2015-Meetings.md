@@ -2,9 +2,9 @@
 
 Planner: TBD
 
-Emcee: Anthony Lewis / Matt Swain
+Emcee: Matt Swain
 
-Beginner Talk: Anthony Lewis / Matt Swain
+Beginner Talk: Anthony Lewis
 
 Advanced Talk: Steve Madere - Accelerating Rails Development with Hobo
 
@@ -16,7 +16,7 @@ Socialization Practice Sponsor: OwnLocal
 
 Planner: Damon Clinkscales
 
-Emcee: TBD
+Emcee: Anthony Lewis
 
 Talk: [Lightning Talks](https://github.com/austinonrails/members/wiki/February-2015-Lightning-List)
 
