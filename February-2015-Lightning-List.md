@@ -13,3 +13,4 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 # Section 2 (8-9PM)
 
+1. "Firing the Asset Pipeline for your Single-Page App", Brandon Hays, [@tehviking](http://twitter.com/tehviking)
