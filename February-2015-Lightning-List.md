@@ -9,7 +9,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 1. (probably something about React.js), Tim Tyrrell, [@timtyrrell](http://twitter.com/timtyrrell)
 1. "One Weird Trick To Become A Better Developer", Nickolas Means, [@nmeans](http://twitter.com/nmeans)
 1. "The Best of Both Worlds: JSON in Postgres 9.4", Chad Bailey, [@chadbailey59](http://twitter.com/chadbailey59)
-1. "Your Talk", Your Name, @[yourtwitterhandle](http://twitter.com/yourtwitterhandle)
+1. 
 
 # Section 2 (8-9PM)
 
