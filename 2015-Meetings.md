@@ -20,9 +20,9 @@ Emcee: Anthony Lewis
 
 Talk: [Lightning Talks](https://github.com/austinonrails/members/wiki/February-2015-Lightning-List)
 
-Food Sponsor: ?
+Food Sponsor: Engine Yard
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: Engine Yard
 
 ## March 2015
 
