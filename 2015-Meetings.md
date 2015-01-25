@@ -27,3 +27,31 @@ Socialization Practice Sponsor: Engine Yard
 ## March 2015
 
 Austin on Rails SXSW Happy Hour!
+
+## April 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## May 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
