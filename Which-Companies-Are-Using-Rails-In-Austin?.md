@@ -1,44 +1,45 @@
 # Companies Using Rails in Austin
 _(list originally gathered from an @austinonrails Twitter conversation in January 2012)_
 
-* Tugg.com
-* SchoolAdmin
-* PeopleAdmin
-* Return Path
-* Food on the Table
-* FacTech
-* SwimTopia
-* MassRelevance
-* OneSpot
+* AcademicWorks
 * Apartment Home Living
 * Auto.com
-* SceneTap
-* Thank Thank Notes
-* Metasploit
-* GameSalad
-* Real HQ
-* AcademicWorks
-* Moodfish
-* Pocket Hotline
-* ThunderTix
-* HourSchool
-* CopperEgg
-* Cubit Planning
-* Involver
-* University of Texas
-* DPS
-* Vertive
 * Bypass Lane
-* CrossRoads Systems
-* Spiceworks
 * CabForward
+* CopperEgg
+* CrossRoads Systems
 * Crushpath
-* Ticketbud
-* MojoWare
-* Trion Worlds
-* OwnLocal
-* Querium
-* MakerSquare
+* Cubit Planning
+* DPS
 * Equipboard
+* FacTech
+* Food on the Table
+* GameSalad
+* HourSchool
+* Involver
+* MakerSquare
+* MassRelevance
+* Metasploit
+* MojoWare
+* Moodfish
 * MyByteApp.com
+* OneSpot
+* OwnLocal
+* PeopleAdmin
+* Pocket Hotline
+* Querium
 * Reaction Housing
+* Real HQ
+* Return Path
+* SceneTap
+* SchoolAdmin
+* Spiceworks
+* SwimTopia
+* Thank Thank Notes
+* ThunderTix
+* Ticketbud
+* Trion Worlds
+* Tugg.com
+* University of Texas
+* Vertive
+* WP Engine
