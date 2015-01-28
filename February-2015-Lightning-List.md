@@ -15,3 +15,4 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 1. "Firing the Asset Pipeline for your Single-Page App", Brandon Hays, [@tehviking](http://twitter.com/tehviking)
 2. "3 learning techniques to stay up-to-date with web technologies", Alejo Rivera, [@alejoriveralara](http://twitter.com/alejoriveralara)
+3. "Pry: greatest hits", Patrick Mahoney, [@patricknmahoney](http://twitter.com/patricknmahoney)
