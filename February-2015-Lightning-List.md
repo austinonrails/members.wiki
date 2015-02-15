@@ -6,7 +6,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 1. "Simplify your operations with orchestra", Nathan Ladd, [@realntl](http://twitter.com/realntl)
 1. "Why Every Form Should Create Something", Ben Brumfield, [@benwbrum](http://twitter.com/benwbrum)
-1. (probably something about React.js), Tim Tyrrell, [@timtyrrell](http://twitter.com/timtyrrell)
+1. "Learn you some React.js", Tim Tyrrell, [@timtyrrell](http://twitter.com/timtyrrell)
 1. "One Weird Trick To Become A Better Developer", Nickolas Means, [@nmeans](http://twitter.com/nmeans)
 1. "The Best of Both Worlds: JSON in Postgres 9.4", Chad Bailey, [@chadbailey59](http://twitter.com/chadbailey59)
 1. "What I Learned Putting In Wood Floors and How It Applies to Development" [@randito](http://twitter.com/randito)
