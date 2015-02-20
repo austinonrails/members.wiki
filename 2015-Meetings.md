@@ -26,9 +26,9 @@ Socialization Practice Sponsor: Engine Yard
 
 ## March 2015
 
-**_SXSW Web Developer Happy Hour_ at Buffalo Billiards upstairs on Monday, March 16**
+**_SXSW Web Developer Happy Hour_ at Buffalo Billiards upstairs on Monday, March 16, 6-9 PM**
 
-**Can you sponsor?  Please [get in touch on Twitter](https://twitter.com/austinonrails)!**
+[RSVP](https://austinonrails.ticketbud.com/sxsw-2015)
 
 ## April 2015
 
