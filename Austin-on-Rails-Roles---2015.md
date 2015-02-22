@@ -4,4 +4,5 @@
 | Accounts Moderator  | review/approve posts on mailing lists and LinkedIn, Follow-back on Twitter, Group adds on LinkedIn  |   |
 | Meetings Coordinator  | Make sure meeting schedule is full and that those on the schedule are going to be able to make it  |   |
 | Sponsorship Coordinator  | Make sure sponsor schedule is full and communicate with sponsors  |   |
+| Special Events | SXSW Web Developer Happy Hour | Britt Ballard |
 
