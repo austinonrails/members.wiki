@@ -2,6 +2,6 @@
 |---|---|---|
 | Social/Promotion  | Manage Twitter account (responses and promo), post to blog, send emails  |   |
 | Accounts Moderator  | review/approve posts on mailing lists and LinkedIn, Follow-back on Twitter, Group adds on LinkedIn  |   |
-| Meetings Coordinator  |   | Make sure meeting schedule is full and that those on the schedule are going to be able to make it  |
+| Meetings Coordinator  | Make sure meeting schedule is full and that those on the schedule are going to be able to make it  |   |
 | Sponsorship Coordinator  | Make sure sponsor schedule is full and communicate with sponsors  |   |
 
