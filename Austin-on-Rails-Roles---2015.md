@@ -1,3 +1,5 @@
+Please add your name anywhere applicable! More than one person allowed in each Volunteer column.
+
 | Role  |  Description | Interested Volunteers |
 |---|---|---|
 | Social/Promotion Coordinator | Manage Twitter account (responses and promo), post to blog, send emails  | Anthony Lewis   |
