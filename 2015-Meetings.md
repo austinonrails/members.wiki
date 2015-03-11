@@ -40,7 +40,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: Sharethrough
 
 Socialization Practice Sponsor: ?
 
