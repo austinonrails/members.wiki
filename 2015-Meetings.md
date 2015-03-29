@@ -32,7 +32,7 @@ Socialization Practice Sponsor: Engine Yard
 
 ## April 2015
 
-Planner: ?
+Planner: Damon Clinkscales
 
 Emcee: ?
 
@@ -42,7 +42,7 @@ Advanced Talk: ?
 
 Food Sponsor: Sharethrough
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## May 2015
 
