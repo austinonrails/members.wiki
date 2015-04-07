@@ -34,11 +34,11 @@ Socialization Practice Sponsor: Engine Yard
 
 Planner: Damon Clinkscales
 
-Emcee: ?
+Emcee: Damon Clinkscales
 
-Beginner Talk: ?
+Beginner Talk: An Introduction to using React.js with Rails - Shah
 
-Advanced Talk: ?
+Advanced Talk: Implementing Continuous Deployment for your Rails project - Diane
 
 Food Sponsor: Sharethrough
 
