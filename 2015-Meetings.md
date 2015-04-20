@@ -54,6 +54,20 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
+Food Sponsor: Hired.com
+
+Socialization Practice Sponsor: Hired.com
+
+## June 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
 Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
