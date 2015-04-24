@@ -18,6 +18,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * HourSchool
 * Involver
 * MakerSquare
+* Malauzai Software
 * MassRelevance
 * Metasploit
 * MojoWare
