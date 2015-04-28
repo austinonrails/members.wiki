@@ -71,3 +71,32 @@ Advanced Talk: ?
 Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
+
+
+## July 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## August 2015
+
+Planner: ?
+
+Emcee: Ben Brumfield?
+
+Beginner Talk: Behind the scenes of my first client project -- Ben Brumfield
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
