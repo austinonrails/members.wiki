@@ -66,7 +66,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Cultivating a Code Review Culture - Derek Prior
 
 Food Sponsor: ?
 
