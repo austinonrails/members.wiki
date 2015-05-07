@@ -50,7 +50,7 @@ Planner: ?
 
 Emcee: ?
 
-Beginner Talk: ?
+Beginner (Intermediate?) Talk: Running Jekyll Alongside a Rails App - Nick Zadrozny
 
 Advanced Talk: ?
 
