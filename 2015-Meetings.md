@@ -46,9 +46,9 @@ Socialization Practice Sponsor: OwnLocal
 
 ## May 2015
 
-Planner: ?
+Planner: Britt Ballard
 
-Emcee: ?
+Emcee: Britt Ballard
 
 Beginner (Intermediate?) Talk: Running Jekyll Alongside a Rails App - Nick Zadrozny
 
@@ -100,3 +100,50 @@ Advanced Talk: ?
 Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
+
+## September 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## October 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## November 2015
+
+Planner: ?
+
+Emcee: ?
+
+Beginner Talk: ?
+
+Advanced Talk: ?
+
+Food Sponsor: ?
+
+Socialization Practice Sponsor: ?
+
+## December 2015
+
+Holiday Web Bash - Date TBD  (it's usually the 2nd Tuesday of December)
+
