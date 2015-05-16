@@ -60,9 +60,9 @@ Socialization Practice Sponsor: Hired.com
 
 ## June 2015
 
-Planner: ?
+Planner: Anthony Lewis
 
-Emcee: ?
+Emcee: Anthony Lewis
 
 Beginner Talk: ?
 
