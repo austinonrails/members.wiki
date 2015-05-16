@@ -85,7 +85,7 @@ Advanced Talk: ?
 
 Food Sponsor: ?
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## August 2015
 
@@ -127,7 +127,7 @@ Advanced Talk: ?
 
 Food Sponsor: ?
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## November 2015
 
