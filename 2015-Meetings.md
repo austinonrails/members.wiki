@@ -52,7 +52,7 @@ Emcee: Britt Ballard
 
 Beginner (Intermediate?) Talk: Running Jekyll Alongside a Rails App - Nick Zadrozny
 
-Advanced Talk: ?
+Advanced Talk: Multi-table Full Text Search with Postgres - Caleb Thompson
 
 Food Sponsor: Hired.com
 
