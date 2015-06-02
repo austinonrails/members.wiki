@@ -113,7 +113,7 @@ Advanced Talk: ?
 
 Food Sponsor: ?
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## October 2015
 
