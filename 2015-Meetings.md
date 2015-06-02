@@ -75,7 +75,7 @@ Socialization Practice Sponsor: ?
 
 ## July 2015
 
-Planner: ?
+Planner: Richard Schneeman
 
 Emcee: ?
 
