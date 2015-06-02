@@ -89,7 +89,7 @@ Socialization Practice Sponsor: OwnLocal
 
 ## August 2015
 
-Planner: ?
+Planner: Britt Ballard
 
 Emcee: Ben Brumfield?
 
@@ -103,7 +103,7 @@ Socialization Practice Sponsor: (Tentative) Hired
 
 ## September 2015
 
-Planner: ?
+Planner: Anthony Lewis
 
 Emcee: ?
 
@@ -117,7 +117,7 @@ Socialization Practice Sponsor: ?
 
 ## October 2015
 
-Planner: ?
+Planner: Richard Schneeman
 
 Emcee: ?
 
@@ -131,9 +131,9 @@ Socialization Practice Sponsor: OwnLocal
 
 ## November 2015
 
-Planner: ?
+Planner: Damon Clinkscales
 
-Emcee: ?
+Emcee: Damon Clinkscales
 
 Beginner Talk: ?
 
