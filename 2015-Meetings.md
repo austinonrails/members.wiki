@@ -64,7 +64,7 @@ Planner: Anthony Lewis
 
 Emcee: Anthony Lewis
 
-Beginner Talk: ?
+Beginner Talk: Rails API - Anthony Lewis
 
 Advanced Talk: Cultivating a Code Review Culture - Derek Prior
 
