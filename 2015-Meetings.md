@@ -68,7 +68,7 @@ Beginner Talk: Rails API - Anthony Lewis
 
 Advanced Talk: Cultivating a Code Review Culture - Derek Prior
 
-Food Sponsor: ?
+Food Sponsor: Rapid7
 
 Socialization Practice Sponsor: ?
 
