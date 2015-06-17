@@ -70,7 +70,7 @@ Advanced Talk: Cultivating a Code Review Culture - Derek Prior
 
 Food Sponsor: Rapid7
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: WP Engine
 
 
 ## July 2015
