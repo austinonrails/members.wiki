@@ -6,20 +6,20 @@ We normally order from Rounder’s Pizza (http://www.rounderspizzeria.com) for a
 
 Here’s a suggested order:
 
-3 Pepperoni
-3 Veggie (your choice)
-2 Cheese
-2 Combination (meat and veggies, your choice)
+- 3 Pepperoni
+- 3 Veggie (your choice)
+- 2 Cheese
+- 2 Combination (meat and veggies, your choice)
 
 (if you want to err on the side of not running out, you could add a couple of extra pies, depending on budget)
 
-5 (to 7) two-liter bottles of soda. 
+- 5 (to 7) two-liter bottles of soda. 
 
 We will also need cups, paper plates, and napkins. Rounder's can also supply these.
 
 The meeting starts at 7pm, but the food should arrive no later than 6:45pm, maybe a bit earlier. The food should be delivered to: 
 
-701 Brazos St, Suite #1600
+### 701 Brazos St, Suite #1600
 
 ## Bar Tab
 
