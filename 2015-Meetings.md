@@ -1,3 +1,5 @@
+4th Tuesday of every month
+
 ## January 2015
 
 Planner: Damon Clinkscales
