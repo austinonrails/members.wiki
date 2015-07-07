@@ -77,7 +77,7 @@ Socialization Practice Sponsor: WP Engine
 
 Planner: Richard Schneeman
 
-Emcee: ?
+Emcee: Richard Schneeman
 
 Beginner Talk: ?
 
@@ -146,4 +146,3 @@ Socialization Practice Sponsor: ?
 ## December 2015
 
 Holiday Web Bash - Date TBD  (it's usually the 2nd Tuesday of December)
-
