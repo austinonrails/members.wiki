@@ -83,7 +83,7 @@ Emcee: Richard Schneeman
 
 Beginner Talk: ?
 
-Advanced Talk: From SaaS to Enterprise - Learn how to turn your SaaS application to an on-premise enterprise product without changing _much_ of your code. -- Ryan Rauh
+Advanced Talk: ?
 
 Food Sponsor: ?
 
