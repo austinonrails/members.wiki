@@ -19,7 +19,7 @@ We will also need cups, paper plates, and napkins. Rounder's can also supply the
 
 The meeting starts at 7pm, but the food should arrive no later than 6:45pm, maybe a bit earlier. The food should be delivered to: 
 
-### 701 Brazos St, Suite #1600
+**701 Brazos St, Suite #1600**
 
 ## Bar Tab
 
