@@ -75,13 +75,13 @@ Food Sponsor: Rapid7
 Socialization Practice Sponsor: WP Engine
 
 
-## July 2015
+## July 28th 2015
 
 Planner: Richard Schneeman
 
 Emcee: Richard Schneeman
 
-Beginner Talk: ?
+Beginner Talk: "Everything I Need To Know About Git I Learned From Hand Puppets" Brad Fults && Lora Abe
 
 Advanced Talk: ?
 
