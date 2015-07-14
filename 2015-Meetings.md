@@ -85,7 +85,7 @@ Beginner Talk: "Everything I Need To Know About Git I Learned From Hand Puppets"
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: Real HQ
 
 Socialization Practice Sponsor: OwnLocal
 
