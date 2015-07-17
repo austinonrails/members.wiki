@@ -91,7 +91,7 @@ Socialization Practice Sponsor: OwnLocal
 
 ## August 2015
 
-Planner: Britt Ballard
+Planner: Anthony Lewis
 
 Emcee: Ben Brumfield?
 
@@ -99,13 +99,13 @@ Beginner Talk: Behind the scenes of my first client project -- Ben Brumfield
 
 Advanced Talk: ?
 
-Food Sponsor: (Tentative) Hired
+Food Sponsor: (Tentative) Hired / Honest?
 
 Socialization Practice Sponsor: (Tentative) Hired
 
 ## September 2015
 
-Planner: Anthony Lewis
+Planner: Britt Ballard
 
 Emcee: ?
 
