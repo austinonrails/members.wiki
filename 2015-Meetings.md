@@ -83,7 +83,7 @@ Emcee: Richard Schneeman
 
 Beginner Talk: "Everything I Need To Know About Git I Learned From Hand Puppets" Brad Fults && Lora Abe
 
-Advanced Talk: ?
+Advanced Talk: "Securing Rails for the Enterprise" - Marcus J. Carey
 
 Food Sponsor: Real HQ
 
