@@ -99,9 +99,9 @@ Beginner Talk: Behind the scenes of my first client project -- Ben Brumfield
 
 Advanced Talk: ?
 
-Food Sponsor: (Tentative) Hired / Honest?
+Food Sponsor: Hired
 
-Socialization Practice Sponsor: (Tentative) Hired
+Socialization Practice Sponsor: Hired
 
 ## September 2015
 
@@ -113,7 +113,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: Honest?
 
 Socialization Practice Sponsor: ?
 
