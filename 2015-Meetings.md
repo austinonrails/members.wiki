@@ -93,11 +93,11 @@ Socialization Practice Sponsor: OwnLocal
 
 Planner: Anthony Lewis
 
-Emcee: Ben Brumfield?
+Emcee: Anthony Lewis
 
-Beginner Talk: Behind the scenes of my first client project -- Ben Brumfield
+Beginner Talk: Behind the scenes of my first client project - Ben Brumfield
 
-Advanced Talk: ?
+Advanced Talk: Surviving the Framework Hype Cycle - Brandon Hays
 
 Food Sponsor: Hired
 
