@@ -113,7 +113,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: Honest?
+Food Sponsor: The Honest Company
 
 Socialization Practice Sponsor: ?
 
