@@ -137,7 +137,7 @@ Planner: Damon Clinkscales
 
 Emcee: Damon Clinkscales
 
-Beginner Talk: ?
+Beginner Talk: Anthony Lewis
 
 Advanced Talk: ?
 
