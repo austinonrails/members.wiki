@@ -141,9 +141,9 @@ Beginner Talk: Anthony Lewis
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: Sharethrough
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: Sharethrough?
 
 ## December 2015
 
