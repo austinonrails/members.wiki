@@ -107,9 +107,9 @@ Socialization Practice Sponsor: Hired
 
 Planner: Britt Ballard
 
-Emcee: ?
+Emcee: Britt Ballard
 
-Beginner Talk: ?
+Beginner Talk: Iheanyi Ekechukwu
 
 Advanced Talk: ?
 
