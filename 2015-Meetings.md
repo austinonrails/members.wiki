@@ -115,7 +115,7 @@ Advanced Talk: ?
 
 Food Sponsor: The Honest Company
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: thoughtbot
 
 ## October 2015
 
