@@ -143,7 +143,7 @@ Advanced Talk: ?
 
 Food Sponsor: Sharethrough
 
-Socialization Practice Sponsor: Sharethrough?
+Socialization Practice Sponsor: Sharethrough
 
 ## December 2015
 
