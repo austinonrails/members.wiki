@@ -35,6 +35,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Return Path
 * SceneTap
 * SchoolAdmin
+* ShippingEasy
 * Spiceworks
 * SwimTopia
 * Thank Thank Notes
