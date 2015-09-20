@@ -109,9 +109,9 @@ Planner: Britt Ballard
 
 Emcee: Britt Ballard
 
-Beginner Talk: Iheanyi Ekechukwu
+Beginner Talk: Materialize your Stuff - Cecy Correa
 
-Advanced Talk: ?
+Advanced Talk: A (Gentle) Rant On Architecting and Designing Rails Apps - Cory Foy
 
 Food Sponsor: The Honest Company
 
