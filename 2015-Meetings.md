@@ -133,18 +133,8 @@ Socialization Practice Sponsor: OwnLocal
 
 ## November 2015
 
-Planner: Damon Clinkscales
-
-Emcee: Damon Clinkscales
-
-Beginner Talk: Anthony Lewis
-
-Advanced Talk: ?
-
-Food Sponsor: Sharethrough
-
-Socialization Practice Sponsor: Sharethrough
+CANCELLED due to proximity to the Thanksgiving Holiday
 
 ## December 2015
 
-Holiday Web Bash - Date TBD  (it's usually the 2nd Tuesday of December)
+Holiday Web Bash - December 9, 2015 at Buffalo Billiards (stay tuned for more details!)
