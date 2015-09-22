@@ -121,13 +121,13 @@ Socialization Practice Sponsor: thoughtbot
 
 Planner: Richard Schneeman
 
-Emcee: ?
+Emcee: Richard Schneeman
 
-Beginner Talk: ?
+Beginner Talk: Learning by Reading Open Source Code - Max Holzheu
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: Real HQ
 
 Socialization Practice Sponsor: OwnLocal
 
