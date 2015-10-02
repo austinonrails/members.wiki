@@ -125,7 +125,7 @@ Emcee: Richard Schneeman
 
 Beginner Talk: Learning by Reading Open Source Code - Max Holzheu
 
-Advanced Talk: ?
+Advanced Talk: Approaches to Testing Rails - Titus Fortner
 
 Food Sponsor: Real HQ
 
