@@ -121,7 +121,7 @@ Socialization Practice Sponsor: thoughtbot
 
 Planner: Richard Schneeman
 
-Emcee: Richard Schneeman
+Emcee: Britt Ballard
 
 Beginner Talk: Learning by Reading Open Source Code - Max Holzheu
 
