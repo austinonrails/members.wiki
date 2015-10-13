@@ -39,6 +39,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Spiceworks
 * SwimTopia
 * Thank Thank Notes
+* [The Honest Company](https://www.honest.com)
 * ThunderTix
 * [thoughtbot](http://thoughtbot.com/austin)
 * Ticketbud
