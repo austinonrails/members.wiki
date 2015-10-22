@@ -37,6 +37,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * SchoolAdmin
 * ShippingEasy
 * Spiceworks
+* [Student Loan Genius](http://www.studentloangenius.com/)
 * SwimTopia
 * Thank Thank Notes
 * [The Honest Company](https://www.honest.com)
