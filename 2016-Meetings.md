@@ -8,7 +8,7 @@ Emcee: Damon Clinkscales
 
 Beginner Talk: Anthony Lewis
 
-Advanced Talk: ?
+Advanced Talk: Youssef Chaker - Moving an Angular app from Python to Rails
 
 Food Sponsor: Sharethrough
 
