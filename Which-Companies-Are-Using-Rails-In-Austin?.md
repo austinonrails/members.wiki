@@ -2,6 +2,7 @@
 _(list originally gathered from an @austinonrails Twitter conversation in January 2012)_
 
 * AcademicWorks
+* [AffiniPay](https://affinipay.bamboohr.com/jobs/view.php?id=9)
 * Apartment Home Living
 * Auto.com
 * Bigcommerce
