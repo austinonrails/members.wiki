@@ -6,7 +6,7 @@ Planner: Damon Clinkscales
 
 Emcee: Damon Clinkscales
 
-Beginner Talk: Anthony Lewis
+Beginner Talk: Anthony Lewis - With a Little Help from My Friends
 
 Advanced Talk: Youssef Chaker - Moving an Angular app from Python to Rails
 
