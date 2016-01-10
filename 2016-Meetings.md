@@ -16,7 +16,7 @@ Socialization Practice Sponsor: Sharethrough
 
 ## February
 
-Planner: ?
+Planner: Anthony Lewis
 
 Emcee: ?
 
