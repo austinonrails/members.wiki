@@ -18,9 +18,9 @@ Socialization Practice Sponsor: Sharethrough
 
 Planner: Anthony Lewis
 
-Emcee: ?
+Emcee: Anthony Lewis
 
-Talk: ?
+Talk: Lightning Talks!
 
 Food Sponsor: ?
 
