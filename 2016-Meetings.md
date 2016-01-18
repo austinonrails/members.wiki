@@ -22,9 +22,9 @@ Emcee: Anthony Lewis
 
 Talk: [Lightning Talks!](https://github.com/austinonrails/members/wiki/February-2016-Lightning-List)
 
-Food Sponsor: ?
+Food Sponsor: Hired
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: Hired
 
 ## March
 
