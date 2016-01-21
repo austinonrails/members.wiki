@@ -46,7 +46,7 @@ Socialization Practice Sponsor: ?
 
 ## May
 
-Planner: ?
+Planner: Cecy
 
 Emcee: ?
 
@@ -103,7 +103,7 @@ Socialization Practice Sponsor: ?
 
 ## September
 
-Planner: ?
+Planner: Cecy
 
 Emcee: ?
 
