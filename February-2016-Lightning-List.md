@@ -5,7 +5,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 # Section 1 (7-8PM)
 
 1. Holly Gibson
-2. 
+2. Caleb Thompson
 3. 
 4. 
 5. 
