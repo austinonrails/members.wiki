@@ -11,7 +11,7 @@ Please add Speaker Name, Topic Title
 3. Jesse Kipp, topic?
 4. Nathaniel Jones, topic?
 5. Max Holzheu, topic?
-6. 
+6. Scott Hudson, RTFM
 
 # Section 2 (8-9PM)
 
