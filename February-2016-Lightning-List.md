@@ -7,7 +7,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 1. Holly Gibson
 2. Caleb Thompson
 3. Jesse Kipp
-4. 
+4. Nathaniel Jones
 5. 
 6. 
 
