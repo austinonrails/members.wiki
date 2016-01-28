@@ -8,7 +8,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 2. Caleb Thompson
 3. Jesse Kipp
 4. Nathaniel Jones
-5. 
+5. Max Holzheu
 6. 
 
 # Section 2 (8-9PM)
