@@ -3,6 +3,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 12 spots!
 
 # Section 1 (7-8PM)
+
 0. Speaker Name, Topic Title
 1. Holly Gibson
 2. Caleb Thompson
