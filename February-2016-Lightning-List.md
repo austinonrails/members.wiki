@@ -4,12 +4,13 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 # Section 1 (7-8PM)
 
-0. Speaker Name, Topic Title
-1. Holly Gibson
-2. Caleb Thompson
-3. Jesse Kipp
-4. Nathaniel Jones
-5. Max Holzheu
+Please add Speaker Name, Topic Title
+
+1. Holly Gibson, topic?
+2. Caleb Thompson, topic?
+3. Jesse Kipp, topic?
+4. Nathaniel Jones, topic?
+5. Max Holzheu, topic?
 6. 
 
 # Section 2 (8-9PM)
