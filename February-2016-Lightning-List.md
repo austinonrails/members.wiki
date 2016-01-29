@@ -15,8 +15,8 @@ Please add Speaker Name, Topic Title
 
 # Section 2 (8-9PM)
 
-1. 
-2. 
+1. Moira Flanagan, kid programming
+2. Joshua Flanagan, topic?
 3. 
 4. 
 5. 
