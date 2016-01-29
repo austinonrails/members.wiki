@@ -7,7 +7,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 Please add Speaker Name, Topic Title
 
 1. Holly Gibson, topic?
-2. Caleb Thompson, topic?
+2. Caleb Thompson, Hacker's Diet
 3. Jesse Kipp, topic?
 4. Nathaniel Jones, topic?
 5. Max Holzheu, topic?
