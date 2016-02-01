@@ -20,4 +20,4 @@ Please add Speaker Name, Topic Title
 3. Tim Tyrrell, topic?
 4. Matt Swain, topic?
 5. Scott Hamilton, Breaking the monolith with RabbitMq and JSONAPI 
-6. 
+6. Alexander Clark, topic?
