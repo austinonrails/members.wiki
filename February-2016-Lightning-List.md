@@ -18,6 +18,6 @@ Please add Speaker Name, Topic Title
 1. Moira Flanagan, kid programming
 2. Joshua Flanagan, topic?
 3. Tim Tyrrell, topic?
-4. Matt Swain, topic?
+4. Matt Swain, Docker on Rails - An operational dream and nightmare.
 5. Scott Hamilton, Breaking the monolith with RabbitMq and JSONAPI 
 6. Alexander Clark, topic?
