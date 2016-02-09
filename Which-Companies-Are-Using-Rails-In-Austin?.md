@@ -6,6 +6,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Apartment Home Living
 * Auto.com
 * Bigcommerce
+* [Braintree](http://braintreepayments.com/)
 * Bypass Lane
 * CabForward
 * CopperEgg
