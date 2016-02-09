@@ -17,3 +17,4 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 1. "Something about Clojure", Nick McDonnough, [@nickmcdonnough](http://twitter.com/nickmcdonnough)
 1. "Jekyll and Mr Blog", Nola Stowe, [@rubygeek](http://twitter.com/rubygeek)
 1. "~~Everything~~ The Bare Minimum You ~~Always Wanted to~~ Should Know About Database Indexes* (*But Didn't Ask Until Your App Went Down)", John Dalton, [@johndalton](http://twitter.com/johndalton) 
+1. "User updated: friendlier, easier flash messages", Nathaniel Jones, [@thenthj](https://twitter.com/thenthj)
