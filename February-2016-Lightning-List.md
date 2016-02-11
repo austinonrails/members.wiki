@@ -10,7 +10,7 @@ Please add Speaker Name, Topic Title
 2. Caleb Thompson, Hacker's Diet
 3. Jesse Kipp, topic?
 4. Nathaniel Jones, topic?
-5. Max Holzheu, topic?
+5. Max Holzheu, Vim tricks
 6. Scott Hudson, RTFM
 
 # Section 2 (8-9PM)
