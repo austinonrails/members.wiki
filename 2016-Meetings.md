@@ -40,9 +40,9 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: WeInfuse
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## May
 
