@@ -17,7 +17,7 @@ Please add Speaker Name, Topic Title
 
 1. Joshua Flanagan, JWT
 2. open
-3. open
+3. Nathan Ladd - Linearization basics: representing state as a projection of transitions.
 4. Matt Swain, Docker on Rails - An operational dream and nightmare.
 5. Scott Hamilton, Breaking the monolith with RabbitMq and JSONAPI 
 6. Alexander Clark, Building with Rack
