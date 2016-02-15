@@ -15,8 +15,8 @@ Please add Speaker Name, Topic Title
 
 # Section 2 (8-9PM)
 
-1. Moira Flanagan, kid programming
-2. Joshua Flanagan, JWT
+1. Joshua Flanagan, JWT
+2. open
 3. Tim Tyrrell, Live-coding an inline-edit component with React.js
 4. Matt Swain, Docker on Rails - An operational dream and nightmare.
 5. Scott Hamilton, Breaking the monolith with RabbitMq and JSONAPI 
