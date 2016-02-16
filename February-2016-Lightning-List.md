@@ -9,7 +9,7 @@ Please add Speaker Name, Topic Title
 1. Holly Gibson, topic?
 2. Caleb Thompson, Hacker's Diet
 3. Jesse Kipp, topic?
-4. Nathaniel Jones, topic?
+4. Nathaniel Jones, Rails-ey services with CloudFront and Middleman
 5. Max Holzheu, Vim tricks
 6. Scott Hudson, RTFM
 
