@@ -36,7 +36,7 @@ Planner: ?
 
 Emcee: ?
 
-Beginner Talk: ?
+Beginner Talk: Tim Scott, Using React with Rails (how to use the react-on-rails gem)
 
 Advanced Talk: ?
 
