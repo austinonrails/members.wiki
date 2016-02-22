@@ -15,7 +15,7 @@ Please add Speaker Name, Topic Title
 
 # Section 2 (8-9PM)
 
-1. <open>
+1. open
 2. Matt Buck, Adding a voice interface to a Rails app
 3. Nathan Ladd - Linearization basics: modeling state as an ordered sequence of transitions.
 4. Matt Swain, Docker on Rails - An operational dream and nightmare.
