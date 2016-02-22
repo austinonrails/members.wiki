@@ -6,7 +6,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 Please add Speaker Name, Topic Title
 
-1. Holly Gibson, topic?
+1. 
 2. Caleb Thompson, Hacker's Diet
 3. Jesse Kipp, topic?
 4. Nathaniel Jones, Rails-ey services with CloudFront and Middleman
