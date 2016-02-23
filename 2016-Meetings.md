@@ -32,9 +32,9 @@ Socialization Practice Sponsor: [Hired](https://hired.com/?utm_source=events&utm
 
 ## April
 
-Planner: ?
+Planner: Nickolas Means
 
-Emcee: ?
+Emcee: Nickolas Means
 
 Beginner Talk: Tim Scott, Using React with Rails (how to use the react-on-rails gem)
 
