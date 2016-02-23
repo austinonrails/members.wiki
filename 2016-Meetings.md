@@ -38,7 +38,7 @@ Emcee: ?
 
 Beginner Talk: Tim Scott, Using React with Rails (how to use the react-on-rails gem)
 
-Advanced Talk: ?
+Advanced Talk: Nickolas Means, The Original Skunk Works (preview of RailsConf talk)
 
 Food Sponsor: WeInfuse
 
