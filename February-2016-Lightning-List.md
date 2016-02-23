@@ -17,7 +17,7 @@ Please add Speaker Name, Topic Title
 
 1. Brandon Harris, TBD
 2. Matt Buck, Adding a voice interface to a Rails app
-3. Nathan Ladd - Linearization basics: modeling state as an ordered sequence of transitions.
+3. Nathan Ladd - Tips to save your bacon.
 4. Matt Swain, Docker on Rails - An operational dream and nightmare.
 5. Scott Hamilton, Breaking the monolith with RabbitMq and JSONAPI 
 6. Alexander Clark, Building with Rack
