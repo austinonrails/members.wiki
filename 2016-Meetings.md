@@ -48,11 +48,11 @@ Socialization Practice Sponsor: OwnLocal
 
 Planner: Cecy
 
-Emcee: ?
+Emcee: Cecy
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Nathaniel Jones, Gone in 60 Milliseconds: Painless Realtime with ActionCable
 
 Food Sponsor: ?
 
