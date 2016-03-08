@@ -50,7 +50,7 @@ Planner: Cecy
 
 Emcee: Cecy
 
-Beginner Talk: ?
+Beginner Talk: Justin Herrick, Hiring Junior Rails Developers
 
 Advanced Talk: Nathaniel Jones, Gone in 60 Milliseconds: Painless Realtime with ActionCable
 
