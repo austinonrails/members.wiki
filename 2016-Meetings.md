@@ -64,9 +64,9 @@ Planner: ?
 
 Emcee: ?
 
-Beginner Talk: Script organization with Thor and Rake, Youssef Chaker
+Beginner Talk: 
 
-Advanced Talk: ?
+Advanced Talk: Script organization with Thor and Rake, Youssef Chaker
 
 Food Sponsor: ?
 
