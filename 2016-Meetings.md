@@ -56,7 +56,7 @@ Advanced Talk: Nathaniel Jones, Gone in 60 Milliseconds: Painless Realtime with 
 
 Food Sponsor: ?
 
-Socialization Practice Sponsor: OwnLocal
+Socialization Practice Sponsor: ? 
 
 ## June
 
@@ -64,7 +64,7 @@ Planner: ?
 
 Emcee: ?
 
-Beginner Talk: ?
+Beginner Talk: Script organization with Thor and Rake, Youssef Chaker
 
 Advanced Talk: ?
 
@@ -99,7 +99,7 @@ Advanced Talk: ?
 
 Food Sponsor: Hired
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: OwnLocal
 
 ## September
 
