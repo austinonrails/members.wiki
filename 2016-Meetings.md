@@ -54,9 +54,9 @@ Beginner Talk: Justin Herrick, Hiring Junior Rails Developers
 
 Advanced Talk: Nathaniel Jones, Gone in 60 Milliseconds: Painless Realtime with ActionCable
 
-Food Sponsor: ?
+Food Sponsor: Conde Nast
 
-Socialization Practice Sponsor: ? 
+Socialization Practice Sponsor: One More Cloud
 
 ## June
 
@@ -89,7 +89,7 @@ Socialization Practice Sponsor: ?
 
 ## August
 
-Planner: ?
+Planner: Tony
 
 Emcee: ?
 
@@ -99,7 +99,7 @@ Advanced Talk: ?
 
 Food Sponsor: Hired
 
-Socialization Practice Sponsor: OwnLocal
+Socialization Practice Sponsor:
 
 ## September
 
