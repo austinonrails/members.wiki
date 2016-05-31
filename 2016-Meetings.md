@@ -60,9 +60,9 @@ Socialization Practice Sponsor: One More Cloud
 
 ## June
 
-Planner: ?
+Planner: Schneems
 
-Emcee: ?
+Emcee: Schneems
 
 Beginner Talk: 
 
