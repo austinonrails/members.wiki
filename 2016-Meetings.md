@@ -75,9 +75,9 @@ Socialization Practice Sponsor: ?
 
 ## July
 
-Planner: ?
+Planner: Britt
 
-Emcee: ?
+Emcee: Britt
 
 Beginner Talk: ?
 
@@ -86,6 +86,8 @@ Advanced Talk: ?
 Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
+
+**THIS WILL TAKE PLACE AT DEV BOOTCAMP OR WEWORK**
 
 ## August
 
