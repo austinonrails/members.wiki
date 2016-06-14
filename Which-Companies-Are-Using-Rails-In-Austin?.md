@@ -28,6 +28,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Moodfish
 * MyByteApp.com
 * OneSpot
+* Oracle
 * OwnLocal
 * PeopleAdmin
 * Pocket Hotline
