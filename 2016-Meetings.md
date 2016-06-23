@@ -64,7 +64,7 @@ Planner: Schneems
 
 Emcee: Schneems
 
-Beginner Talk: 
+Beginner Talk: Facepalm to Foolproof, Chad Bailey
 
 Advanced Talk: Script organization with Thor and Rake, Youssef Chaker
 
