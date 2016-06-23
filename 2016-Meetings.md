@@ -97,7 +97,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: John Underwood, TBD
 
 Food Sponsor: Hired
 
