@@ -81,7 +81,7 @@ Emcee: Britt
 
 Beginner Talk: Amanda Chang
 
-Advanced Talk: ?
+Advanced Talk: Alexander Clark
 
 Food Sponsor: thoughtbot
 
