@@ -79,11 +79,11 @@ Planner: Britt
 
 Emcee: Britt
 
-Beginner Talk: ?
+Beginner Talk: Amanda Chang
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: thoughtbot
 
 Socialization Practice Sponsor: ?
 
