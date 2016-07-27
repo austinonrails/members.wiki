@@ -111,7 +111,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: Whitney O'Banner (@jamangama)
+Advanced Talk: Whitney O'Banner (@jamangama/whitney.obanner@devbootcamp.com)
 
 Food Sponsor: ?
 
