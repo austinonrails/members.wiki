@@ -111,7 +111,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Whitney O'Banner (@jamangama)
 
 Food Sponsor: ?
 
