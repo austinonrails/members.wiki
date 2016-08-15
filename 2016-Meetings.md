@@ -93,11 +93,11 @@ Socialization Practice Sponsor: ?
 
 Planner: Tony
 
-Emcee: ?
+Emcee: Tony
 
-Beginner Talk: ?
+Beginner Talk: What Clojure Has Taught Me About Functional Programming - Nola Stowe
 
-Advanced Talk: John Underwood, TBD
+Advanced Talk: An Approach To Scale Monolithic Codebases - John Underwood
 
 Food Sponsor: Hired
 
