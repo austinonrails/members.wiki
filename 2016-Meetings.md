@@ -107,11 +107,11 @@ Socialization Practice Sponsor:
 
 Planner: Cecy
 
-Emcee: ?
+Emcee: Cecy
 
 Beginner Talk: ?
 
-Advanced Talk: Whitney O'Banner (@jamangama/whitney.obanner@devbootcamp.com)
+Advanced Talk: Van Anderson, Rails + Ember
 
 Food Sponsor: ?
 
