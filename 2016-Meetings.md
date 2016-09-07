@@ -109,7 +109,7 @@ Planner: Cecy
 
 Emcee: Cecy
 
-Beginner Talk: ?
+Beginner Talk: Ask a code school grad (panel)
 
 Advanced Talk: Van Anderson, Rails + Ember
 
