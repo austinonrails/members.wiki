@@ -8,7 +8,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: Untitled JWT Talk / Jeff Felchner
+Advanced Talk: Untitled JWT (JSON Web Tokens) Talk / Jeff Felchner
 
 Food Sponsor: ?
 
