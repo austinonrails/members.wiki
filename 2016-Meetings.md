@@ -125,7 +125,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Elm for Rubyists
 
 Food Sponsor: ?
 
