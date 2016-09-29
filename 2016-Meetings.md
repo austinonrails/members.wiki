@@ -125,7 +125,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: Elm for Rubyists
+Advanced Talk: Elm for Rubyists - Justin Herrick
 
 Food Sponsor: ?
 
