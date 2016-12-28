@@ -16,6 +16,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * DPS
 * Equipboard
 * FacTech
+* FitnessTrainer.com
 * Food on the Table
 * GameSalad
 * HourSchool
@@ -27,6 +28,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * MojoWare
 * Moodfish
 * MyByteApp.com
+* MyTennisLessons.com
 * OneSpot
 * Oracle
 * OwnLocal
