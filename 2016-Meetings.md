@@ -127,7 +127,7 @@ Beginner Talk: You graduated from bootcamp, now what? - Melanie Gilman
 
 Advanced Talk: I Can’t Believe It’s Not A Queue: Using Kafka with Rails - Terence Lee
 
-Food Sponsor: ?
+Food Sponsor: The Frontside
 
 Socialization Practice Sponsor: ?
 
