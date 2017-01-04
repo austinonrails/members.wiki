@@ -2,9 +2,9 @@
 
 ## January
 
-Planner: ?
+Planner: Britt Ballard
 
-Emcee: ?
+Emcee: Britt Ballard
 
 Beginner Talk: ?
 
