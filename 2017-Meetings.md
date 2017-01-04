@@ -16,7 +16,7 @@ Socialization Practice Sponsor: ?
 
 ## February
 
-Planner: Tony
+Planner: Cecy
 
 Emcee: ?
 
@@ -34,7 +34,7 @@ Socialization Practice Sponsor: ?
 
 ## April
 
-Planner: Cecy
+Planner: Youssef
 
 Emcee: ?
 
@@ -90,7 +90,7 @@ Socialization Practice Sponsor: ?
 
 ## August
 
-Planner: Tony
+Planner: Youssef
 
 Emcee: ?
 
