@@ -16,7 +16,7 @@ Socialization Practice Sponsor: ?
 
 ## February
 
-Planner: ?
+Planner: Tony
 
 Emcee: ?
 
@@ -34,7 +34,7 @@ Socialization Practice Sponsor: ?
 
 ## April
 
-Planner: ?
+Planner: Cecy
 
 Emcee: ?
 
@@ -48,7 +48,7 @@ Socialization Practice Sponsor: ?
 
 ## May
 
-Planner: ?
+Planner: Schneems
 
 Emcee: ?
 
@@ -62,7 +62,7 @@ Socialization Practice Sponsor: ?
 
 ## June
 
-Planner: ?
+Planner: Britt
 
 Emcee: ?
 
@@ -76,7 +76,7 @@ Socialization Practice Sponsor: ?
 
 ## July
 
-Planner: ?
+Planner: Cecy
 
 Emcee: ?
 
@@ -90,7 +90,7 @@ Socialization Practice Sponsor: ?
 
 ## August
 
-Planner: ?
+Planner: Tony
 
 Emcee: ?
 
@@ -104,7 +104,7 @@ Socialization Practice Sponsor: ?
 
 ## September
 
-Planner: ?
+Planner: Schneems
 
 Emcee: ?
 
@@ -131,6 +131,8 @@ Food Sponsor: ?
 Socialization Practice Sponsor: ?
 
 ## November
+
+CLOSED FOR THANKSGIVING
 
 Planner: ?
 
