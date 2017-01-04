@@ -118,31 +118,12 @@ Socialization Practice Sponsor: ?
 
 ## October
 
-Planner: ?
-
-Emcee: ?
-
-Beginner Talk: ?
-
-Advanced Talk: ?
-
-Food Sponsor: ?
-
-Socialization Practice Sponsor: ?
+AUSTIN ON AUSTIN ATX joint meetup
 
 ## November
 
 CLOSED FOR THANKSGIVING
 
-Planner: ?
-
-Emcee: ?
-
-Beginner Talk: ?
-
-Advanced Talk: ?
-
-Food Sponsor: ?
 
 Socialization Practice Sponsor: ?
 
