@@ -119,13 +119,13 @@ Socialization Practice Sponsor: OwnLocal
 
 ## October
 
-Planner: ?
+Planner: Schneems
 
-Emcee: ?
+Emcee: Schneems
 
-Beginner Talk: ?
+Beginner Talk: You graduated from bootcamp, now what? - Melanie Gilman
 
-Advanced Talk: Elm for Rubyists - Justin Herrick
+Advanced Talk: I Can’t Believe It’s Not A Queue: Using Kafka with Rails - Terence Lee
 
 Food Sponsor: ?
 
@@ -133,15 +133,7 @@ Socialization Practice Sponsor: ?
 
 ## November
 
-Planner: ?
-
-Emcee: ?
-
-Beginner Talk: ?
-
-Advanced Talk: ?
-
-Food Sponsor: ?
+CANCELED BECAUSE THANKSGIVING
 
 Socialization Practice Sponsor: ?
 
