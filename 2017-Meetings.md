@@ -6,7 +6,7 @@ Planner: Britt Ballard
 
 Emcee: Britt Ballard
 
-Beginner Talk: ?
+Beginner Talk: Gal Tsubery
 
 Advanced Talk: Untitled JWT (JSON Web Tokens) Talk / Jeff Felchner
 
