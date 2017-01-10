@@ -22,7 +22,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Matthew Swain (Unix)
 
 Food Sponsor: ?
 
