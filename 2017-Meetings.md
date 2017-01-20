@@ -10,9 +10,9 @@ Beginner Talk: Gal Tsubery
 
 Advanced Talk: Untitled JWT (JSON Web Tokens) Talk / Jeff Felchner
 
-Food Sponsor: ?
+Food Sponsor: Austin Fraser
 
-Socialization Practice Sponsor: ?
+Socialization Practice Sponsor: thoughtbot
 
 ## February
 
