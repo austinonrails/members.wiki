@@ -22,7 +22,7 @@ Emcee: Cecy
 
 ###Lightning talks!
 
-[Sign up for lightning talks here! | Lightning Talks]
+[Sign up for lightning talks here! || Lightning Talks]
 
 Food Sponsor: ?
 
