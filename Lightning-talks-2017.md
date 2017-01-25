@@ -6,7 +6,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 Please add Speaker Name, Topic Title
 
-1. 
+1. Youssef Chaker, HTML and CSS Are More Powerful Than You Think
 2. 
 3. 
 4. 
