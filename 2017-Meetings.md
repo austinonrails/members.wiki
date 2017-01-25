@@ -18,11 +18,11 @@ Socialization Practice Sponsor: thoughtbot
 
 Planner: Cecy
 
-Emcee: ?
+Emcee: Cecy
 
-Beginner Talk: ?
+###Lightning talks!
 
-Advanced Talk: Matthew Swain (Unix)
+[Sign up for lightning talks here! | Lightning Talks]
 
 Food Sponsor: ?
 
@@ -40,7 +40,7 @@ Emcee: ?
 
 Beginner Talk: ?
 
-Advanced Talk: ?
+Advanced Talk: Matthew Swain (Unix) ?
 
 Food Sponsor: ?
 
