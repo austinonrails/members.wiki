@@ -7,7 +7,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 Please add Speaker Name, Topic Title
 
 1. Youssef Chaker, HTML and CSS Are More Powerful Than You Think
-2. 
+2. Gal Tsubery, Rails backup solution under 100 lines of code
 3. 
 4. 
 5. 
