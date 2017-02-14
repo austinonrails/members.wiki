@@ -1,4 +1,4 @@
-4th Tuesday of every month
+# Austin on Rails is the 4th Tuesday of every month
 
 ## January
 
