@@ -8,7 +8,7 @@ Please add Speaker Name, Topic Title
 
 1. Youssef Chaker, HTML and CSS Are More Powerful Than You Think
 2. Gal Tsubery, Rails backup solution under 100 lines of code
-3. 
+3. Nola Stowe, Dont know yet :)
 4. 
 5. 
 6. 
