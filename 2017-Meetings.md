@@ -1,4 +1,6 @@
-# Austin on Rails is the 4th Tuesday of every month
+**Austin on Rails is the 4th Tuesday of every month**
+
+_[Subscribe to the calendar here!](http://www.austinonrails.org/about)_
 
 ## January
 
