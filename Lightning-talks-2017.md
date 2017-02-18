@@ -10,7 +10,7 @@ Please add Speaker Name, Topic Title
 
 1. Youssef Chaker, HTML and CSS Are More Powerful Than You Think
 2. Gal Tsubery, Rails backup solution under 100 lines of code
-3. Nola Stowe, Dont know yet :)
+3. Nola Stowe, What's Up Doc? documentation at your figertips
 4. Caleb Thompson, Sorting Algorithms and their Complexity
 5. 
 6. 
