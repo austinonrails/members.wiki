@@ -13,7 +13,7 @@ Please add Speaker Name, Topic Title
 3. Nola Stowe, What's Up Doc? documentation at your fingertips
 4. Caleb Thompson, Algorithms and Complexity
 5. Erik DeBill, Multi-Threaded Ruby FTW
-6. 
+6. Regina Imhoff, Neo4j + RoR
 
 # Section 2 (8-9PM)
 
