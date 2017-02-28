@@ -4,7 +4,7 @@ Lightning Talks are short talks about topics relevant to the community (we'll pr
 
 12 spots!
 
-# Section 1 (7-8PM)
+# Section 1
 
 Please add Speaker Name, Topic Title
 
@@ -13,12 +13,8 @@ Please add Speaker Name, Topic Title
 3. Nola Stowe, How learning Clojure helped me show intent in my Ruby
 4. Caleb Thompson, Algorithms and Complexity
 
-# Section 2 (8-9PM)
+# Section 2
 
 1. Regina Imhoff, Neo4j + RoR
 2. Erik DeBill, Multi-Threaded Ruby FTW
 3. Matt Buck, Action on Google for the Google Home in 10 minutes
-3. 
-4. 
-5. 
-6. 
