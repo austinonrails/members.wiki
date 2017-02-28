@@ -12,13 +12,12 @@ Please add Speaker Name, Topic Title
 2. Gal Tsubery, Rails backup solution under 100 lines of code
 3. Nola Stowe, How learning Clojure helped me show intent in my Ruby
 4. Caleb Thompson, Algorithms and Complexity
-5. Erik DeBill, Multi-Threaded Ruby FTW
-6. Regina Imhoff, Neo4j + RoR
 
 # Section 2 (8-9PM)
 
-1. 
-2. 
+1. Regina Imhoff, Neo4j + RoR
+2. Erik DeBill, Multi-Threaded Ruby FTW
+3. Matt Buck, Action on Google for the Google Home in 10 minutes
 3. 
 4. 
 5. 
