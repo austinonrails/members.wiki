@@ -10,7 +10,7 @@ Please add Speaker Name, Topic Title
 
 1. Youssef Chaker, HTML and CSS Are More Powerful Than You Think
 2. Gal Tsubery, Rails backup solution under 100 lines of code
-3. Nola Stowe, What's Up Doc? documentation at your fingertips
+3. Nola Stowe, How learning Clojure helped me show intent in my Ruby
 4. Caleb Thompson, Algorithms and Complexity
 5. Erik DeBill, Multi-Threaded Ruby FTW
 6. Regina Imhoff, Neo4j + RoR
