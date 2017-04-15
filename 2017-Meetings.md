@@ -36,15 +36,15 @@ Socialization Practice Sponsor: ?
 
 ## April
 
-Planner: Youssef
+Planner: [Youssef Chaker](https://twitter.com/ychaker)
 
-Emcee: ?
+Emcee: [Youssef Chaker](https://twitter.com/ychaker)
 
-Beginner Talk: ?
+Beginner Talk: [Naghmeh Shirazi](https://twitter.com/naghmehshirazi) - Intro to Trailblazer
 
-Advanced Talk: Matthew Swain (Unix) ?
+Advanced Talk: [Matthew Swain](https://twitter.com/mswain) - Unix Tricks for Rails Developers 
 
-Food Sponsor: ?
+Food Sponsor: Austin Fraser
 
 Socialization Practice Sponsor: ?
 
