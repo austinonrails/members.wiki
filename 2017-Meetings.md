@@ -26,7 +26,7 @@ Emcee: Cecy
 
 [[Sign up for lightning talks here! | Lightning talks 2017]]
 
-Food Sponsor: ?
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
