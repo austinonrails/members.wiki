@@ -12,7 +12,7 @@ Beginner Talk: Gal Tsubery
 
 Advanced Talk: Untitled JWT (JSON Web Tokens) Talk / Jeff Felchner
 
-Food Sponsor: Austin Fraser
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: thoughtbot
 
