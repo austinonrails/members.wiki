@@ -44,7 +44,7 @@ Beginner Talk: [Naghmeh Shirazi](https://twitter.com/naghmehshirazi) - Intro to 
 
 Advanced Talk: [Matthew Swain](https://twitter.com/mswain) - Unix Tricks for Rails Developers 
 
-Food Sponsor: Austin Fraser
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
