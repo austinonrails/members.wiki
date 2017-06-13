@@ -58,7 +58,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
@@ -72,7 +72,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
@@ -86,7 +86,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
@@ -100,7 +100,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
@@ -114,7 +114,7 @@ Beginner Talk: ?
 
 Advanced Talk: ?
 
-Food Sponsor: ?
+Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
 Socialization Practice Sponsor: ?
 
