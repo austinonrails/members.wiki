@@ -52,11 +52,11 @@ Socialization Practice Sponsor: ?
 
 Planner: Schneems
 
-Emcee: ?
+Emcee: Schneems
 
-Beginner Talk: ?
+Beginner Talk: Code like a Rock Climber - Hannah Oppenheimer
 
-Advanced Talk: ?
+Advanced Talk: Sorting Rubyists - Caleb Thompson
 
 Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
@@ -64,13 +64,13 @@ Socialization Practice Sponsor: ?
 
 ## June
 
-Planner: Britt
+Planner: Cecy
 
-Emcee: ?
+Emcee: Cecy
 
-Beginner Talk: ?
+Beginner Talk: Front-End Sadness to Happiness: The React on Rails Story - Justin Gordon
 
-Advanced Talk: ?
+Advanced Talk: Extracting stinky code with service objects - Ryan Crispin Heneise
 
 Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
@@ -92,9 +92,9 @@ Socialization Practice Sponsor: ?
 
 ## August
 
-Planner: Cecy
+Planner: Britt
 
-Emcee: Cecy
+Emcee: Britt
 
 Beginner Talk: ?
 
