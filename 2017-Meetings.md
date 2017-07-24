@@ -78,13 +78,13 @@ Socialization Practice Sponsor: ?
 
 ## July
 
-Planner: Cecy
+Planner: Youssef
 
-Emcee: ?
+Emcee: Youssef
 
-Beginner Talk: ?
+Beginner Talk: 2 Years in Austin, a Ruby Review - Youssef Chaker
 
-Advanced Talk: ?
+Advanced Talk: Ten Years of Ruby Conferences: A Dramatic Revue - Carol Nichols - Goulding, Jeremy Flores, Brenna Flood (from Keep Ruby Weird 2014)
 
 Food Sponsor: [Austin Fraser](https://www.austinfraser.com/)
 
@@ -92,9 +92,9 @@ Socialization Practice Sponsor: ?
 
 ## August
 
-Planner: Youssef
+Planner: Cecy
 
-Emcee: ?
+Emcee: Cecy
 
 Beginner Talk: ?
 
