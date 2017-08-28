@@ -22,7 +22,7 @@ Planner: Cecy
 
 Emcee: Cecy
 
-###Lightning talks!
+### Lightning talks!
 
 [[Sign up for lightning talks here! | Lightning talks 2017]]
 
@@ -92,9 +92,9 @@ Socialization Practice Sponsor: ?
 
 ## August
 
-Planner: Britt
+Planner: Yousef / Cecy
 
-Emcee: Britt
+Emcee: Cecy
 
 Beginner Talk: ?
 
@@ -108,7 +108,7 @@ Socialization Practice Sponsor: ?
 
 Planner: Schneems
 
-Emcee: ?
+Emcee: Yousef
 
 Beginner Talk: ?
 
@@ -120,7 +120,8 @@ Socialization Practice Sponsor: ?
 
 ## October
 
-AUSTIN ON AUSTIN ATX joint meetup
+Planner: ?
+Emcee: ?
 
 ## November
 
