@@ -10,6 +10,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * Bypass Lane
 * CabForward
 * CopperEgg
+* [Carmatec](https://www.carmatec.com)
 * CrossRoads Systems
 * Crushpath
 * Cubit Planning
@@ -35,6 +36,7 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * PeopleAdmin
 * Pocket Hotline
 * Querium
+* [RailsCarma](https://www.railscarma.com)
 * Reaction Housing
 * Real HQ
 * Return Path
