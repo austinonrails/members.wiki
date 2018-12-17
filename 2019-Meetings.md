@@ -18,13 +18,7 @@ Socialization Practice Sponsor: N/A
 
 Planner: 
 
-Emcee: 
-
-Talk: 
-
-Food Sponsor: 
-
-Socialization Practice Sponsor: N/A
+Emcee:
 
 ### Lightning talks!
 
