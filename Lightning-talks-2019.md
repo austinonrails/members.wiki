@@ -2,7 +2,7 @@
 
 Lightning Talks are short talks about topics relevant to the community (we'll probably do 5-7 minutes). Anyone can participate and it's always a LOT of fun.
 
-12 spots!
+8 spots!
 
 # Section 1
 
