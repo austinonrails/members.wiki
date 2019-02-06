@@ -4,13 +4,14 @@ _[Subscribe to the calendar here!](http://www.austinonrails.org/about)_
 
 ## January
 
-Planner: 
+Planner: Youssef
 
-Emcee: 
+Emcee: Youssef
 
-Talk: 
+Talk 1: How to Set a D.A.M.N. Goal - Ethan Brooks
+Talk 2: Get your JIT together - Gal Tsubery
 
-Food Sponsor: 
+Food Sponsor: Bear & Giraffe
 
 Socialization Practice Sponsor: N/A
 
