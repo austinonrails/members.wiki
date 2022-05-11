@@ -2,6 +2,7 @@
 _(list originally gathered from an @austinonrails Twitter conversation in January 2012)_
 
 * AcademicWorks
+* [Sock Club](https://custom.sockclub.com)
 * [AffiniPay](https://affinipay.bamboohr.com/jobs/view.php?id=9)
 * Apartment Home Living
 * Auto.com
@@ -56,5 +57,4 @@ _(list originally gathered from an @austinonrails Twitter conversation in Januar
 * University of Texas
 * Vertive
 * WP Engine
-* [Sock Club](https://custom.sockclub.com)
 * Square Root
